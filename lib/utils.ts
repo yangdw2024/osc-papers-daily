@@ -24,3 +24,15 @@ export function truncateAbstract(text: string, maxLength: number = 200): string 
   if (text.length <= maxLength) return text;
   return text.slice(0, maxLength).trim() + "...";
 }
+
+export function safeExternalUrl(raw?: string | null): string {
+  if (!raw) return "#";
+  const trimmed = raw.trim();
+  if (/^https?:\/\//i.test(trimmed)) return trimmed;
+  return "#";
+}
+
+export function sanitizeSearchTerm(raw?: string | null): string {
+  if (!raw) return "";
+  return raw.replace(/[,()"'\\%_*]/g, " ").replace(/\s+/g, " ").trim().slice(0, 120);
+}

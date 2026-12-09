@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 import { Calendar, User, ExternalLink, Tag, ChevronDown, ChevronUp } from "lucide-react";
-import { formatDate, truncateAbstract } from "@/lib/utils";
+import { formatDate, safeExternalUrl, truncateAbstract } from "@/lib/utils";
 import type { Paper } from "@/types/paper";
 
 interface PaperCardProps {
@@ -16,7 +16,7 @@ export default function PaperCard({ paper }: PaperCardProps) {
     ? `https://doi.org/${paper.doi}`
     : paper.arxivId
     ? `https://arxiv.org/abs/${paper.arxivId}`
-    : paper.url;
+    : safeExternalUrl(paper.url);
 
   return (
     <div className="paper-card">

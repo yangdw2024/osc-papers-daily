@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this software in your research, please cite it as below."
+type: software
+title: "OSC Papers Daily"
+version: "1.0.0"
+date-released: "2026-12-08"
+license: "MIT"
+repository-code: "https://github.com/yangdw2024/osc-papers-daily"
+url: "https://github.com/yangdw2024/osc-papers-daily"
+authors:
+  - family-names: "Yang"
+    given-names: "dw"
+    orcid: "https://orcid.org/0009-0006-6247-4924"
+abstract: "Automated daily literature tracker and domain-tagged digest for organic solar cells (OSCs), non-fullerene acceptors, and bulk-heterojunction photovoltaics."
+keywords:
+  - "organic-solar-cells"
+  - "photovoltaics"
+  - "arxiv"
+  - "semantic-scholar"
+  - "nextjs"
+  - "supabase"
