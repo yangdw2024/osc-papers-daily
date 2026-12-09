@@ -1,7 +1,7 @@
 import crypto from "node:crypto";
 import { NextResponse } from "next/server";
 import type { FetchResult } from "@/types/paper";
-import { fetchArxivPapers, fetchSemanticScholarPapers } from "@/lib/fetchers";
+import { fetchAllSources } from "@/lib/fetchers";
 import { insertPapers, setLastFetchTime, clearAllPapers, clearAllTags } from "@/lib/db";
 
 export const dynamic = "force-dynamic";
@@ -23,12 +23,22 @@ export async function GET(request: Request) {
   try {
     const url = new URL(request.url);
     const reset = url.searchParams.get("reset") === "true";
-    if (reset) { await clearAllPapers(); await clearAllTags(); }
-    const [arxivPapers, semanticPapers] = await Promise.all([fetchArxivPapers(), fetchSemanticScholarPapers()]);
-    const allFetched = [...arxivPapers, ...semanticPapers];
-    if (allFetched.length > 0) await insertPapers(allFetched);
+    const daysParam = Number(url.searchParams.get("days") || "14");
+    const daysBack = Number.isFinite(daysParam) ? Math.min(90, Math.max(1, Math.floor(daysParam))) : 14;
+    if (reset) {
+      await clearAllPapers();
+      await clearAllTags();
+    }
+    const { papers, sources, errors } = await fetchAllSources(daysBack);
+    const inserted = papers.length > 0 ? await insertPapers(papers) : 0;
     await setLastFetchTime(new Date().toISOString());
-    const result: FetchResult = { totalFetched: allFetched.length, newPapers: allFetched.length, duplicates: 0, errors: [] };
+    const result: FetchResult = {
+      totalFetched: papers.length,
+      newPapers: inserted,
+      duplicates: Math.max(0, papers.length - inserted),
+      sources,
+      errors,
+    };
     return NextResponse.json(result);
   } catch (error) {
     console.error("Fetch papers error:", error);
