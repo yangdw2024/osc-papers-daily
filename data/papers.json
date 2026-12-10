@@ -1,8 +1,8 @@
 {
-  "lastFetch": "2026-12-09T08:49:16.969Z",
-  "total": 47,
+  "lastFetch": "2026-12-10T14:58:27.264Z",
+  "total": 51,
   "sources": {
-    "OpenAlex": 21,
+    "OpenAlex": 17,
     "Crossref": 0,
     "arXiv": 29
   },
@@ -42,11 +42,47 @@
       "tags": [
         "非富勒烯受体"
       ],
-      "fetchedAt": "2026-12-09T08:49:11.245Z"
+      "fetchedAt": "2026-12-10T14:58:26.610Z"
+    },
+    {
+      "id": "7277c24a8a440ef9",
+      "title": "Tailoring aggregation pathways to narrow excited-state energetic disorder in ternary organic solar cells",
+      "authors": [
+        "Anhai Liang",
+        "Jiancheng Zhong",
+        "Jianan Zheng",
+        "Lixing Tan",
+        "Wuning Wei",
+        "Zhenmin Zhao",
+        "Guangye Zhang",
+        "Hongxiang Li",
+        "Yongjoon Cho",
+        "Kilwon Cho",
+        "Zhipeng Kan"
+      ],
+      "abstract": "Introducing homologous acceptors into PM6:L8-BO tailors aggregation kinetics during film formation, extending the crystal-growth window to ∼100 ms and reducing excited-state energetic disorder, enabling ternary devices to achieve efficiencies >20%.",
+      "publishedDate": "2027-01-01T00:00:00Z",
+      "source": "OpenAlex",
+      "journal": "Energy & Environmental Science",
+      "url": "https://doi.org/10.1039/d6ee06636d",
+      "doi": "10.1039/d6ee06636d",
+      "citations": 1,
+      "metrics": {
+        "materials": [
+          "PM6",
+          "L8-BO"
+        ]
+      },
+      "tags": [
+        "非富勒烯受体",
+        "三元体系",
+        "分子动力学与形貌"
+      ],
+      "fetchedAt": "2026-12-10T14:58:26.610Z"
     },
     {
       "id": "f4cab2ac1ab9c82d",
-      "title": "Morphology Regulation via α-Branched Side-Chain Engineering of Acceptors in Ternary Organic Solar Cells",
+      "title": "Morphology regulation via α-branched side-chain engineering of acceptors in ternary organic solar cells",
       "authors": [
         "Wenbin Lai",
         "Yibing Zhang",
@@ -60,19 +96,118 @@
         "Dongdong Xia",
         "Weiwei Li"
       ],
-      "abstract": "Fine-tuning molecular packing through side-chain engineering is essential for optimizing the performance of organic solar cells (OSCs). Herein, we demonstrate an α-branched side-chain modulation strategy by designing two non-fullerene acceptors,...",
+      "abstract": "An α-branched 1-ethylpropyl side-chain strategy regulates the crystallization of Y-C 5. As a guest in PM6:L8-BO ternary OSCs, Y-C 5 refines morphology and balances charge transport, yielding 18.52% PCE and 76.3% FF.",
       "publishedDate": "2027-01-01T00:00:00Z",
       "source": "OpenAlex",
       "journal": "Materials Chemistry Frontiers",
       "url": "https://doi.org/10.1039/d6qm01012a",
       "doi": "10.1039/d6qm01012a",
       "citations": 0,
+      "metrics": {
+        "materials": [
+          "PM6",
+          "L8-BO"
+        ]
+      },
       "tags": [
         "非富勒烯受体",
         "三元体系",
-        "分子动力学与形貌"
+        "分子动力学与形貌",
+        "电荷传输与复合"
       ],
-      "fetchedAt": "2026-12-09T08:49:11.246Z"
+      "fetchedAt": "2026-12-10T14:58:26.904Z"
+    },
+    {
+      "id": "57d405e4142d544c",
+      "title": "Low-Voltage Narrowband Near-Infrared Photomultiplication Photodetectors Realized by a Perovskite/Organic Hybrid Architecture",
+      "authors": [
+        "Linshan Liu",
+        "Zhaoshuang Liu",
+        "Haowen Shang",
+        "Yumeng Yang",
+        "Danyang Liu",
+        "Xinjun Xu",
+        "冉光柳 RAN Guangliu",
+        "Wenkai Zhang",
+        "Zhishan Bo"
+      ],
+      "abstract": "Near-infrared (NIR) photodetectors are essential for wearable electronics, biomedical sensing, and optical communications. Conventional photomultiplication photodetectors (PM-PDs), however, require high operating voltages to realize high gain, which severely restricts their use in low-power applications. Herein, we demonstrate a low-voltage, high-responsivity narrowband NIR photomultiplication perovskite photodetector (PM-NPD) based on a perovskite/organic hybrid structure, in which the perovskite serves as the primary NIR photoactive layer while the organic semiconductor functions as an independent carrier-multiplication layer. The device exhibits a narrow spectral response with a full width at half maximum (FWHM) of 33 nm. The organic multiplication layer enables efficient electron trapping and interfacial band bending under low bias, which enhances carrier tunneling injection and photocurrent gain. Meanwhile, the well-ordered crystal structure of the perovskite layer facilitates efficient hole tunneling injection from the organic layer. At an applied bias of only −2 V, the device achieves an external quantum efficiency (EQE) of 1628%, which is 7.8 times and 81.4 times higher than those of pure perovskite and pure organic photodetectors, respectively. It also possesses superior narrowband detection capability and strong anti-interference performance. This structural design provides an effective strategy to achieve low-voltage photomultiplication, showing great promise for low-power wearable NIR detection systems.",
+      "publishedDate": "2026-12-08T00:00:00Z",
+      "source": "OpenAlex",
+      "journal": "CCS Chemistry",
+      "url": "https://doi.org/10.31635/ccschem.026.202608219",
+      "doi": "10.31635/ccschem.026.202608219",
+      "citations": 0,
+      "tags": [
+        "体相异质结",
+        "有机光探测器"
+      ],
+      "fetchedAt": "2026-12-10T14:58:26.904Z"
+    },
+    {
+      "id": "0e02670b7b7bc783",
+      "title": "Amine-and phosphate-functionalized graphene in P3HT nanocomposite active layers for solution-processed organic photodetectors",
+      "authors": [
+        "Minakshi Sharma",
+        "Chandra M Singh Negi",
+        "Parvez Ahmad Alvi",
+        "G Sharma",
+        "Pradyut Anand"
+      ],
+      "abstract": "Pristine graphene (G), amine-functionalized graphene (AG) and phosphate-functionalized graphene (PG) were incorporated at 2 wt% into poly(3-hexylthiophene) (P3HT), and the resulting nanocomposites were evaluated as active layers of solution-processed organic photodetectors with the architecture ITO/PEDOT:PSS/active layer/ZnO/Al. Field-emission scanning electron microscopy (FESEM) with energy-dispersive X-ray spectroscopy (EDS), X-ray diffraction (XRD), UV–Vis absorption and Raman spectroscopy were used to examine the morphology, structure and optical response of the films. All composites showed broadened absorption and a lower apparent optical band gap (1.76–1.79 eV) than pristine P3HT (1.97 eV), and narrowing of the P3HT C=C Raman band indicated improved molecular order. Under white-light illumination of 100 mW cm−2 at −2 V, the PG-P3HT device exhibited the highest responsivity (2.28 mA W−1) and shot-noise-limited specific detectivity (1.05 × 109 Jones), owing to a dark current that remained close to that of pristine P3HT. All devices showed apparent diode ideality factors of 2.7–3.4, indicative of trap-assisted recombination, and the AG-P3HT device showed the highest reverse saturation current. Impedance spectroscopy in the dark at 0 V yielded the largest recombination resistance (1.008 × 105 Ω) and the longest effective carrier lifetime (3.0 ms) for the PG-P3HT device, in agreement with its Bode characteristic frequency, whereas the AG-P3HT device was dominated by aggregation-related leakage. Combined XRD and Raman analysis showed that the graphene derivatives increase the intrachain order of P3HT without changing its π–π stacking distance. The superior behaviour of PG-P3HT is attributed mainly to the non-percolating dispersion of PG in the polymer matrix, which suppresses shunt pathways and recombination, whereas restacked AG aggregates, identified by the strongest graphitic (002) reflection, form low-resistance leakage paths. Because the energy alignment reported for amine-doped graphene would favour electron extraction more than that of phosphorus-containing graphene, the device ranking is governed by the dispersion state rather than by energetics.",
+      "publishedDate": "2026-12-08T00:00:00Z",
+      "source": "OpenAlex",
+      "journal": "Physica Scripta",
+      "url": "https://doi.org/10.1088/1402-4896/aecc0c",
+      "doi": "10.1088/1402-4896/aecc0c",
+      "citations": 0,
+      "metrics": {
+        "materials": [
+          "PEDOT:PSS"
+        ]
+      },
+      "tags": [
+        "非富勒烯受体",
+        "体相异质结",
+        "分子动力学与形貌",
+        "界面工程",
+        "电荷传输与复合",
+        "稳定性",
+        "有机光探测器"
+      ],
+      "fetchedAt": "2026-12-10T14:58:26.905Z"
+    },
+    {
+      "id": "e036600c5385036a",
+      "title": "Pyridine‐Modulated Silver Nanowire Transparent Electrodes for ITO‐Free Thick‐Film Organic Solar Cells",
+      "authors": [
+        "Parwaz Asif",
+        "Bruno Lucas",
+        "Nicolas Parou",
+        "S. Rougier",
+        "Romain Lafont",
+        "Lionel Rechignat",
+        "Reḿi Antony",
+        "Sylvain Vedraine"
+      ],
+      "abstract": "Indium tin oxide (ITO)-free, solution-processed transparent electrodes are crucial for low-cost organic photovoltaic devices (OPVs). In this work, we show that, solution-processed pyridine interlayer, used as an electron-selective in ZnO/AgNW/ZnO (ZAZ) electrodes, significantly enhances the optoelectronic performance. Pyridine-functionalized ZAZ electrodes achieve a transmittance of 88.27%, sheet resistance (RSh) of 13.24 Ω.Sq-1, and an outstanding figure of merit (FoM) of 21.69 × 10-3 Ω-1 at 550 nm, outperforming conventional ITO electrodes while also reducing AgNW surface roughness. Through correlative analysis, we systematically elucidate work function modulation induced by interfacial pyridine dipoles. The pyridine-coated ZAZ electrodes exhibit environmental stability for up to 3 months under ambient conditions owing to a dense steric barrier to moisture, and thermal stability for up to 3 weeks at 90°C. The ZAZ electrode operates as a dual-function transparent electrode, simultaneously enabling efficient electron transport, macroscopic light-trapping, and a topologically embedded charge-collection interface. ITO-free OPVs incorporating these electrodes reach a power conversion efficiency (PCE) of 10.93% with a fill factor of 65.22%, exceeding ITO-based reference devices (PCE of 9.60%) at an active layer thickness of 250 nm. Resulting organic solar cells exhibit good operational stability under illumination and provide important insights for development of ITO-free, high-performing, low-cost, and scalable OPVs.",
+      "publishedDate": "2026-12-08T00:00:00Z",
+      "source": "OpenAlex",
+      "journal": "Small",
+      "url": "https://doi.org/10.1002/smll.77023",
+      "doi": "10.1002/smll.77023",
+      "citations": 0,
+      "metrics": {
+        "pce": "9.60%",
+        "ff": "65.22%"
+      },
+      "tags": [
+        "体相异质结",
+        "界面工程",
+        "稳定性",
+        "大面积制备"
+      ],
+      "fetchedAt": "2026-12-10T14:58:26.905Z"
     },
     {
       "id": "1f1a57d3a02240b7",
@@ -100,7 +235,7 @@
         "非富勒烯受体",
         "电荷传输与复合"
       ],
-      "fetchedAt": "2026-12-09T08:49:12.271Z"
+      "fetchedAt": "2026-12-10T14:58:26.907Z"
     },
     {
       "id": "490599ad51ab4797",
@@ -122,7 +257,7 @@
         "电荷传输与复合",
         "有机光探测器"
       ],
-      "fetchedAt": "2026-12-09T08:49:12.273Z"
+      "fetchedAt": "2026-12-10T14:58:26.908Z"
     },
     {
       "id": "af731c33a4f11abc",
@@ -155,7 +290,7 @@
         "分子动力学与形貌",
         "大面积制备"
       ],
-      "fetchedAt": "2026-12-09T08:49:12.273Z"
+      "fetchedAt": "2026-12-10T14:58:26.909Z"
     },
     {
       "id": "6ae946beaa951518",
@@ -190,7 +325,7 @@
         "分子动力学与形貌",
         "电荷传输与复合"
       ],
-      "fetchedAt": "2026-12-09T08:49:12.274Z"
+      "fetchedAt": "2026-12-10T14:58:26.910Z"
     },
     {
       "id": "d83a0d841daad5d8",
@@ -229,7 +364,7 @@
         "分子动力学与形貌",
         "稳定性"
       ],
-      "fetchedAt": "2026-12-09T08:49:12.274Z"
+      "fetchedAt": "2026-12-10T14:58:26.910Z"
     },
     {
       "id": "3ab8c60dab2fabba",
@@ -267,7 +402,7 @@
         "绿色溶剂",
         "电荷传输与复合"
       ],
-      "fetchedAt": "2026-12-09T08:49:12.274Z"
+      "fetchedAt": "2026-12-10T14:58:26.910Z"
     },
     {
       "id": "e8b27462fc1154e9",
@@ -303,7 +438,7 @@
         "界面工程",
         "电荷传输与复合"
       ],
-      "fetchedAt": "2026-12-09T08:49:12.275Z"
+      "fetchedAt": "2026-12-10T14:58:26.911Z"
     },
     {
       "id": "be113a51e8d42e51",
@@ -335,7 +470,7 @@
         "大面积制备",
         "有机光探测器"
       ],
-      "fetchedAt": "2026-12-09T08:49:12.275Z"
+      "fetchedAt": "2026-12-10T14:58:26.911Z"
     },
     {
       "id": "d7134897a9808372",
@@ -377,7 +512,7 @@
         "分子动力学与形貌",
         "电荷传输与复合"
       ],
-      "fetchedAt": "2026-12-09T08:49:12.276Z"
+      "fetchedAt": "2026-12-10T14:58:26.914Z"
     },
     {
       "id": "2062e657178a48ee",
@@ -634,7 +769,7 @@
         "非富勒烯受体",
         "分子动力学与形貌"
       ],
-      "fetchedAt": "2026-12-09T08:49:12.093Z"
+      "fetchedAt": "2026-12-10T14:58:26.435Z"
     },
     {
       "id": "791eec337dd033e9",
@@ -667,7 +802,7 @@
         "分子动力学与形貌",
         "电荷传输与复合"
       ],
-      "fetchedAt": "2026-12-09T08:49:12.093Z"
+      "fetchedAt": "2026-12-10T14:58:26.435Z"
     },
     {
       "id": "f49b8b3d42d96c02",
@@ -695,7 +830,7 @@
         "界面工程",
         "电荷传输与复合"
       ],
-      "fetchedAt": "2026-12-09T08:49:12.094Z"
+      "fetchedAt": "2026-12-10T14:58:26.436Z"
     },
     {
       "id": "548fe8504466455b",
@@ -717,7 +852,7 @@
       "tags": [
         "有机光伏综合"
       ],
-      "fetchedAt": "2026-12-09T08:49:12.094Z"
+      "fetchedAt": "2026-12-10T14:58:26.436Z"
     },
     {
       "id": "90ce20f6fd69fa24",
@@ -768,7 +903,7 @@
         "稳定性",
         "大面积制备"
       ],
-      "fetchedAt": "2026-12-09T08:49:12.094Z"
+      "fetchedAt": "2026-12-10T14:58:26.436Z"
     },
     {
       "id": "b3ee6f6e634e2592",
@@ -790,7 +925,7 @@
       "tags": [
         "有机光伏综合"
       ],
-      "fetchedAt": "2026-12-09T08:49:12.094Z"
+      "fetchedAt": "2026-12-10T14:58:26.437Z"
     },
     {
       "id": "d224a69d8ba11e00",
@@ -812,7 +947,7 @@
         "非富勒烯受体",
         "电荷传输与复合"
       ],
-      "fetchedAt": "2026-12-09T08:49:12.094Z"
+      "fetchedAt": "2026-12-10T14:58:26.437Z"
     },
     {
       "id": "edf1aecf91009286",
@@ -836,7 +971,7 @@
         "分子动力学与形貌",
         "稳定性"
       ],
-      "fetchedAt": "2026-12-09T08:49:12.094Z"
+      "fetchedAt": "2026-12-10T14:58:26.437Z"
     },
     {
       "id": "8441c131bbe184e9",
@@ -867,7 +1002,7 @@
         "电荷传输与复合",
         "稳定性"
       ],
-      "fetchedAt": "2026-12-09T08:49:12.095Z"
+      "fetchedAt": "2026-12-10T14:58:26.437Z"
     },
     {
       "id": "6866fb00e6e4ec96",
@@ -901,7 +1036,7 @@
         "分子动力学与形貌",
         "大面积制备"
       ],
-      "fetchedAt": "2026-12-09T08:49:12.095Z"
+      "fetchedAt": "2026-12-10T14:58:26.438Z"
     },
     {
       "id": "69cea9f2758da909",
@@ -935,7 +1070,7 @@
         "电荷传输与复合",
         "稳定性"
       ],
-      "fetchedAt": "2026-12-09T08:49:12.095Z"
+      "fetchedAt": "2026-12-10T14:58:26.438Z"
     },
     {
       "id": "9c45314328019e6b",
@@ -955,7 +1090,7 @@
         "电荷传输与复合",
         "稳定性"
       ],
-      "fetchedAt": "2026-12-09T08:49:12.095Z"
+      "fetchedAt": "2026-12-10T14:58:26.438Z"
     },
     {
       "id": "dbf5f43a19a350de",
@@ -993,7 +1128,7 @@
         "分子动力学与形貌",
         "电荷传输与复合"
       ],
-      "fetchedAt": "2026-12-09T08:49:12.095Z"
+      "fetchedAt": "2026-12-10T14:58:26.438Z"
     },
     {
       "id": "bb401387f6c42966",
@@ -1032,7 +1167,7 @@
         "稳定性",
         "大面积制备"
       ],
-      "fetchedAt": "2026-12-09T08:49:12.095Z"
+      "fetchedAt": "2026-12-10T14:58:26.438Z"
     },
     {
       "id": "bfebc9e5d56ccb28",
@@ -1059,7 +1194,7 @@
         "非富勒烯受体",
         "电荷传输与复合"
       ],
-      "fetchedAt": "2026-12-09T08:49:12.095Z"
+      "fetchedAt": "2026-12-10T14:58:26.439Z"
     },
     {
       "id": "817bbca1c8613b61",
@@ -1086,7 +1221,7 @@
         "非富勒烯受体",
         "电荷传输与复合"
       ],
-      "fetchedAt": "2026-12-09T08:49:12.095Z"
+      "fetchedAt": "2026-12-10T14:58:26.439Z"
     },
     {
       "id": "53dff28e4dd65672",
@@ -1107,7 +1242,7 @@
         "界面工程",
         "电荷传输与复合"
       ],
-      "fetchedAt": "2026-12-09T08:49:12.096Z"
+      "fetchedAt": "2026-12-10T14:58:26.439Z"
     },
     {
       "id": "c206cb9007fad2a3",
@@ -1135,7 +1270,7 @@
         "界面工程",
         "稳定性"
       ],
-      "fetchedAt": "2026-12-09T08:49:12.096Z"
+      "fetchedAt": "2026-12-10T14:58:26.439Z"
     },
     {
       "id": "4502ab53f907e9d1",
@@ -1156,7 +1291,7 @@
         "体相异质结",
         "分子动力学与形貌"
       ],
-      "fetchedAt": "2026-12-09T08:49:12.096Z"
+      "fetchedAt": "2026-12-10T14:58:26.439Z"
     },
     {
       "id": "5a54e02a856f5bc7",
@@ -1197,7 +1332,7 @@
         "分子动力学与形貌",
         "大面积制备"
       ],
-      "fetchedAt": "2026-12-09T08:49:12.096Z"
+      "fetchedAt": "2026-12-10T14:58:26.440Z"
     },
     {
       "id": "cbf16a3e5280915b",
@@ -1221,7 +1356,7 @@
       "tags": [
         "有机光伏综合"
       ],
-      "fetchedAt": "2026-12-09T08:49:12.096Z"
+      "fetchedAt": "2026-12-10T14:58:26.441Z"
     },
     {
       "id": "077a16b5342142ee",
@@ -1247,7 +1382,7 @@
         "非富勒烯受体",
         "稳定性"
       ],
-      "fetchedAt": "2026-12-09T08:49:12.096Z"
+      "fetchedAt": "2026-12-10T14:58:26.441Z"
     },
     {
       "id": "b31256c01294b25c",
@@ -1279,7 +1414,7 @@
       "tags": [
         "体相异质结"
       ],
-      "fetchedAt": "2026-12-09T08:49:12.096Z"
+      "fetchedAt": "2026-12-10T14:58:26.441Z"
     },
     {
       "id": "84bf0e485c8728e9",
@@ -1299,7 +1434,7 @@
         "聚合物太阳能电池",
         "电荷传输与复合"
       ],
-      "fetchedAt": "2026-12-09T08:49:12.096Z"
+      "fetchedAt": "2026-12-10T14:58:26.441Z"
     },
     {
       "id": "6a6643f8a28d8ab7",
@@ -1326,7 +1461,7 @@
       "tags": [
         "电荷传输与复合"
       ],
-      "fetchedAt": "2026-12-09T08:49:12.097Z"
+      "fetchedAt": "2026-12-10T14:58:26.442Z"
     },
     {
       "id": "d691ae581c3383d2",
@@ -1346,7 +1481,7 @@
         "稳定性",
         "钙钛矿-有机叠层"
       ],
-      "fetchedAt": "2026-12-09T08:49:12.097Z"
+      "fetchedAt": "2026-12-10T14:58:26.442Z"
     },
     {
       "id": "e6db1ba46e5972de",
@@ -1381,7 +1516,7 @@
         "电荷传输与复合",
         "稳定性"
       ],
-      "fetchedAt": "2026-12-09T08:49:12.097Z"
+      "fetchedAt": "2026-12-10T14:58:26.442Z"
     },
     {
       "id": "ad9ab05cdb1cfff3",
@@ -1405,7 +1540,7 @@
         "体相异质结",
         "分子动力学与形貌"
       ],
-      "fetchedAt": "2026-12-09T08:49:12.097Z"
+      "fetchedAt": "2026-12-10T14:58:26.442Z"
     },
     {
       "id": "4a839a63006b69b0",
@@ -1435,7 +1570,7 @@
         "非富勒烯受体",
         "电荷传输与复合"
       ],
-      "fetchedAt": "2026-12-09T08:49:12.097Z"
+      "fetchedAt": "2026-12-10T14:58:26.442Z"
     }
   ]
 }
