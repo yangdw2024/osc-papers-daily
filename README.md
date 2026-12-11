@@ -1,5 +1,7 @@
 # OSC Papers Daily
 
+[![Release](https://img.shields.io/github/v/release/yangdw2024/osc-papers-daily?style=flat-square&color=2563eb&label=Release)](https://github.com/yangdw2024/osc-papers-daily/releases) [![CI](https://img.shields.io/github/actions/workflow/status/yangdw2024/osc-papers-daily/ci.yml?branch=main&style=flat-square&logo=githubactions&logoColor=white&label=CI)](https://github.com/yangdw2024/osc-papers-daily/actions/workflows/ci.yml) [![Website](https://img.shields.io/badge/Website-Live_Portal-2563eb?style=flat-square&logo=githubpages&logoColor=white)](https://yangdw2024.github.io/osc-papers-daily/) [![License](https://img.shields.io/github/license/yangdw2024/osc-papers-daily?style=flat-square)](LICENSE) [![Platform](https://img.shields.io/badge/platform-Windows_%7C_macOS_%7C_Linux-475569?style=flat-square)](https://yangdw2024.github.io/osc-papers-daily/)
+
 有机太阳能电池文献日报 — 零运维每日自动从 **OpenAlex**、**Crossref** 与 **arXiv** 追踪有机太阳能电池（OSC/OPV）顶刊与预印本论文，自动提取器件性能指标（PCE / $V_{\text{oc}}$ / $J_{\text{sc}}$ / FF / 活性层体系），并生成每日 Markdown 归档、RSS 订阅源与可检索 Web 界面。
 
 ## 核心特性（v2.0.0）
@@ -54,3 +56,10 @@ npm run dev           # 启动本地 Web 检索界面 (http://localhost:3000)
 ## 许可证
 
 MIT
+
+---
+
+## Governance & Resources
+
+- **Interactive Website**: [https://yangdw2024.github.io/osc-papers-daily/](https://yangdw2024.github.io/osc-papers-daily/)
+- **Trust & Policies**: [Security Policy](SECURITY.md) · [Contributing](CONTRIBUTING.md) · [Code of Conduct](CODE_OF_CONDUCT.md) · [Changelog](CHANGELOG.md)
