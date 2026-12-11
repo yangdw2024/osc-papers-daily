@@ -1,8 +1,8 @@
 {
-  "lastFetch": "2026-12-10T14:58:27.264Z",
-  "total": 51,
+  "lastFetch": "2026-12-11T15:59:05.469Z",
+  "total": 55,
   "sources": {
-    "OpenAlex": 17,
+    "OpenAlex": 19,
     "Crossref": 0,
     "arXiv": 29
   },
@@ -42,7 +42,7 @@
       "tags": [
         "非富勒烯受体"
       ],
-      "fetchedAt": "2026-12-10T14:58:26.610Z"
+      "fetchedAt": "2026-12-11T15:59:05.010Z"
     },
     {
       "id": "7277c24a8a440ef9",
@@ -78,7 +78,40 @@
         "三元体系",
         "分子动力学与形貌"
       ],
-      "fetchedAt": "2026-12-10T14:58:26.610Z"
+      "fetchedAt": "2026-12-11T15:59:05.013Z"
+    },
+    {
+      "id": "3ff47b89aca3064a",
+      "title": "Thermally driven face-on-to-edge-on reorganization in selenium-engineered A–D–A-type organic semiconductors enables solution-processed single-crystal-like thin films for high-mobility n-type transistors",
+      "authors": [
+        "Yung-Jing Xue",
+        "Kuo‐Hsiu Huang",
+        "Yu-Chi Huang",
+        "Chi‐Chun Tseng",
+        "Jun-Cheng Hong",
+        "Chia‐Lin Tsai",
+        "Kyohei Nakano",
+        "Keisuke Tajima",
+        "Lin Li-you",
+        "Kun-Han Lin",
+        "I‐Jui Hsu",
+        "Yi-Wei Tsai",
+        "Jhih-Min Lin",
+        "Cheng Yen-Ju"
+      ],
+      "abstract": "We report a molecular design strategy that enables thermodynamically driven packing reorganization in C-shaped ortho-benzodipyrrole-based A-D-A semiconductors through selenium-mediated heteroatom engineering. By systematically incorporating selenium into the molecular core and chlorine at the terminal groups, we construct a series of non-fullerene acceptors (NFAs) that allow direct investigation of the roles of heteroatom chemistry and molecular symmetry in governing thin-film assembly. Temperature-dependent in situ grazing-incidence wide-angle X-ray scattering (GIWAXS) reveals that selenium incorporation triggers a pronounced transition from a kinetically trapped face-on orientation to a thermodynamically favored edge-on packing upon thermal annealing, accompanied by the emergence of spot-like diffraction features and reduced π-π stacking distances indicative of enhanced crystalline coherence. In contrast, chlorination alone is insufficient to induce such reorganization, while double selenium incorporation enhances thermal activation energy that hinders domain growth. Notably, the asymmetric CB-Se-Cl achieves an optimal balance between intermolecular coupling and packing frustration, forming quasi-single-crystal thin films with extended crystalline domains. As a result, solution-processed organic field-effect transistors exhibit an outstanding electron mobility of 2.40 cm2 V-1 s-1, approaching single-crystal performance. This work establishes a structure-symmetry-interaction paradigm for directing thermally driven packing transitions and provides a general strategy for bridging the gap between solution-processed films and single-crystal charge transport.",
+      "publishedDate": "2027-01-01T00:00:00Z",
+      "source": "OpenAlex",
+      "journal": "Chemical Science",
+      "url": "https://doi.org/10.1039/d6sc07072h",
+      "doi": "10.1039/d6sc07072h",
+      "citations": 0,
+      "tags": [
+        "非富勒烯受体",
+        "分子动力学与形貌",
+        "电荷传输与复合"
+      ],
+      "fetchedAt": "2026-12-11T15:59:05.014Z"
     },
     {
       "id": "f4cab2ac1ab9c82d",
@@ -115,7 +148,61 @@
         "分子动力学与形貌",
         "电荷传输与复合"
       ],
-      "fetchedAt": "2026-12-10T14:58:26.904Z"
+      "fetchedAt": "2026-12-11T15:59:05.425Z"
+    },
+    {
+      "id": "f23ee6304601b519",
+      "title": "Amphiphilic Interactions in Organic Semiconductors Drive Clustering in Solution",
+      "authors": [
+        "Christine L. Mahajan",
+        "Enrique Daniel Gomez",
+        "Scott T. Milner"
+      ],
+      "abstract": "High-performance organic photovoltaics are fabricated through solution processing. Despite the importance of solution processing conditions, the driving factors of aggregation in solution during the preparation of bulk heterojunctions remain a subject of debate. Here, we investigate the local interactions that influence phase behavior and clustering dynamics of push-pull organic semiconductors in solution. Using virtual site coarse-grained force fields, we apply molecular dynamics to study semidilute solutions of polymer donor PM6 and small molecule acceptor Y6. Simulations of 3-5 μs reveal that organic semiconductor-solvent interactions add complexity to self-assembled structures beyond the maxim that alkyl chains solubilize recalcitrant conjugated cores. While Y6 moieties within the core avoid solvent, end groups readily interact with solvent molecules. PM6 oligomers do not form tight clusters like Y6. Their fused-ring moieties interact only briefly, and the short chains are sensitive to solvent quality. We probe the impact of solvent polarity on clustering, which reveals that electron-withdrawing groups play an important role in stabilizing molecules in increasingly polar solutions. These results shed light on bulk heterojunctions within the early stages of formation and provide insight into designing donor-acceptor-solvent systems.",
+      "publishedDate": "2026-12-10T00:00:00Z",
+      "source": "OpenAlex",
+      "journal": "ACS Applied Materials & Interfaces",
+      "url": "https://doi.org/10.1021/acsami.6c16412",
+      "doi": "10.1021/acsami.6c16412",
+      "citations": 0,
+      "metrics": {
+        "materials": [
+          "PM6",
+          "Y6"
+        ]
+      },
+      "tags": [
+        "非富勒烯受体",
+        "体相异质结",
+        "分子动力学与形貌"
+      ],
+      "fetchedAt": "2026-12-11T15:59:05.426Z"
+    },
+    {
+      "id": "a08df0bb85f8f7ed",
+      "title": "Donor and acceptor materials and device architectures for bulk heterojunction organic solar cells and their commercial prospects",
+      "authors": [
+        "Neeraj Kant",
+        "Pushpendra Singh"
+      ],
+      "abstract": "Bulk heterojunction (BHJ) organic solar cells (OSCs) combine solution processability, mechanical flexibility and tunable optical properties, which makes them attractive for applications in which rigid crystalline-silicon modules are impractical. This review provides a critical synthesis that links device physics, donor–acceptor materials, device architecture, operational stability and cost. The elementary steps of photocurrent generation (light absorption, exciton formation, charge-transfer-state-mediated dissociation, transport and collection) are first revisited together with the performance parameters that follow from them. We then examine how the transition from fullerene to non-fullerene acceptors (NFAs), combined with matched polymer donors, has reduced non-radiative voltage losses and extended absorption into the near-infrared, raising single-junction efficiencies to 21.0% (20.8% certified). Ternary blends are analysed in terms of the charge-transfer, energy-transfer, parallel-like and alloy mechanisms, with physical criteria for distinguishing them, and series- and parallel-connected tandem cells are compared using compiled and consistency-checked device data; two-terminal organic tandems have reached 21.5%. Operational stability remains the main barrier to commercialisation. We relate photochemical, morphological, interfacial and mechanical degradation to specific losses in short-circuit current density, open-circuit voltage and fill factor, and note that most reported lifetimes are extrapolations from accelerated tests on small, encapsulated cells. Finally, techno-economic and life-cycle studies are assessed: projected levelized costs of electricity and energy payback times are favourable but depend strongly on the assumed lifetime, on material costs (currently US$130–190 g − 1 for high-performance polymer donors) and on solvent choice. The limitations of the available evidence and priorities for future research are outlined.",
+      "publishedDate": "2026-12-10T00:00:00Z",
+      "source": "OpenAlex",
+      "journal": "Discover Chemistry.",
+      "url": "https://doi.org/10.1007/s44371-026-01149-8",
+      "doi": "10.1007/s44371-026-01149-8",
+      "citations": 0,
+      "tags": [
+        "非富勒烯受体",
+        "三元体系",
+        "体相异质结",
+        "电荷传输与复合",
+        "稳定性",
+        "大面积制备",
+        "钙钛矿-有机叠层",
+        "有机光探测器"
+      ],
+      "fetchedAt": "2026-12-11T15:59:05.428Z"
     },
     {
       "id": "57d405e4142d544c",
@@ -142,7 +229,7 @@
         "体相异质结",
         "有机光探测器"
       ],
-      "fetchedAt": "2026-12-10T14:58:26.904Z"
+      "fetchedAt": "2026-12-11T15:59:05.429Z"
     },
     {
       "id": "0e02670b7b7bc783",
@@ -175,7 +262,7 @@
         "稳定性",
         "有机光探测器"
       ],
-      "fetchedAt": "2026-12-10T14:58:26.905Z"
+      "fetchedAt": "2026-12-11T15:59:05.429Z"
     },
     {
       "id": "e036600c5385036a",
@@ -207,7 +294,7 @@
         "稳定性",
         "大面积制备"
       ],
-      "fetchedAt": "2026-12-10T14:58:26.905Z"
+      "fetchedAt": "2026-12-11T15:59:05.430Z"
     },
     {
       "id": "1f1a57d3a02240b7",
@@ -235,7 +322,7 @@
         "非富勒烯受体",
         "电荷传输与复合"
       ],
-      "fetchedAt": "2026-12-10T14:58:26.907Z"
+      "fetchedAt": "2026-12-11T15:59:05.430Z"
     },
     {
       "id": "490599ad51ab4797",
@@ -257,7 +344,7 @@
         "电荷传输与复合",
         "有机光探测器"
       ],
-      "fetchedAt": "2026-12-10T14:58:26.908Z"
+      "fetchedAt": "2026-12-11T15:59:05.431Z"
     },
     {
       "id": "af731c33a4f11abc",
@@ -290,7 +377,7 @@
         "分子动力学与形貌",
         "大面积制备"
       ],
-      "fetchedAt": "2026-12-10T14:58:26.909Z"
+      "fetchedAt": "2026-12-11T15:59:05.433Z"
     },
     {
       "id": "6ae946beaa951518",
@@ -325,7 +412,7 @@
         "分子动力学与形貌",
         "电荷传输与复合"
       ],
-      "fetchedAt": "2026-12-10T14:58:26.910Z"
+      "fetchedAt": "2026-12-11T15:59:05.434Z"
     },
     {
       "id": "d83a0d841daad5d8",
@@ -364,7 +451,7 @@
         "分子动力学与形貌",
         "稳定性"
       ],
-      "fetchedAt": "2026-12-10T14:58:26.910Z"
+      "fetchedAt": "2026-12-11T15:59:05.436Z"
     },
     {
       "id": "3ab8c60dab2fabba",
@@ -402,7 +489,7 @@
         "绿色溶剂",
         "电荷传输与复合"
       ],
-      "fetchedAt": "2026-12-10T14:58:26.910Z"
+      "fetchedAt": "2026-12-11T15:59:05.436Z"
     },
     {
       "id": "e8b27462fc1154e9",
@@ -438,7 +525,7 @@
         "界面工程",
         "电荷传输与复合"
       ],
-      "fetchedAt": "2026-12-10T14:58:26.911Z"
+      "fetchedAt": "2026-12-11T15:59:05.437Z"
     },
     {
       "id": "be113a51e8d42e51",
@@ -470,7 +557,7 @@
         "大面积制备",
         "有机光探测器"
       ],
-      "fetchedAt": "2026-12-10T14:58:26.911Z"
+      "fetchedAt": "2026-12-11T15:59:05.437Z"
     },
     {
       "id": "d7134897a9808372",
@@ -769,7 +856,7 @@
         "非富勒烯受体",
         "分子动力学与形貌"
       ],
-      "fetchedAt": "2026-12-10T14:58:26.435Z"
+      "fetchedAt": "2026-12-11T15:59:05.453Z"
     },
     {
       "id": "791eec337dd033e9",
@@ -802,7 +889,7 @@
         "分子动力学与形貌",
         "电荷传输与复合"
       ],
-      "fetchedAt": "2026-12-10T14:58:26.435Z"
+      "fetchedAt": "2026-12-11T15:59:05.453Z"
     },
     {
       "id": "f49b8b3d42d96c02",
@@ -830,7 +917,7 @@
         "界面工程",
         "电荷传输与复合"
       ],
-      "fetchedAt": "2026-12-10T14:58:26.436Z"
+      "fetchedAt": "2026-12-11T15:59:05.453Z"
     },
     {
       "id": "548fe8504466455b",
@@ -852,7 +939,7 @@
       "tags": [
         "有机光伏综合"
       ],
-      "fetchedAt": "2026-12-10T14:58:26.436Z"
+      "fetchedAt": "2026-12-11T15:59:05.453Z"
     },
     {
       "id": "90ce20f6fd69fa24",
@@ -903,7 +990,7 @@
         "稳定性",
         "大面积制备"
       ],
-      "fetchedAt": "2026-12-10T14:58:26.436Z"
+      "fetchedAt": "2026-12-11T15:59:05.453Z"
     },
     {
       "id": "b3ee6f6e634e2592",
@@ -925,7 +1012,7 @@
       "tags": [
         "有机光伏综合"
       ],
-      "fetchedAt": "2026-12-10T14:58:26.437Z"
+      "fetchedAt": "2026-12-11T15:59:05.453Z"
     },
     {
       "id": "d224a69d8ba11e00",
@@ -947,7 +1034,7 @@
         "非富勒烯受体",
         "电荷传输与复合"
       ],
-      "fetchedAt": "2026-12-10T14:58:26.437Z"
+      "fetchedAt": "2026-12-11T15:59:05.454Z"
     },
     {
       "id": "edf1aecf91009286",
@@ -971,7 +1058,32 @@
         "分子动力学与形貌",
         "稳定性"
       ],
-      "fetchedAt": "2026-12-10T14:58:26.437Z"
+      "fetchedAt": "2026-12-11T15:59:05.454Z"
+    },
+    {
+      "id": "54cf20e96e8d4d50",
+      "title": "Climate-Native Machine Learning for Annual Power Conversion Efficiency Forecasting of Organic Photovoltaic Donor Materials",
+      "authors": [
+        "Steve Cabrel Teguia Kouam",
+        "Rockefeller Rockefeller",
+        "Raoult Dabou Teukam",
+        "Jean-Pierre Tchapet Njafa",
+        "Patrick Sorrel Mvoto Kongo",
+        "Jean-Pierre Nguenang",
+        "Serge Guy Nana Engo"
+      ],
+      "abstract": "Virtual screening of organic photovoltaic (OPV) materials conventionally relies on electronic structure calculations at 298.15~K equilibrium geometries. However, operational environments in tropical sub-Saharan Africa subject devices to elevated temperatures and diurnal thermal stress, inducing conformational disorder that alters frontier orbital energies and reorganizational kinetics. We present a climate-native machine learning framework coupling quantum mechanical molecular dynamics with two-level surrogates to forecast annual power conversion efficiency (PCE) profiles. The framework integrates GFN2-xTB trajectories with 3D equivariant graph neural networks (GNNs) and sequential models conditioned on NASA POWER meteorological data. We demonstrate that Scharber formulations require proper irradiance normalization ($P_{in} = 100.0$mWcm$^{-2}$, peak efficiencies 6.56%) and non-fullerene acceptor parameterization. Screening 268 donors via Neyman allocation ($n_1=72$, $n_2=32$, $n_3=52$, $n_4=112$, SE($μ$) = 0.05%) with molecule-level stratification eliminates snapshot leakage. Equivariant GNN surrogates -- PaiNN (MAE $&lt; 0.035$~eV, $1050{\\times}$ speedup) and MACE (MAE $&lt; 0.030$~eV, $900{\\times}$ speedup) -- enable continuous property prediction along 120,600 snapshots. Sequential models trained on $[T_{cell}, G, RH2M, WS2M, E_{HOMO}, E_{gap}, PCE_{STC}]^T$ achieve 35%--48% error reduction versus static baselines. Zero-shot transferability across Douala, Yaound'e, and Maroua reveals regional variance and thermal limits ($T{cell,max} = 338.0$~K / $64.85,^{\\circ}$C). We introduce seasonal stability score $S_{stability} = \\max(0.0, 1.0 - σ_{PCE} / (μ_{PCE} + 10^{-6}))$ as a robust metric for thermally resilient OPV discovery.",
+      "publishedDate": "2026-08-09T16:03:01Z",
+      "source": "arXiv",
+      "journal": "arXiv Preprint",
+      "url": "http://arxiv.org/abs/2612.15493v1",
+      "arxivId": "2612.15493v1",
+      "tags": [
+        "非富勒烯受体",
+        "分子动力学与形貌",
+        "稳定性"
+      ],
+      "fetchedAt": "2026-12-11T15:59:05.454Z"
     },
     {
       "id": "8441c131bbe184e9",
@@ -1002,7 +1114,7 @@
         "电荷传输与复合",
         "稳定性"
       ],
-      "fetchedAt": "2026-12-10T14:58:26.437Z"
+      "fetchedAt": "2026-12-11T15:59:05.454Z"
     },
     {
       "id": "6866fb00e6e4ec96",
@@ -1036,7 +1148,7 @@
         "分子动力学与形貌",
         "大面积制备"
       ],
-      "fetchedAt": "2026-12-10T14:58:26.438Z"
+      "fetchedAt": "2026-12-11T15:59:05.454Z"
     },
     {
       "id": "69cea9f2758da909",
@@ -1070,7 +1182,7 @@
         "电荷传输与复合",
         "稳定性"
       ],
-      "fetchedAt": "2026-12-10T14:58:26.438Z"
+      "fetchedAt": "2026-12-11T15:59:05.454Z"
     },
     {
       "id": "9c45314328019e6b",
@@ -1090,7 +1202,7 @@
         "电荷传输与复合",
         "稳定性"
       ],
-      "fetchedAt": "2026-12-10T14:58:26.438Z"
+      "fetchedAt": "2026-12-11T15:59:05.454Z"
     },
     {
       "id": "dbf5f43a19a350de",
@@ -1128,7 +1240,7 @@
         "分子动力学与形貌",
         "电荷传输与复合"
       ],
-      "fetchedAt": "2026-12-10T14:58:26.438Z"
+      "fetchedAt": "2026-12-11T15:59:05.454Z"
     },
     {
       "id": "bb401387f6c42966",
@@ -1167,7 +1279,7 @@
         "稳定性",
         "大面积制备"
       ],
-      "fetchedAt": "2026-12-10T14:58:26.438Z"
+      "fetchedAt": "2026-12-11T15:59:05.455Z"
     },
     {
       "id": "bfebc9e5d56ccb28",
@@ -1194,7 +1306,7 @@
         "非富勒烯受体",
         "电荷传输与复合"
       ],
-      "fetchedAt": "2026-12-10T14:58:26.439Z"
+      "fetchedAt": "2026-12-11T15:59:05.455Z"
     },
     {
       "id": "817bbca1c8613b61",
@@ -1221,7 +1333,7 @@
         "非富勒烯受体",
         "电荷传输与复合"
       ],
-      "fetchedAt": "2026-12-10T14:58:26.439Z"
+      "fetchedAt": "2026-12-11T15:59:05.455Z"
     },
     {
       "id": "53dff28e4dd65672",
@@ -1242,7 +1354,7 @@
         "界面工程",
         "电荷传输与复合"
       ],
-      "fetchedAt": "2026-12-10T14:58:26.439Z"
+      "fetchedAt": "2026-12-11T15:59:05.455Z"
     },
     {
       "id": "c206cb9007fad2a3",
@@ -1270,7 +1382,7 @@
         "界面工程",
         "稳定性"
       ],
-      "fetchedAt": "2026-12-10T14:58:26.439Z"
+      "fetchedAt": "2026-12-11T15:59:05.455Z"
     },
     {
       "id": "4502ab53f907e9d1",
@@ -1291,7 +1403,7 @@
         "体相异质结",
         "分子动力学与形貌"
       ],
-      "fetchedAt": "2026-12-10T14:58:26.439Z"
+      "fetchedAt": "2026-12-11T15:59:05.455Z"
     },
     {
       "id": "5a54e02a856f5bc7",
@@ -1332,7 +1444,7 @@
         "分子动力学与形貌",
         "大面积制备"
       ],
-      "fetchedAt": "2026-12-10T14:58:26.440Z"
+      "fetchedAt": "2026-12-11T15:59:05.455Z"
     },
     {
       "id": "cbf16a3e5280915b",
@@ -1356,7 +1468,7 @@
       "tags": [
         "有机光伏综合"
       ],
-      "fetchedAt": "2026-12-10T14:58:26.441Z"
+      "fetchedAt": "2026-12-11T15:59:05.455Z"
     },
     {
       "id": "077a16b5342142ee",
@@ -1382,7 +1494,7 @@
         "非富勒烯受体",
         "稳定性"
       ],
-      "fetchedAt": "2026-12-10T14:58:26.441Z"
+      "fetchedAt": "2026-12-11T15:59:05.456Z"
     },
     {
       "id": "b31256c01294b25c",
@@ -1414,7 +1526,7 @@
       "tags": [
         "体相异质结"
       ],
-      "fetchedAt": "2026-12-10T14:58:26.441Z"
+      "fetchedAt": "2026-12-11T15:59:05.456Z"
     },
     {
       "id": "84bf0e485c8728e9",
@@ -1434,7 +1546,7 @@
         "聚合物太阳能电池",
         "电荷传输与复合"
       ],
-      "fetchedAt": "2026-12-10T14:58:26.441Z"
+      "fetchedAt": "2026-12-11T15:59:05.456Z"
     },
     {
       "id": "6a6643f8a28d8ab7",
@@ -1461,7 +1573,7 @@
       "tags": [
         "电荷传输与复合"
       ],
-      "fetchedAt": "2026-12-10T14:58:26.442Z"
+      "fetchedAt": "2026-12-11T15:59:05.456Z"
     },
     {
       "id": "d691ae581c3383d2",
@@ -1481,7 +1593,7 @@
         "稳定性",
         "钙钛矿-有机叠层"
       ],
-      "fetchedAt": "2026-12-10T14:58:26.442Z"
+      "fetchedAt": "2026-12-11T15:59:05.456Z"
     },
     {
       "id": "e6db1ba46e5972de",
@@ -1516,7 +1628,7 @@
         "电荷传输与复合",
         "稳定性"
       ],
-      "fetchedAt": "2026-12-10T14:58:26.442Z"
+      "fetchedAt": "2026-12-11T15:59:05.456Z"
     },
     {
       "id": "ad9ab05cdb1cfff3",
@@ -1540,7 +1652,7 @@
         "体相异质结",
         "分子动力学与形貌"
       ],
-      "fetchedAt": "2026-12-10T14:58:26.442Z"
+      "fetchedAt": "2026-12-11T15:59:05.456Z"
     },
     {
       "id": "4a839a63006b69b0",
