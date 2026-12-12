@@ -18,25 +18,25 @@
 ## 最新 OSC 文献速览
 
 <!-- OSC-DAILY-START -->
-> 最近更新：**2026-12-11**（累计收录 **55** 篇真实 OSC/OPV 文献 · [订阅 RSS](./public/feed.xml) · [每日 Markdown 归档](./data/daily/2026-12-11.md)）
+> 最近更新：**2026-12-12**（累计收录 **57** 篇真实 OSC/OPV 文献 · [订阅 RSS](./public/feed.xml) · [每日 Markdown 归档](./data/daily/2026-12-12.md)）
 
 | 发布日期 | 文献标题 | 期刊 / 来源 | 提取指标 / 体系 | 标签 |
 | :--- | :--- | :--- | :--- | :--- |
 | 2027-01-01 | [Optimisation of measurement and data analysis of time-resolved X-ray absorption spectroscopy of thin film organic semiconductors](https://doi.org/10.1039/d6fd00089d) | Faraday Discussions | Y6 | 非富勒烯受体 |
+| 2027-01-01 | [Substituent-engineered azoquinoline additives for efficient PM6:Y6 ternary organic solar cells](https://doi.org/10.1039/d6lf00192k) | RSC Applied Interfaces | PM6/Y6 | 非富勒烯受体, 三元体系 |
 | 2027-01-01 | [Tailoring aggregation pathways to narrow excited-state energetic disorder in ternary organic solar cells](https://doi.org/10.1039/d6ee06636d) | Energy & Environmental Science | PM6/L8-BO | 非富勒烯受体, 三元体系 |
 | 2027-01-01 | [Thermally driven face-on-to-edge-on reorganization in selenium-engineered A–D–A-type organic semiconductors enables solution-processed single-crystal-like thin films for high-mobility n-type transistors](https://doi.org/10.1039/d6sc07072h) | Chemical Science | — | 非富勒烯受体, 分子动力学与形貌 |
 | 2027-01-01 | [Morphology regulation via α-branched side-chain engineering of acceptors in ternary organic solar cells](https://doi.org/10.1039/d6qm01012a) | Materials Chemistry Frontiers | PM6/L8-BO | 非富勒烯受体, 三元体系 |
 | 2026-12-10 | [Amphiphilic Interactions in Organic Semiconductors Drive Clustering in Solution](https://doi.org/10.1021/acsami.6c16412) | ACS Applied Materials & Interfaces | PM6/Y6 | 非富勒烯受体, 体相异质结 |
-| 2026-12-10 | [Donor and acceptor materials and device architectures for bulk heterojunction organic solar cells and their commercial prospects](https://doi.org/10.1007/s44371-026-01149-8) | Discover Chemistry. | — | 非富勒烯受体, 三元体系 |
+| 2026-12-10 | [Donor and acceptor materials and device architectures for bulk heterojunction organic solar cells and their commercial prospects](https://doi.org/10.1007/s44371-026-01149-8) | Discover Chemistry | — | 非富勒烯受体, 三元体系 |
 | 2026-12-08 | [Low-Voltage Narrowband Near-Infrared Photomultiplication Photodetectors Realized by a Perovskite/Organic Hybrid Architecture](https://doi.org/10.31635/ccschem.026.202608219) | CCS Chemistry | — | 体相异质结, 有机光探测器 |
 | 2026-12-08 | [Amine-and phosphate-functionalized graphene in P3HT nanocomposite active layers for solution-processed organic photodetectors](https://doi.org/10.1088/1402-4896/aecc0c) | Physica Scripta | PEDOT:PSS | 非富勒烯受体, 体相异质结 |
 | 2026-12-08 | [Pyridine‐Modulated Silver Nanowire Transparent Electrodes for ITO‐Free Thick‐Film Organic Solar Cells](https://doi.org/10.1002/smll.77023) | Small | PCE 9.60% · FF 65.22% | 体相异质结, 界面工程 |
 | 2026-12-07 | [Fragment Permutation Approach for Designing Efficient Small-Molecule Materials in Organic Solar Cells](https://doi.org/10.1021/acsaem.6c03065) | ACS Applied Energy Materials | PM6 | 非富勒烯受体, 电荷传输与复合 |
 | 2026-12-07 | [Bifacial performance analysis of inverted double-absorber bulk heterojunction solar cells](https://doi.org/10.1016/j.nxener.2026.101238) | Next Energy | — | 非富勒烯受体, 体相异质结 |
+| 2026-12-07 | [Gradual bromination of conjugation-extended non-fullerene acceptors for optimized interactions and efficient organic solar cells](https://doi.org/10.1007/s11426-026-3986-8) | Science China Chemistry | — | 非富勒烯受体 |
 | 2026-12-04 | [Decoupling Transparency From Film Thickness: Optical Dilution Using a Transparent Insulator Filler Boosts Light Utilization Efficiency in Thick‐Film Semitransparent Organic Solar Cells](https://doi.org/10.5445/ir/1000199976) | Repository KITopen (Karlsruhe Institute of Technology) | PTQ10 | 体相异质结, 分子动力学与形貌 |
 | 2026-12-03 | [Composition-Controlled Charge-Separation Pathways in Langmuir–Schaefer PM6:Y6 Ultrathin Films](https://doi.org/10.1021/acs.langmuir.6c03641) | Langmuir | PM6/Y6 | 非富勒烯受体, 分子动力学与形貌 |
-| 2026-12-03 | [Fluorinated Benzothiophene-Terminated Guest Acceptor Improves Donor−Acceptor Intermixing for High-Efficiency and Thermally Stable Organic Photovoltaics](https://doi.org/10.1021/acs.chemmater.6c02397) | Chemistry of Materials | PM6/Y6 | 非富勒烯受体, 三元体系 |
-| 2026-12-03 | [Planar-Junction Organic Photovoltaics Incorporating Side-Chain-Engineered Small-Molecule Acceptors as the Third Component Processed with Non-Halogenated Solvent](https://doi.org/10.1021/acsaem.6c02704) | ACS Applied Energy Materials | PM6/Y7/L8-BO | 非富勒烯受体, 三元体系 |
 <!-- OSC-DAILY-END -->
 
 ## 快速开始
