@@ -4,7 +4,7 @@
     <title>OSC Papers Daily — 有机太阳能电池每日文献日报</title>
     <link>https://github.com/yangdw2024/osc-papers-daily</link>
     <description>Automated daily literature digest for organic solar cells (OSCs) from OpenAlex, Crossref, and arXiv.</description>
-    <lastBuildDate>Sun, 13 Dec 2026 14:02:54 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 15:07:37 GMT</lastBuildDate>
     <item>
       <title>Optimisation of measurement and data analysis of time-resolved X-ray absorption spectroscopy of thin film organic semiconductors</title>
       <link>https://doi.org/10.1039/d6fd00089d</link>
@@ -39,6 +39,27 @@
       <guid isPermaLink="false">10.1039/d6qm01012a</guid>
       <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
       <description>[Materials Chemistry Frontiers] (PM6/L8-BO) An α-branched 1-ethylpropyl side-chain strategy regulates the crystallization of Y-C 5. As a guest in PM6:L8-BO ternary OSCs, Y-C 5 refines morphology and balances charge transport, yielding 18.52% PCE and 76.3% FF.</description>
+    </item>
+    <item>
+      <title>New designed non-fullerene acceptors for organic solar cells: DFT computational approach</title>
+      <link>https://doi.org/10.1080/00268976.2026.2776080</link>
+      <guid isPermaLink="false">10.1080/00268976.2026.2776080</guid>
+      <pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate>
+      <description>[Molecular Physics] No abstract indexed yet — click through to view the full article.</description>
+    </item>
+    <item>
+      <title>Surface defect passivation and interfacial engineering of ZnO electron transport layers via a mononuclear palladium(I)-NHC metalloradical for stable inverted organic solar cells</title>
+      <link>https://doi.org/10.1016/j.mssp.2026.111513</link>
+      <guid isPermaLink="false">10.1016/j.mssp.2026.111513</guid>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
+      <description>[Materials Science in Semiconductor Processing] The surface of solution-processed zinc oxide (ZnO) electron transport layers (ETLs) in inverted organic solar cells (IOSCs) is plagued by oxygen vacancies, hydroxyl-related trap states, and photocatalytic generation of reactive oxygen species (ROS) that simultaneously degrade device efficiency and operational lifetime. Here we introduce a stable, mononuclear palladium(I) N-heterocyclic carbene (NHC) metalloradical, [Pd(IPr Cl ) 2 ][PF 6 ], as a multifunctional surface modifier for ZnO ETLs in P3HT:PC 60 BM-based IOSCs. Atomic force microscopy (AFM) reveals that the Pd(I) interlayer promotes dramatically smoother active layer growth compared to bare ZnO and the benchmark polyethylenimine-ethoxylated (PEIE) interlayer, with R rms roughness of 1.69 ± 0.31 nm for the ZnO/Pd(I)/active layer stack: a 70% reduction relative to bare ZnO/active layer (5.70 ± 0.82 nm) and 40% lower than ZnO/PEIE/active layer (2.82 ± 0.31 nm). Optimized devices achieve a power conversion efficiency (PCE) of 3.29%, a 50% improvement over bare ZnO (2.20%) driven primarily by a 40% increase in short-circuit current density (J SC ). Drift-diffusion simulations confirm that this gain arises from simultaneous suppression of near-interface trap-assisted (SRH) recombination and bulk Langevin recombination. Critically, unencapsulated devices exhibit superior operational photostability under continuous 1 Sun illumination, which we attribute to the radical-scavenging activity of the Pd(I) complex against ZnO-photogenerated ROS, consistent with its reversible reaction with O 2 observed by electron paramagnetic resonance (EPR) spectroscopy. This work introduces organometallic metalloradicals as a new class of multifunctional interlayer materials for interfacial engineering in organic photovoltaics.</description>
+    </item>
+    <item>
+      <title>Efficient organic solar cells based on a ternary active layer using medium- and narrow-bandgap unfused ring nonfullerene acceptors</title>
+      <link>https://doi.org/10.1016/j.apmt.2026.103537</link>
+      <guid isPermaLink="false">10.1016/j.apmt.2026.103537</guid>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
+      <description>[Applied Materials Today] No abstract indexed yet — click through to view the full article.</description>
     </item>
     <item>
       <title>Amphiphilic Interactions in Organic Semiconductors Drive Clustering in Solution</title>
@@ -333,27 +354,6 @@
       <guid isPermaLink="false">2512.16390v1</guid>
       <pubDate>Thu, 18 Dec 2025 10:35:37 GMT</pubDate>
       <description>[arXiv Preprint] Tailoring the nanomorphology of organic photoactive layers through a specialized chain of processing steps is an imperative challenge on the path towards reliable and performant organic electronic manufacturing. This hurdle generally proves delicate to be overcome, as organic materials can be subject to many different phase transformation phenomena that are able to interfere with each other and produce a wide variety of morphological configurations with distinct structural, mechanical, and optoelectronic properties. A typical combination of such mechanisms, which the present systems are often prone to, and which is complex to investigate experimentally at the nanoscale, is the phase separation resulting from the interplay between amorphous demixing and crystallization. In this work, an in-house Phase-Field modeling framework is employed to simulate and, consequently, explain the phenomenological behavior of a photoactive bulk heterojunction during a thermal annealing treatment. The model predictions are validated against available electron microscopy imaging of the nanostructural evolution during the process. It is demonstrated that the simulations can successfully provide a detailed comprehension of crystal nucleation and growth shaped by amorphous spinodal decomposition, so as to yield valuable insights for physically-based morphology control. In addition, this study shows the relevance of extensive thermodynamic and kinetic characterizations of organic semiconductor mixtures (e.g., phase diagram assessments, surface tension measurements, composition-dependent molecular diffusivity evaluations) for the associated field of research.</description>
-    </item>
-    <item>
-      <title>Understanding the effect of drying time in process-structure-performance relationships for PM6-Y6 organic solar cells</title>
-      <link>http://arxiv.org/abs/2512.15638v1</link>
-      <guid isPermaLink="false">2512.15638v1</guid>
-      <pubDate>Wed, 17 Dec 2025 17:48:42 GMT</pubDate>
-      <description>[arXiv Preprint] (PM6/Y6) Making solution-cast organic solar cells industrially available generally comes at the cost of significant performance losses compared to device prototypes manufactured under laboratory conditions. Adjusting solvent evaporation kinetics is postulated to recover efficiency. Yet, a comprehensive characterization of their effect, independently of other property-defining parameters, is lacking. Thus, the present objective is to isolate the influence of the solvent drying rate on solution-deposited organic active layer nanomorphologies and performances. To this end, a specially designed gas quenching technique is employed to fabricate PM6:Y6 donor-acceptor films under systematic variations of evaporation conditions. Using an extensive investigation protocol that combines insights from numerical simulations and experimental measurements, process-structure-performance relationships are unraveled. It is found that higher drying rates imply finer and more dispersed nanomorphologies with increased fractions of amorphous material. This enhances electric charge generation, thereby improving short-circuit current density and overall cell performance. The open-circuit voltage is also boosted under accelerated evaporation due to changes in the aggregation mode of the Y6 small molecule that induce higher effective bandgaps. The results demonstrate that the developed gas-quenching technique is a valuable tool for optimizing the performance of upscaled organic photovoltaics, as it is readily compatible with high-throughput equipment, such as roll-to-roll coating machines.</description>
-    </item>
-    <item>
-      <title>CycleChemist: A Dual-Pronged Machine Learning Framework for Organic Photovoltaic Discovery</title>
-      <link>http://arxiv.org/abs/2511.19500v2</link>
-      <guid isPermaLink="false">2511.19500v2</guid>
-      <pubDate>Sun, 23 Nov 2025 16:31:11 GMT</pubDate>
-      <description>[arXiv Preprint] Organic photovoltaic (OPV) materials offer a promising path toward sustainable energy generation, but their development is limited by the difficulty of identifying high performance donor and acceptor pairs with strong power conversion efficiencies (PCEs). Existing design strategies typically focus on either the donor or the acceptor alone, rather than using a unified approach capable of modeling both components. In this work, we introduce a dual machine learning framework for OPV discovery that combines predictive modeling with generative molecular design. We present the Organic Photovoltaic Donor Acceptor Dataset (OPV2D), the largest curated dataset of its kind, containing 2000 experimentally characterized donor acceptor pairs. Using this dataset, we develop the Organic Photovoltaic Classifier (OPVC) to predict whether a material exhibits OPV behavior, and a hierarchical graph neural network that incorporates multi task learning and donor acceptor interaction modeling. This framework includes the Molecular Orbital Energy Estimator (MOE2) for predicting HOMO and LUMO energy levels, and the Photovoltaic Performance Predictor (P3) for estimating PCE. In addition, we introduce the Material Generative Pretrained Transformer (MatGPT) to produce synthetically accessible organic semiconductors, guided by a reinforcement learning strategy with three objective policy optimization. By linking molecular representation learning with performance prediction, our framework advances data driven discovery of high performance OPV materials.</description>
-    </item>
-    <item>
-      <title>Generative Machine Learning Models for the Deconvolution of Charge Carrier Dynamics in Organic Photovoltaic Cells</title>
-      <link>http://arxiv.org/abs/2511.01118v1</link>
-      <guid isPermaLink="false">2511.01118v1</guid>
-      <pubDate>Sun, 02 Nov 2025 23:32:05 GMT</pubDate>
-      <description>[arXiv Preprint] (PCBM) Charge carrier dynamics critically affect the efficiency and stability of organic photovoltaic devices, but they are challenging to model with traditional analytical methods. We introduce \b{eta}-Linearly Decoded Latent Ordinary Differential Equations (\b{eta}-LLODE), a machine learning framework that disentangles and reconstructs extraction dynamics from time-resolved charge extraction measurements of P3HT:PCBM cells. This model enables the isolated analysis of the underlying charge carrier behaviour, which was found to be well described by a compressed exponential decay. Furthermore, the learnt interpretable latent space enables simulation, including both interpolation and extrapolation of experimental measurement conditions, offering a predictive tool for solar cell research to support device study and optimisation.</description>
     </item>
   </channel>
 </rss>
