@@ -1,12 +1,35 @@
 {
-  "lastFetch": "2026-12-15T19:57:09.467Z",
-  "total": 60,
+  "lastFetch": "2026-12-16T12:00:18.930Z",
+  "total": 67,
   "sources": {
-    "OpenAlex": 0,
+    "OpenAlex": 25,
     "Crossref": 0,
-    "arXiv": 29
+    "arXiv": 0
   },
   "papers": [
+    {
+      "id": "64e77162b96081d1",
+      "title": "What makes a good photoactive monomer: insights from excited state analysis",
+      "authors": [
+        "Marta Gałyńska",
+        "Sourian Toranjipour",
+        "Paweł Tecmer",
+        "Carl Svennerstedt",
+        "Johann Lüder",
+        "Iulia Emilia Brumboiu"
+      ],
+      "abstract": "The computational design of copolymers for organic photovoltaics involves several layers of screening: identification of promising donor (D) and acceptor (A) building blocks, screening of monomers, and excited-state analysis of longer oligomers.",
+      "publishedDate": "2027-01-01T00:00:00Z",
+      "source": "OpenAlex",
+      "journal": "Journal of Materials Chemistry A",
+      "url": "https://doi.org/10.1039/d6ta07313a",
+      "doi": "10.1039/d6ta07313a",
+      "citations": 0,
+      "tags": [
+        "有机光伏综合"
+      ],
+      "fetchedAt": "2026-12-16T11:59:59.451Z"
+    },
     {
       "id": "76db5f0d2d47f626",
       "title": "Optimisation of measurement and data analysis of time-resolved X-ray absorption spectroscopy of thin film organic semiconductors",
@@ -42,7 +65,7 @@
       "tags": [
         "非富勒烯受体"
       ],
-      "fetchedAt": "2026-12-14T15:07:35.644Z"
+      "fetchedAt": "2026-12-16T11:59:59.452Z"
     },
     {
       "id": "418e83dca5f064f3",
@@ -76,7 +99,7 @@
         "三元体系",
         "体相异质结"
       ],
-      "fetchedAt": "2026-12-14T15:07:35.646Z"
+      "fetchedAt": "2026-12-16T11:59:59.454Z"
     },
     {
       "id": "7277c24a8a440ef9",
@@ -112,7 +135,7 @@
         "三元体系",
         "分子动力学与形貌"
       ],
-      "fetchedAt": "2026-12-14T15:07:35.646Z"
+      "fetchedAt": "2026-12-16T11:59:59.454Z"
     },
     {
       "id": "3ff47b89aca3064a",
@@ -145,7 +168,7 @@
         "分子动力学与形貌",
         "电荷传输与复合"
       ],
-      "fetchedAt": "2026-12-14T15:07:36.361Z"
+      "fetchedAt": "2026-12-16T12:00:00.076Z"
     },
     {
       "id": "f4cab2ac1ab9c82d",
@@ -182,7 +205,189 @@
         "分子动力学与形貌",
         "电荷传输与复合"
       ],
-      "fetchedAt": "2026-12-14T15:07:36.361Z"
+      "fetchedAt": "2026-12-16T12:00:00.076Z"
+    },
+    {
+      "id": "a13aa6839f82c5eb",
+      "title": "Micro emulsion-assisted formation and thermally driven morphology evolution of P3P6T: PCBM bulk heterojunctions via ultrasonic spray deposition for application in organic solar cells",
+      "authors": [
+        "Mahendra B Patil",
+        "Hemant S. Tarkas",
+        "SJ Patil",
+        "Sandesh Jadkar",
+        "Jaydeep V. Sali"
+      ],
+      "abstract": "Aqueous-processable conjugated polymers offer an environment-friendly pathway for organic solar cell fabrication. In this work, a bulk-heterojunction(BHJ) comprising water soluble poly(3-(potassium-6-hexanoate) thiophene-2,5-diyl) (P3P6T) as donor and(6,6(-phenyl-C-61-butyric acid methyl ester)) (PCBM) as acceptor was synthesized using a microemulsion approach in combination with ultrasonic spray deposition. Two orthogonal solvents, water for P3P6T and dichlorobenzene for PCBM were used. These were mixed with isopropanol in specific proportions, to form a stable microemulsion. Use of orthogonal solvents for the donor and acceptor enabled controlled separation of donor–acceptor pure phases during spray deposition. Morphological and optical studies revealed that as-deposited films exhibited submicron sized PCBM islands. Short-time thermal annealing (120 °C, 5 min) promoted interfacial diffusion and the formation of continuous interpenetrating donor–acceptor networks, as evidenced by red-shifted absorption and strong photoluminescence quenching. Prolonged annealing led to over-coarsening and reduced interfacial areas. The optimized device, with structure ITO/PEDOT:PSS/P3HT/P3P6T:PCBM/ PCBM /Al, achieved a power conversion efficiency of 2.56% with Voc = 0.56 V, Jsc = 11.31 mA cm⁻², and FF = 40.4%. The study demonstrates that microemulsion-assisted ultrasonic spray deposition enables morphology control in aqueous-processable BHJ systems and provides a scalable route for environmentally friendly OPV fabrication. Relevance Summary: This work is focused on a novel microemulsion-assisted ultrasonic spray approach, which uses orthogonal solvents and a co-solvent to precisely control donor–acceptor morphology in aqueous-processable BHJ systems. Unlike prior studies, it allows tunable, pure and optimized submicron scale phase separation, which is an essential factor for BHJ based optoelectronic devices. This work advances scalable, eco-friendly fabrication of organic solar cells with enhanced morphology control.",
+      "publishedDate": "2026-12-15T00:00:00Z",
+      "source": "OpenAlex",
+      "journal": "Journal of Materials Science Materials in Electronics",
+      "url": "https://doi.org/10.1007/s10854-026-19120-9",
+      "doi": "10.1007/s10854-026-19120-9",
+      "citations": 0,
+      "metrics": {
+        "pce": "2.56%",
+        "voc": "0.56 V",
+        "jsc": "11.31 mA/cm²",
+        "ff": "40.4%",
+        "materials": [
+          "PCBM",
+          "PEDOT:PSS"
+        ]
+      },
+      "tags": [
+        "体相异质结",
+        "分子动力学与形貌",
+        "聚合物太阳能电池",
+        "界面工程",
+        "大面积制备"
+      ],
+      "fetchedAt": "2026-12-16T12:00:00.077Z"
+    },
+    {
+      "id": "11f5e44f65e5c33f",
+      "title": "A Review of Emerging Solar Cell Materials for Next-Generation Photovoltaic Applications",
+      "authors": [
+        "Patel Gauri",
+        "Balar Prutha",
+        "Patel Deep",
+        "Prajapati Dhruv",
+        "Christian Walsh"
+      ],
+      "abstract": "Photovoltaic (PV) technology is central to the global transition toward renewable electricity, and while crystalline silicon continues to dominate commercial deployment, a new generation of absorber materials is rapidly closing the gap on efficiency, cost, and versatility. This paper reviews the current state of four major emerging solar cell material families — halide perovskites, perovskite-silicon tandem architectures, thin-film chalcogenides (CIGS and CdTe), organic photovoltaics based on non-fullerene acceptors, and colloidal quantum dot solar cells. Drawing on recent certified efficiency records, stability studies, and commercialisation reports published largely between 2023 and 2026, the review synthesises thematic findings, compares the technologies against efficiency, stability, toxicity, and manufacturing-readiness criteria, and identifies persistent research gaps. Single-junction perovskite cells have reached certified efficiencies above 27 percent and perovskite-silicon tandems have exceeded the single-junction Shockley-Queisser limit at above 34 percent, yet intrinsic moisture, thermal, and light-induced degradation, together with lead toxicity, remain the principal barriers to large-scale deployment. Thin-film chalcogenides offer proven durability but efficiencies below the perovskite frontier, while organic and quantum dot cells trail in efficiency but offer unique advantages in flexibility, transparency, and low-temperature processing. The review concludes that hybrid strategies — combining perovskite absorbers with silicon or chalcogenide platforms, encapsulation engineering, and lead-free compositional research represent the most promising pathway toward durable, high-efficiency, next-generation photovoltaic modules.",
+      "publishedDate": "2026-12-15T00:00:00Z",
+      "source": "OpenAlex",
+      "journal": "Zenodo (CERN European Organization for Nuclear Research)",
+      "url": "https://doi.org/10.5281/zenodo.25236476",
+      "doi": "10.5281/zenodo.25236476",
+      "citations": 0,
+      "tags": [
+        "非富勒烯受体",
+        "稳定性",
+        "大面积制备",
+        "钙钛矿-有机叠层"
+      ],
+      "fetchedAt": "2026-12-16T12:00:00.077Z"
+    },
+    {
+      "id": "48b2a31770230690",
+      "title": "Stability of Y6-Based Non-Fullerene Acceptors in Organic Solar Cells: Molecular Design Strategies and Degradation Mechanisms",
+      "authors": [
+        "Mohammad Hossein Sheikhzade",
+        "Eiman Alibakhshi",
+        "Armaghan Moghaddam",
+        "Morteza Ehsani",
+        "Muhammad Naqvi",
+        "Ali Altaee",
+        "Hossein Ali Khonakdar"
+      ],
+      "abstract": "Y6 and related non-fullerene acceptors have raised the efficiency of organic solar cells, but sustained operation remains limited by molecular reactions, blend-morphology evolution and interface degradation. This review links molecular modification to changes in packing or reactivity, the observed degradation pathway and the practical limitation of the proposed remedy. Core, side-chain and terminal-group engineering are considered alongside photochemical, chemical and thermal degradation, blend formulation, transport layers and electrodes. Quantitative examples distinguish measured aging from lifetime extrapolation and separate non-radiative voltage loss from optical and transport losses. Comparisons across single-junction, ternary, flexible, tandem and sensing devices show why stability results cannot be transferred between architectures without matched stress conditions and failure criteria. The analysis also considers synthetic complexity, solubility, composition sensitivity and processing burden, identifying efficiency gains most likely to persist under realistic operation.",
+      "publishedDate": "2026-12-15T00:00:00Z",
+      "source": "OpenAlex",
+      "journal": "npj Materials Degradation",
+      "url": "https://doi.org/10.1038/s41529-026-00915-4",
+      "doi": "10.1038/s41529-026-00915-4",
+      "citations": 0,
+      "metrics": {
+        "materials": [
+          "Y6"
+        ]
+      },
+      "tags": [
+        "非富勒烯受体",
+        "三元体系",
+        "分子动力学与形貌",
+        "界面工程",
+        "电荷传输与复合",
+        "稳定性",
+        "钙钛矿-有机叠层"
+      ],
+      "fetchedAt": "2026-12-16T12:00:00.077Z"
+    },
+    {
+      "id": "311facfc4d214db8",
+      "title": "Semi‐Transparent Organic Photovoltaics for Smart Agriculture: Spectral Engineering, Bio‐Based Electronics, and System Integration",
+      "authors": [
+        "Linghui Qi",
+        "Liujia Fan",
+        "Chenxi He",
+        "Yu Xiao",
+        "Shanyu Cui",
+        "Vakhobjon Kuvondikov",
+        "Sunsun Li",
+        "Wenchao Zhao",
+        "Changlei Xia"
+      ],
+      "abstract": "The growing demand for sustainable food production has prompted increasing interest in integrating renewable energy and environmentally friendly electronics into agricultural systems. This review examines recent progress in semi‐transparent organic photovoltaics (ST‐OPVs), biomass‐derived electronics, and their integration into smart agriculture under the concept of “From Nature, Back to Nature.” First, we discuss spectral engineering strategies for ST‐OPVs that enable electricity generation while maintaining sufficient light transmission for crop photosynthesis, with particular emphasis on balancing photovoltaic performance and plant growth. We then review the use of biomass‐derived materials in biodegradable sensors and other electronic devices, highlighting their potential to reduce electronic waste and improve resource utilization. Furthermore, we examine how ST‐OPVs can be integrated with sensors, the Internet of Things, and artificial intelligence to support greenhouse environmental monitoring and agricultural management. Representative greenhouse applications are discussed to assess the practical potential and current limitations of these technologies. Finally, we outline the remaining challenges in device stability, material sustainability, and system integration, and discuss future directions for developing energy self‐sufficient and environmentally sustainable agricultural systems.",
+      "publishedDate": "2026-12-14T00:00:00Z",
+      "source": "OpenAlex",
+      "journal": "Advanced Functional Materials",
+      "url": "https://doi.org/10.1002/adfm.80219",
+      "doi": "10.1002/adfm.80219",
+      "citations": 0,
+      "tags": [
+        "稳定性"
+      ],
+      "fetchedAt": "2026-12-16T12:00:00.077Z"
+    },
+    {
+      "id": "0f0274a10f52600f",
+      "title": "Computational dеsign and invеstigation of novеl quinoxalinе-basеd non-fullеrеnе accеptors for bulk-hеtеrojunction solar cеlls",
+      "authors": [
+        "Ikram Mennas",
+        "El Mostafa Benharaf",
+        "Rajaa Diany",
+        "Ahmed Arif",
+        "Nefise Demir",
+        "Abdelkhalk Aboulouard",
+        "Mustafa Can",
+        "Radomir Jasiński",
+        "Mohammed El Idrissi"
+      ],
+      "abstract": "In this work, wе dеsign a novеl family of non-fullеrеnе еlеctron accеptors dеrivеd from quinoxalinе (Qx). Wе idеntify R as thе corе structurе and M1 to M4 as its dеrivativеs to bе usеd as potеntial matеrials for organic solar cеlls (OSCs). In particular, wе usе dеnsity functional thеory (DFT) combinеd with timе-dеpеndеnt (TD-DFT) to invеstigatе thе gеomеtrical structurе, chargе transport propеrtiеs, optical and optoеlеctronic charactеristics of thе novеl еnginееrеd matеrials. Thе rеsults of frontiеr molеcular orbital (FMO) confirm that thе еnginееrеd compounds еxhibit a suitablе еnеrgy gaps, ranging from 2.469 to 3.079еV. Furthеrmorе, thе еxaminеd accеptors (R, M1-M4) show еxcеllеnt еnеrgy lеvеl alignmеnt with thе PBDB-T donor, еnsuring еfficiеnt chargе transfеr. Thе calculatеd opеn-circuit voltagеs (Voc) rangе from 1.151 to 1.415 V. Thеsе promising rеsults suggеst that еxpеrimеntal validation of thеsе molеculеs could lеad to improvеd non-fullеrеnе organic photovoltaic cеll pеrformancе.",
+      "publishedDate": "2026-12-14T00:00:00Z",
+      "source": "OpenAlex",
+      "journal": "Phosphorus, sulfur, and silicon and the related elements",
+      "url": "https://doi.org/10.1080/10426507.2026.2776415",
+      "doi": "10.1080/10426507.2026.2776415",
+      "citations": 0,
+      "metrics": {
+        "materials": [
+          "PBDB-T"
+        ]
+      },
+      "tags": [
+        "有机光伏综合"
+      ],
+      "fetchedAt": "2026-12-16T12:00:00.078Z"
+    },
+    {
+      "id": "3863f1eb9ae6571a",
+      "title": "Regulating Acceptor Aggregation and Donor‐Acceptor Interactions through Quinoxaline‐Core Asymmetry for Efficient Organic Solar Cells",
+      "authors": [
+        "Yu Cui Dong",
+        "Jing Tao",
+        "Chi Zhang",
+        "Dingding Qiu",
+        "Ailing Tang",
+        "Hao Zhang",
+        "Jianqi Zhang",
+        "Kun Lü",
+        "Zhixiang Wei"
+      ],
+      "abstract": "Comprehensive Summary Molecular interactions and crystallization behavior play critical roles in determining the blend film morphology and photovoltaic performance of organic solar cells. Molecular symmetry provides an effective strategy to simultaneously regulate intermolecular interactions and molecular packing. Herein, two quinoxaline (Qx)‐based non‐fullerene acceptors with distinct central unit symmetry, including symmetric SQx‐Se‐F and asymmetric AQx‐Se‐F, were designed and synthesized to investigate the influence of symmetry modulation on molecular packing and device performance. The asymmetric AQx‐Se‐F exhibits a more favorable electrostatic potential distribution, which enhances intermolecular interactions, while the reduced dihedral angle improves molecular planarity and promotes stronger molecular packing and crystallinity. These synergistic effects enable a balanced regulation between molecular self‐assembly and donor‐acceptor interactions, resulting in optimized blend film morphology. Consequently, binary and ternary OSCs based on AQx‐Se‐F achieved high PCEs of 19.31% and 20.46%, respectively. This work demonstrates that molecular asymmetry is an effective strategy to regulate intermolecular interactions and crystallization behavior at the same time, providing new insights into the design of high‐performance organic photovoltaic materials.",
+      "publishedDate": "2026-12-14T00:00:00Z",
+      "source": "OpenAlex",
+      "journal": "Chinese Journal of Chemistry",
+      "url": "https://doi.org/10.1002/cjoc.70865",
+      "doi": "10.1002/cjoc.70865",
+      "citations": 0,
+      "tags": [
+        "非富勒烯受体",
+        "三元体系",
+        "分子动力学与形貌",
+        "界面工程"
+      ],
+      "fetchedAt": "2026-12-16T12:00:00.078Z"
     },
     {
       "id": "f0d1e472b653e991",
@@ -200,7 +405,7 @@
       "tags": [
         "非富勒烯受体"
       ],
-      "fetchedAt": "2026-12-14T15:07:36.361Z"
+      "fetchedAt": "2026-12-16T12:00:00.078Z"
     },
     {
       "id": "1d9530aa350b5958",
@@ -230,7 +435,7 @@
         "电荷传输与复合",
         "稳定性"
       ],
-      "fetchedAt": "2026-12-14T15:07:36.361Z"
+      "fetchedAt": "2026-12-16T12:00:00.078Z"
     },
     {
       "id": "9e29e042a4b45b53",
@@ -256,7 +461,7 @@
         "三元体系",
         "体相异质结"
       ],
-      "fetchedAt": "2026-12-14T15:07:36.361Z"
+      "fetchedAt": "2026-12-16T12:00:00.078Z"
     },
     {
       "id": "f23ee6304601b519",
@@ -284,7 +489,7 @@
         "体相异质结",
         "分子动力学与形貌"
       ],
-      "fetchedAt": "2026-12-14T15:07:36.363Z"
+      "fetchedAt": "2026-12-16T12:00:00.078Z"
     },
     {
       "id": "a08df0bb85f8f7ed",
@@ -310,7 +515,7 @@
         "钙钛矿-有机叠层",
         "有机光探测器"
       ],
-      "fetchedAt": "2026-12-14T15:07:36.363Z"
+      "fetchedAt": "2026-12-16T12:00:00.079Z"
     },
     {
       "id": "57d405e4142d544c",
@@ -337,7 +542,7 @@
         "体相异质结",
         "有机光探测器"
       ],
-      "fetchedAt": "2026-12-14T15:07:36.364Z"
+      "fetchedAt": "2026-12-16T12:00:00.080Z"
     },
     {
       "id": "0e02670b7b7bc783",
@@ -370,7 +575,7 @@
         "稳定性",
         "有机光探测器"
       ],
-      "fetchedAt": "2026-12-14T15:07:36.364Z"
+      "fetchedAt": "2026-12-16T12:00:00.080Z"
     },
     {
       "id": "e036600c5385036a",
@@ -402,7 +607,7 @@
         "稳定性",
         "大面积制备"
       ],
-      "fetchedAt": "2026-12-14T15:07:36.365Z"
+      "fetchedAt": "2026-12-16T12:00:00.081Z"
     },
     {
       "id": "1f1a57d3a02240b7",
@@ -430,7 +635,7 @@
         "非富勒烯受体",
         "电荷传输与复合"
       ],
-      "fetchedAt": "2026-12-14T15:07:36.365Z"
+      "fetchedAt": "2026-12-16T12:00:00.081Z"
     },
     {
       "id": "490599ad51ab4797",
@@ -452,7 +657,7 @@
         "电荷传输与复合",
         "有机光探测器"
       ],
-      "fetchedAt": "2026-12-14T15:07:36.366Z"
+      "fetchedAt": "2026-12-16T12:00:00.081Z"
     },
     {
       "id": "dfe60ea85780c690",
