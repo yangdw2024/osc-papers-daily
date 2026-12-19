@@ -1,8 +1,8 @@
 {
-  "lastFetch": "2026-12-18T06:06:25.645Z",
-  "total": 74,
+  "lastFetch": "2026-12-19T05:52:08.108Z",
+  "total": 76,
   "sources": {
-    "OpenAlex": 27,
+    "OpenAlex": 26,
     "Crossref": 0,
     "arXiv": 29
   },
@@ -28,7 +28,7 @@
       "tags": [
         "有机光伏综合"
       ],
-      "fetchedAt": "2026-12-18T06:06:22.052Z"
+      "fetchedAt": "2026-12-19T05:52:07.715Z"
     },
     {
       "id": "76db5f0d2d47f626",
@@ -36,7 +36,7 @@
       "authors": [
         "Belen Alonso Garcia",
         "Miguel M. Manresa-Nalda",
-        "Oliver Alexander",
+        "Oliver G. Alexander",
         "K. Hu",
         "Felix Egun",
         "Zachery Donnellan",
@@ -47,7 +47,7 @@
         "Matthew Bain",
         "Douglas Garratt",
         "Oliver Geßner",
-        "Mary Matthews",
+        "Mary R. Matthews",
         "J. P. Marangos"
       ],
       "abstract": "Time-resolved X-ray absorption spectroscopy (TR-XAS) at X-ray free-electron lasers enables element-specific probing of ultrafast dynamics, but soft X-ray measurements are often limited by low fluorescence yield, strong shot-to-shot fluctuations, and radiation damage in organic thin films. Here, we present a unified framework combining analytical signal-to-noise ratio (SNR) modelling with regression-based analysis for fluorescence-detected soft X-ray absorption spectroscopy. The SNR model predicts fundamentally different optimal conditions for static and transient measurements, with transient experiments requiring thin films (∼80-100 nm) and substantially higher photon counts. We apply this framework to shot-resolved total fluorescence yield XAS measurements of the non-fullerene acceptor Y6 at the nitrogen K-edge using a high-repetition-rate XFEL source, comparing low-dose and intermediate-dose regimes relevant to transient and static measurements, respectively. A calibration-based flux reconstruction systematically improves the fluorescence-flux correlation, while the dominant improvement arises from reformulating XAS extraction as a shot-resolved regression problem. Compared to the conventional ratio-of-means estimator, the regression-based estimator reduces the run-to-run spectral variability by up to a factor of ∼4.4 in the low-dose regime most relevant for transient measurements. Residual-based outlier rejection was found to systematically degrade reproducibility, indicating that the tails of the shot distribution primarily reflect intrinsic XFEL fluctuations rather than detector artefacts. These results demonstrate that reliable soft X-ray TR-XAS requires the joint optimisation of experimental design and statistical inference, providing a practical framework for extracting robust observables from low-signal XFEL measurements in dose-limited regimes.",
@@ -65,7 +65,7 @@
       "tags": [
         "非富勒烯受体"
       ],
-      "fetchedAt": "2026-12-18T06:06:22.053Z"
+      "fetchedAt": "2026-12-19T05:52:07.717Z"
     },
     {
       "id": "418e83dca5f064f3",
@@ -99,7 +99,77 @@
         "三元体系",
         "体相异质结"
       ],
-      "fetchedAt": "2026-12-18T06:06:22.054Z"
+      "fetchedAt": "2026-12-19T05:52:07.718Z"
+    },
+    {
+      "id": "3ff47b89aca3064a",
+      "title": "Thermally driven face-on-to-edge-on reorganization in selenium-engineered A–D–A-type organic semiconductors enables solution-processed single-crystal-like thin films for high-mobility n-type transistors",
+      "authors": [
+        "Yung-Jing Xue",
+        "Kuo‐Hsiu Huang",
+        "Yu-Chi Huang",
+        "Chi‐Chun Tseng",
+        "Jun-Cheng Hong",
+        "Chia‐Lin Tsai",
+        "Kyohei Nakano",
+        "Keisuke Tajima",
+        "Lin Li-you",
+        "Kun-Han Lin",
+        "I‐Jui Hsu",
+        "Yi-Wei Tsai",
+        "Jhih-Min Lin",
+        "Cheng Yen-Ju"
+      ],
+      "abstract": "We report a molecular design strategy that enables thermodynamically driven packing reorganization in C-shaped ortho-benzodipyrrole-based A-D-A semiconductors through selenium-mediated heteroatom engineering. By systematically incorporating selenium into the molecular core and chlorine at the terminal groups, we construct a series of non-fullerene acceptors (NFAs) that allow direct investigation of the roles of heteroatom chemistry and molecular symmetry in governing thin-film assembly. Temperature-dependent in situ grazing-incidence wide-angle X-ray scattering (GIWAXS) reveals that selenium incorporation triggers a pronounced transition from a kinetically trapped face-on orientation to a thermodynamically favored edge-on packing upon thermal annealing, accompanied by the emergence of spot-like diffraction features and reduced π-π stacking distances indicative of enhanced crystalline coherence. In contrast, chlorination alone is insufficient to induce such reorganization, while double selenium incorporation enhances thermal activation energy that hinders domain growth. Notably, the asymmetric CB-Se-Cl achieves an optimal balance between intermolecular coupling and packing frustration, forming quasi-single-crystal thin films with extended crystalline domains. As a result, solution-processed organic field-effect transistors exhibit an outstanding electron mobility of 2.40 cm2 V-1 s-1, approaching single-crystal performance. This work establishes a structure-symmetry-interaction paradigm for directing thermally driven packing transitions and provides a general strategy for bridging the gap between solution-processed films and single-crystal charge transport.",
+      "publishedDate": "2027-01-01T00:00:00Z",
+      "source": "OpenAlex",
+      "journal": "Chemical Science",
+      "url": "https://doi.org/10.1039/d6sc07072h",
+      "doi": "10.1039/d6sc07072h",
+      "citations": 0,
+      "tags": [
+        "非富勒烯受体",
+        "分子动力学与形貌",
+        "电荷传输与复合"
+      ],
+      "fetchedAt": "2026-12-19T05:52:08.087Z"
+    },
+    {
+      "id": "f4cab2ac1ab9c82d",
+      "title": "Morphology regulation via α-branched side-chain engineering of acceptors in ternary organic solar cells",
+      "authors": [
+        "Wenbin Lai",
+        "Yibing Zhang",
+        "Chaowei Zhao",
+        "Jie Fang",
+        "Qian Xie",
+        "Gongqiang Li",
+        "Can Zhu",
+        "Yonggang Wu",
+        "Hongjun Ren",
+        "Dongdong Xia",
+        "Weiwei Li"
+      ],
+      "abstract": "An α-branched 1-ethylpropyl side-chain strategy regulates the crystallization of Y-C 5. As a guest in PM6:L8-BO ternary OSCs, Y-C 5 refines morphology and balances charge transport, yielding 18.52% PCE and 76.3% FF.",
+      "publishedDate": "2027-01-01T00:00:00Z",
+      "source": "OpenAlex",
+      "journal": "Materials Chemistry Frontiers",
+      "url": "https://doi.org/10.1039/d6qm01012a",
+      "doi": "10.1039/d6qm01012a",
+      "citations": 0,
+      "metrics": {
+        "materials": [
+          "PM6",
+          "L8-BO"
+        ]
+      },
+      "tags": [
+        "非富勒烯受体",
+        "三元体系",
+        "分子动力学与形貌",
+        "电荷传输与复合"
+      ],
+      "fetchedAt": "2026-12-19T05:52:08.087Z"
     },
     {
       "id": "7277c24a8a440ef9",
@@ -138,76 +208,6 @@
       "fetchedAt": "2026-12-18T06:06:22.054Z"
     },
     {
-      "id": "3ff47b89aca3064a",
-      "title": "Thermally driven face-on-to-edge-on reorganization in selenium-engineered A–D–A-type organic semiconductors enables solution-processed single-crystal-like thin films for high-mobility n-type transistors",
-      "authors": [
-        "Yung-Jing Xue",
-        "Kuo‐Hsiu Huang",
-        "Yu-Chi Huang",
-        "Chi‐Chun Tseng",
-        "Jun-Cheng Hong",
-        "Chia‐Lin Tsai",
-        "Kyohei Nakano",
-        "Keisuke Tajima",
-        "Lin Li-you",
-        "Kun-Han Lin",
-        "I‐Jui Hsu",
-        "Yi-Wei Tsai",
-        "Jhih-Min Lin",
-        "Cheng Yen-Ju"
-      ],
-      "abstract": "We report a molecular design strategy that enables thermodynamically driven packing reorganization in C-shaped ortho-benzodipyrrole-based A-D-A semiconductors through selenium-mediated heteroatom engineering. By systematically incorporating selenium into the molecular core and chlorine at the terminal groups, we construct a series of non-fullerene acceptors (NFAs) that allow direct investigation of the roles of heteroatom chemistry and molecular symmetry in governing thin-film assembly. Temperature-dependent in situ grazing-incidence wide-angle X-ray scattering (GIWAXS) reveals that selenium incorporation triggers a pronounced transition from a kinetically trapped face-on orientation to a thermodynamically favored edge-on packing upon thermal annealing, accompanied by the emergence of spot-like diffraction features and reduced π-π stacking distances indicative of enhanced crystalline coherence. In contrast, chlorination alone is insufficient to induce such reorganization, while double selenium incorporation enhances thermal activation energy that hinders domain growth. Notably, the asymmetric CB-Se-Cl achieves an optimal balance between intermolecular coupling and packing frustration, forming quasi-single-crystal thin films with extended crystalline domains. As a result, solution-processed organic field-effect transistors exhibit an outstanding electron mobility of 2.40 cm2 V-1 s-1, approaching single-crystal performance. This work establishes a structure-symmetry-interaction paradigm for directing thermally driven packing transitions and provides a general strategy for bridging the gap between solution-processed films and single-crystal charge transport.",
-      "publishedDate": "2027-01-01T00:00:00Z",
-      "source": "OpenAlex",
-      "journal": "Chemical Science",
-      "url": "https://doi.org/10.1039/d6sc07072h",
-      "doi": "10.1039/d6sc07072h",
-      "citations": 0,
-      "tags": [
-        "非富勒烯受体",
-        "分子动力学与形貌",
-        "电荷传输与复合"
-      ],
-      "fetchedAt": "2026-12-18T06:06:22.743Z"
-    },
-    {
-      "id": "f4cab2ac1ab9c82d",
-      "title": "Morphology regulation via α-branched side-chain engineering of acceptors in ternary organic solar cells",
-      "authors": [
-        "Wenbin Lai",
-        "Yibing Zhang",
-        "Chaowei Zhao",
-        "Jie Fang",
-        "Qian Xie",
-        "Gongqiang Li",
-        "Can Zhu",
-        "Yonggang Wu",
-        "Hongjun Ren",
-        "Dongdong Xia",
-        "Weiwei Li"
-      ],
-      "abstract": "An α-branched 1-ethylpropyl side-chain strategy regulates the crystallization of Y-C 5. As a guest in PM6:L8-BO ternary OSCs, Y-C 5 refines morphology and balances charge transport, yielding 18.52% PCE and 76.3% FF.",
-      "publishedDate": "2027-01-01T00:00:00Z",
-      "source": "OpenAlex",
-      "journal": "Materials Chemistry Frontiers",
-      "url": "https://doi.org/10.1039/d6qm01012a",
-      "doi": "10.1039/d6qm01012a",
-      "citations": 0,
-      "metrics": {
-        "materials": [
-          "PM6",
-          "L8-BO"
-        ]
-      },
-      "tags": [
-        "非富勒烯受体",
-        "三元体系",
-        "分子动力学与形貌",
-        "电荷传输与复合"
-      ],
-      "fetchedAt": "2026-12-18T06:06:22.743Z"
-    },
-    {
       "id": "cdd09e06a63e1549",
       "title": "Diffusion-limited or dissociation-limited charge generation in organic solar cells? II. Role of driving force in exciton and charge-carrier dynamics",
       "authors": [
@@ -231,6 +231,68 @@
         "电荷传输与复合"
       ],
       "fetchedAt": "2026-12-18T06:06:22.744Z"
+    },
+    {
+      "id": "b85acc0735725446",
+      "title": "Amine- and phosphate-functionalized graphene in P3HT nanocomposite active layers for solution-processed organic photodetectors",
+      "authors": [
+        "Minakshi Sharma",
+        "Chandra M Singh Negi",
+        "Parvez Ahmad Alvi",
+        "G Sharma",
+        "Pradyut Anand"
+      ],
+      "abstract": "Pristine graphene (G), amine-functionalized graphene (AG) and phosphate-functionalized graphene (PG) were incorporated at 2 wt% into poly (3-hexylthiophene) (P3HT), and the resulting nanocomposites were evaluated as active layers of solution-processed organic photodetectors with the architecture ITO/PEDOT:PSS/active layer/ZnO/Al. Field-emission scanning electron microscopy with energy-dispersive x-ray spectroscopy, x-ray diffraction (XRD), UV–Vis absorption and Raman spectroscopy were used to examine the morphology, structure and optical response of the films. All composites showed broadened absorption and a lower apparent optical band gap (1.76–1.79 eV) than pristine P3HT (1.97 eV), and narrowing of the P3HT C=C Raman band indicated improved molecular order. Under white-light illumination of 100 mW cm −2 at −2 V, the PG-P3HT device exhibited the highest responsivity (2.28 mA W −1) and shot-noise-limited specific detectivity (1.05 × 10 9 Jones), owing to a dark current that remained close to that of pristine P3HT. All devices showed apparent diode ideality factors of 2.7–3.4, indicative of trap-assisted recombination, and the AG-P3HT device showed the highest reverse saturation current. Impedance spectroscopy in the dark at 0 V yielded the largest recombination resistance (1.008 × 10 5 Ω) and the longest effective carrier lifetime (3.0 ms) for the PG-P3HT device, in agreement with its Bode characteristic frequency, whereas the AG-P3HT device was dominated by aggregation-related leakage. Combined XRD and Raman analysis showed that the graphene derivatives increase the intrachain order of P3HT without changing its π – π stacking distance. The superior behaviour of PG-P3HT is attributed mainly to the non-percolating dispersion of PG in the polymer matrix, which suppresses shunt pathways and recombination, whereas restacked AG aggregates, identified by the strongest graphitic (002) reflection, form low-resistance leakage paths. Because the energy alignment reported for amine-doped graphene would favour electron extraction more than that of phosphorus-containing graphene, the device ranking is governed by the dispersion state rather than by energetics. The results identify the functional group of graphene as a decisive parameter for dark-current suppression in P3HT-based photodetectors.",
+      "publishedDate": "2026-12-17T00:00:00Z",
+      "source": "OpenAlex",
+      "journal": "Physica Scripta",
+      "url": "https://doi.org/10.1088/1402-4896/aecc0c",
+      "doi": "10.1088/1402-4896/aecc0c",
+      "citations": 0,
+      "metrics": {
+        "materials": [
+          "PEDOT:PSS"
+        ]
+      },
+      "tags": [
+        "非富勒烯受体",
+        "体相异质结",
+        "分子动力学与形貌",
+        "界面工程",
+        "电荷传输与复合",
+        "稳定性",
+        "有机光探测器"
+      ],
+      "fetchedAt": "2026-12-19T05:52:08.088Z"
+    },
+    {
+      "id": "e8c15e9a5bb43635",
+      "title": "Organic photovoltaic catalyst with intrinsic Co-N4 active sites for enhanced electron transfer and Pt-free solar hydrogen evolution",
+      "authors": [
+        "Xinyue Jiang",
+        "Huajun Xu",
+        "Shizhao Liu",
+        "Shengwei Shen",
+        "Wentao Zou",
+        "Chuangcheng Hong",
+        "Tengxiang Gao",
+        "Yangyi Zhao",
+        "Wei Zhang",
+        "Yanna Sun",
+        "Yuanyuan Kan",
+        "Ke Gao"
+      ],
+      "abstract": "No abstract indexed yet — click through to view the full article.",
+      "publishedDate": "2026-12-16T00:00:00Z",
+      "source": "OpenAlex",
+      "journal": "Chemical Engineering Journal",
+      "url": "https://doi.org/10.1016/j.cej.2026.185333",
+      "doi": "10.1016/j.cej.2026.185333",
+      "citations": 0,
+      "tags": [
+        "有机光伏综合"
+      ],
+      "fetchedAt": "2026-12-19T05:52:08.088Z"
     },
     {
       "id": "35e6be11d6a34684",
@@ -268,7 +330,7 @@
         "聚合物太阳能电池",
         "电荷传输与复合"
       ],
-      "fetchedAt": "2026-12-18T06:06:22.744Z"
+      "fetchedAt": "2026-12-19T05:52:08.088Z"
     },
     {
       "id": "f931e90b794123fd",
@@ -303,7 +365,46 @@
         "体相异质结",
         "分子动力学与形貌"
       ],
-      "fetchedAt": "2026-12-18T06:06:22.744Z"
+      "fetchedAt": "2026-12-19T05:52:08.089Z"
+    },
+    {
+      "id": "58327504b1053d21",
+      "title": "Integrated Design of Multifunctional Solvent Additives Toward Highly Efficient Organic Solar Cells",
+      "authors": [
+        "Ziwen Yu",
+        "Jingjing Zhao",
+        "Tongrui Zhang",
+        "Anhai Liang",
+        "Gao‐Feng Han",
+        "Xingyou Lang",
+        "Yongjoon Cho",
+        "Sein Chung",
+        "Kilwon Cho",
+        "Jean‐Luc Brédas",
+        "Zhipeng Kan",
+        "Tonghui Wang",
+        "Qing Jiang"
+      ],
+      "abstract": "While solvent additives (SAs) play a critical role in optimizing the active-layer morphologies of organic solar cells (OSCs), they generally fail to participate in the photo-induced electronic processes due to unfavorable energy-level alignments with active-layer components. Here, to exploit SAs much more efficiently, an integrated design strategy combining density functional theory calculations, molecular dynamics simulations, and experimental validations is described. As a proof-of-concept, this strategy points to a multifunctional 1,2,4-trimethoxynaphthalene (1,2,4-TMN) additive for PM6:non-fullerene acceptor active layers, in which the methoxy groups afford an ionization potential well-aligned to that of PM6 and a high dipole moment. 1,2,4-TMN not only effectively modulates the active-layer morphology, but also accelerates the charge-transfer rates and importantly opens new hole-transport pathways, yielding enhanced and balanced hole/electron mobilities. Substantially improved photovoltaic performance is validated in a series of PM6-based OSCs. Notably, PM6:L8-BO:BTP-eC9 OSCs achieve a state-of-the-art efficiency of 21.01% (certified as 20.52%). Our integrated design strategy thus offers a new avenue for developing multifunctional SAs toward highly efficient OSCs.",
+      "publishedDate": "2026-12-16T00:00:00Z",
+      "source": "OpenAlex",
+      "journal": "Advanced Materials",
+      "url": "https://doi.org/10.1002/adma.76136",
+      "doi": "10.1002/adma.76136",
+      "citations": 0,
+      "metrics": {
+        "materials": [
+          "PM6",
+          "L8-BO",
+          "BTP-eC9"
+        ]
+      },
+      "tags": [
+        "非富勒烯受体",
+        "体相异质结",
+        "分子动力学与形貌"
+      ],
+      "fetchedAt": "2026-12-19T05:52:08.089Z"
     },
     {
       "id": "a13aa6839f82c5eb",
@@ -339,7 +440,7 @@
         "界面工程",
         "大面积制备"
       ],
-      "fetchedAt": "2026-12-18T06:06:22.744Z"
+      "fetchedAt": "2026-12-19T05:52:08.089Z"
     },
     {
       "id": "36f3a0098ab9b757",
@@ -368,7 +469,7 @@
         "电荷传输与复合",
         "稳定性"
       ],
-      "fetchedAt": "2026-12-18T06:06:22.745Z"
+      "fetchedAt": "2026-12-19T05:52:08.089Z"
     },
     {
       "id": "11f5e44f65e5c33f",
@@ -393,7 +494,7 @@
         "大面积制备",
         "钙钛矿-有机叠层"
       ],
-      "fetchedAt": "2026-12-18T06:06:22.745Z"
+      "fetchedAt": "2026-12-19T05:52:08.090Z"
     },
     {
       "id": "48b2a31770230690",
@@ -428,7 +529,7 @@
         "稳定性",
         "钙钛矿-有机叠层"
       ],
-      "fetchedAt": "2026-12-18T06:06:22.746Z"
+      "fetchedAt": "2026-12-19T05:52:08.090Z"
     },
     {
       "id": "f36871bb49825b5e",
@@ -458,7 +559,7 @@
         "分子动力学与形貌",
         "电荷传输与复合"
       ],
-      "fetchedAt": "2026-12-18T06:06:22.746Z"
+      "fetchedAt": "2026-12-19T05:52:08.091Z"
     },
     {
       "id": "e85c8abbed040f07",
@@ -489,7 +590,7 @@
         "体相异质结",
         "界面工程"
       ],
-      "fetchedAt": "2026-12-18T06:06:22.746Z"
+      "fetchedAt": "2026-12-19T05:52:08.091Z"
     },
     {
       "id": "9caa6608962e2daa",
@@ -530,7 +631,7 @@
         "界面工程",
         "稳定性"
       ],
-      "fetchedAt": "2026-12-18T06:06:22.746Z"
+      "fetchedAt": "2026-12-19T05:52:08.092Z"
     },
     {
       "id": "311facfc4d214db8",
@@ -556,7 +657,7 @@
       "tags": [
         "稳定性"
       ],
-      "fetchedAt": "2026-12-18T06:06:22.747Z"
+      "fetchedAt": "2026-12-19T05:52:08.092Z"
     },
     {
       "id": "0f0274a10f52600f",
@@ -587,7 +688,7 @@
       "tags": [
         "有机光伏综合"
       ],
-      "fetchedAt": "2026-12-18T06:06:22.747Z"
+      "fetchedAt": "2026-12-19T05:52:08.092Z"
     },
     {
       "id": "3863f1eb9ae6571a",
@@ -616,7 +717,7 @@
         "分子动力学与形貌",
         "界面工程"
       ],
-      "fetchedAt": "2026-12-18T06:06:22.747Z"
+      "fetchedAt": "2026-12-19T05:52:08.092Z"
     },
     {
       "id": "f0d1e472b653e991",
@@ -634,7 +735,7 @@
       "tags": [
         "非富勒烯受体"
       ],
-      "fetchedAt": "2026-12-18T06:06:22.747Z"
+      "fetchedAt": "2026-12-19T05:52:08.092Z"
     },
     {
       "id": "1d9530aa350b5958",
@@ -664,7 +765,7 @@
         "电荷传输与复合",
         "稳定性"
       ],
-      "fetchedAt": "2026-12-18T06:06:22.747Z"
+      "fetchedAt": "2026-12-19T05:52:08.093Z"
     },
     {
       "id": "9e29e042a4b45b53",
@@ -690,7 +791,7 @@
         "三元体系",
         "体相异质结"
       ],
-      "fetchedAt": "2026-12-18T06:06:22.747Z"
+      "fetchedAt": "2026-12-19T05:52:08.093Z"
     },
     {
       "id": "f23ee6304601b519",
@@ -772,39 +873,6 @@
         "有机光探测器"
       ],
       "fetchedAt": "2026-12-17T06:49:06.480Z"
-    },
-    {
-      "id": "0e02670b7b7bc783",
-      "title": "Amine-and phosphate-functionalized graphene in P3HT nanocomposite active layers for solution-processed organic photodetectors",
-      "authors": [
-        "Minakshi Sharma",
-        "Chandra M Singh Negi",
-        "Parvez Ahmad Alvi",
-        "G Sharma",
-        "Pradyut Anand"
-      ],
-      "abstract": "Pristine graphene (G), amine-functionalized graphene (AG) and phosphate-functionalized graphene (PG) were incorporated at 2 wt% into poly(3-hexylthiophene) (P3HT), and the resulting nanocomposites were evaluated as active layers of solution-processed organic photodetectors with the architecture ITO/PEDOT:PSS/active layer/ZnO/Al. Field-emission scanning electron microscopy (FESEM) with energy-dispersive X-ray spectroscopy (EDS), X-ray diffraction (XRD), UV–Vis absorption and Raman spectroscopy were used to examine the morphology, structure and optical response of the films. All composites showed broadened absorption and a lower apparent optical band gap (1.76–1.79 eV) than pristine P3HT (1.97 eV), and narrowing of the P3HT C=C Raman band indicated improved molecular order. Under white-light illumination of 100 mW cm−2 at −2 V, the PG-P3HT device exhibited the highest responsivity (2.28 mA W−1) and shot-noise-limited specific detectivity (1.05 × 109 Jones), owing to a dark current that remained close to that of pristine P3HT. All devices showed apparent diode ideality factors of 2.7–3.4, indicative of trap-assisted recombination, and the AG-P3HT device showed the highest reverse saturation current. Impedance spectroscopy in the dark at 0 V yielded the largest recombination resistance (1.008 × 105 Ω) and the longest effective carrier lifetime (3.0 ms) for the PG-P3HT device, in agreement with its Bode characteristic frequency, whereas the AG-P3HT device was dominated by aggregation-related leakage. Combined XRD and Raman analysis showed that the graphene derivatives increase the intrachain order of P3HT without changing its π–π stacking distance. The superior behaviour of PG-P3HT is attributed mainly to the non-percolating dispersion of PG in the polymer matrix, which suppresses shunt pathways and recombination, whereas restacked AG aggregates, identified by the strongest graphitic (002) reflection, form low-resistance leakage paths. Because the energy alignment reported for amine-doped graphene would favour electron extraction more than that of phosphorus-containing graphene, the device ranking is governed by the dispersion state rather than by energetics.",
-      "publishedDate": "2026-12-08T00:00:00Z",
-      "source": "OpenAlex",
-      "journal": "Physica Scripta",
-      "url": "https://doi.org/10.1088/1402-4896/aecc0c",
-      "doi": "10.1088/1402-4896/aecc0c",
-      "citations": 0,
-      "metrics": {
-        "materials": [
-          "PEDOT:PSS"
-        ]
-      },
-      "tags": [
-        "非富勒烯受体",
-        "体相异质结",
-        "分子动力学与形貌",
-        "界面工程",
-        "电荷传输与复合",
-        "稳定性",
-        "有机光探测器"
-      ],
-      "fetchedAt": "2026-12-17T06:49:06.481Z"
     },
     {
       "id": "e036600c5385036a",
@@ -1428,7 +1496,7 @@
         "非富勒烯受体",
         "分子动力学与形貌"
       ],
-      "fetchedAt": "2026-12-18T06:06:22.310Z"
+      "fetchedAt": "2026-12-19T05:52:07.858Z"
     },
     {
       "id": "791eec337dd033e9",
@@ -1461,7 +1529,7 @@
         "分子动力学与形貌",
         "电荷传输与复合"
       ],
-      "fetchedAt": "2026-12-18T06:06:22.310Z"
+      "fetchedAt": "2026-12-19T05:52:07.858Z"
     },
     {
       "id": "f49b8b3d42d96c02",
@@ -1489,7 +1557,7 @@
         "界面工程",
         "电荷传输与复合"
       ],
-      "fetchedAt": "2026-12-18T06:06:22.311Z"
+      "fetchedAt": "2026-12-19T05:52:07.859Z"
     },
     {
       "id": "548fe8504466455b",
@@ -1511,7 +1579,7 @@
       "tags": [
         "有机光伏综合"
       ],
-      "fetchedAt": "2026-12-18T06:06:22.311Z"
+      "fetchedAt": "2026-12-19T05:52:07.859Z"
     },
     {
       "id": "90ce20f6fd69fa24",
@@ -1562,7 +1630,7 @@
         "稳定性",
         "大面积制备"
       ],
-      "fetchedAt": "2026-12-18T06:06:22.311Z"
+      "fetchedAt": "2026-12-19T05:52:07.859Z"
     },
     {
       "id": "b3ee6f6e634e2592",
@@ -1584,7 +1652,7 @@
       "tags": [
         "有机光伏综合"
       ],
-      "fetchedAt": "2026-12-18T06:06:22.311Z"
+      "fetchedAt": "2026-12-19T05:52:07.859Z"
     },
     {
       "id": "d224a69d8ba11e00",
@@ -1606,7 +1674,7 @@
         "非富勒烯受体",
         "电荷传输与复合"
       ],
-      "fetchedAt": "2026-12-18T06:06:22.311Z"
+      "fetchedAt": "2026-12-19T05:52:07.859Z"
     },
     {
       "id": "edf1aecf91009286",
@@ -1630,7 +1698,7 @@
         "分子动力学与形貌",
         "稳定性"
       ],
-      "fetchedAt": "2026-12-18T06:06:22.311Z"
+      "fetchedAt": "2026-12-19T05:52:07.860Z"
     },
     {
       "id": "54cf20e96e8d4d50",
@@ -1655,7 +1723,7 @@
         "分子动力学与形貌",
         "稳定性"
       ],
-      "fetchedAt": "2026-12-18T06:06:22.311Z"
+      "fetchedAt": "2026-12-19T05:52:07.860Z"
     },
     {
       "id": "8441c131bbe184e9",
@@ -1686,7 +1754,7 @@
         "电荷传输与复合",
         "稳定性"
       ],
-      "fetchedAt": "2026-12-18T06:06:22.311Z"
+      "fetchedAt": "2026-12-19T05:52:07.860Z"
     },
     {
       "id": "6866fb00e6e4ec96",
@@ -1720,7 +1788,7 @@
         "分子动力学与形貌",
         "大面积制备"
       ],
-      "fetchedAt": "2026-12-18T06:06:22.312Z"
+      "fetchedAt": "2026-12-19T05:52:07.860Z"
     },
     {
       "id": "69cea9f2758da909",
@@ -1754,7 +1822,7 @@
         "电荷传输与复合",
         "稳定性"
       ],
-      "fetchedAt": "2026-12-18T06:06:22.312Z"
+      "fetchedAt": "2026-12-19T05:52:07.860Z"
     },
     {
       "id": "9c45314328019e6b",
@@ -1774,7 +1842,7 @@
         "电荷传输与复合",
         "稳定性"
       ],
-      "fetchedAt": "2026-12-18T06:06:22.312Z"
+      "fetchedAt": "2026-12-19T05:52:07.861Z"
     },
     {
       "id": "dbf5f43a19a350de",
@@ -1812,7 +1880,7 @@
         "分子动力学与形貌",
         "电荷传输与复合"
       ],
-      "fetchedAt": "2026-12-18T06:06:22.312Z"
+      "fetchedAt": "2026-12-19T05:52:07.861Z"
     },
     {
       "id": "bb401387f6c42966",
@@ -1851,7 +1919,7 @@
         "稳定性",
         "大面积制备"
       ],
-      "fetchedAt": "2026-12-18T06:06:22.312Z"
+      "fetchedAt": "2026-12-19T05:52:07.861Z"
     },
     {
       "id": "bfebc9e5d56ccb28",
@@ -1878,7 +1946,7 @@
         "非富勒烯受体",
         "电荷传输与复合"
       ],
-      "fetchedAt": "2026-12-18T06:06:22.312Z"
+      "fetchedAt": "2026-12-19T05:52:07.861Z"
     },
     {
       "id": "817bbca1c8613b61",
@@ -1905,7 +1973,7 @@
         "非富勒烯受体",
         "电荷传输与复合"
       ],
-      "fetchedAt": "2026-12-18T06:06:22.312Z"
+      "fetchedAt": "2026-12-19T05:52:07.861Z"
     },
     {
       "id": "53dff28e4dd65672",
@@ -1926,7 +1994,7 @@
         "界面工程",
         "电荷传输与复合"
       ],
-      "fetchedAt": "2026-12-18T06:06:22.312Z"
+      "fetchedAt": "2026-12-19T05:52:07.861Z"
     },
     {
       "id": "c206cb9007fad2a3",
@@ -1954,7 +2022,7 @@
         "界面工程",
         "稳定性"
       ],
-      "fetchedAt": "2026-12-18T06:06:22.312Z"
+      "fetchedAt": "2026-12-19T05:52:07.862Z"
     },
     {
       "id": "4502ab53f907e9d1",
@@ -1975,7 +2043,7 @@
         "体相异质结",
         "分子动力学与形貌"
       ],
-      "fetchedAt": "2026-12-18T06:06:22.312Z"
+      "fetchedAt": "2026-12-19T05:52:07.862Z"
     },
     {
       "id": "5a54e02a856f5bc7",
@@ -2016,7 +2084,7 @@
         "分子动力学与形貌",
         "大面积制备"
       ],
-      "fetchedAt": "2026-12-18T06:06:22.313Z"
+      "fetchedAt": "2026-12-19T05:52:07.862Z"
     },
     {
       "id": "cbf16a3e5280915b",
@@ -2040,7 +2108,7 @@
       "tags": [
         "有机光伏综合"
       ],
-      "fetchedAt": "2026-12-18T06:06:22.313Z"
+      "fetchedAt": "2026-12-19T05:52:07.862Z"
     },
     {
       "id": "077a16b5342142ee",
@@ -2066,7 +2134,7 @@
         "非富勒烯受体",
         "稳定性"
       ],
-      "fetchedAt": "2026-12-18T06:06:22.313Z"
+      "fetchedAt": "2026-12-19T05:52:07.862Z"
     },
     {
       "id": "b31256c01294b25c",
@@ -2098,7 +2166,7 @@
       "tags": [
         "体相异质结"
       ],
-      "fetchedAt": "2026-12-18T06:06:22.313Z"
+      "fetchedAt": "2026-12-19T05:52:07.862Z"
     },
     {
       "id": "84bf0e485c8728e9",
@@ -2118,7 +2186,7 @@
         "聚合物太阳能电池",
         "电荷传输与复合"
       ],
-      "fetchedAt": "2026-12-18T06:06:22.313Z"
+      "fetchedAt": "2026-12-19T05:52:07.864Z"
     },
     {
       "id": "6a6643f8a28d8ab7",
@@ -2145,7 +2213,7 @@
       "tags": [
         "电荷传输与复合"
       ],
-      "fetchedAt": "2026-12-18T06:06:22.313Z"
+      "fetchedAt": "2026-12-19T05:52:07.864Z"
     },
     {
       "id": "d691ae581c3383d2",
@@ -2165,7 +2233,7 @@
         "稳定性",
         "钙钛矿-有机叠层"
       ],
-      "fetchedAt": "2026-12-18T06:06:22.313Z"
+      "fetchedAt": "2026-12-19T05:52:07.864Z"
     },
     {
       "id": "e6db1ba46e5972de",
@@ -2200,7 +2268,7 @@
         "电荷传输与复合",
         "稳定性"
       ],
-      "fetchedAt": "2026-12-18T06:06:22.313Z"
+      "fetchedAt": "2026-12-19T05:52:07.864Z"
     },
     {
       "id": "ad9ab05cdb1cfff3",
@@ -2224,7 +2292,7 @@
         "体相异质结",
         "分子动力学与形貌"
       ],
-      "fetchedAt": "2026-12-18T06:06:22.313Z"
+      "fetchedAt": "2026-12-19T05:52:07.864Z"
     },
     {
       "id": "4a839a63006b69b0",

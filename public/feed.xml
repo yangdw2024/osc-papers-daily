@@ -4,7 +4,7 @@
     <title>OSC Papers Daily — 有机太阳能电池每日文献日报</title>
     <link>https://github.com/yangdw2024/osc-papers-daily</link>
     <description>Automated daily literature digest for organic solar cells (OSCs) from OpenAlex, Crossref, and arXiv.</description>
-    <lastBuildDate>Fri, 18 Dec 2026 06:06:25 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 05:52:08 GMT</lastBuildDate>
     <item>
       <title>What makes a good photoactive monomer: insights from excited state analysis</title>
       <link>https://doi.org/10.1039/d6ta07313a</link>
@@ -27,13 +27,6 @@
       <description>[RSC Applied Interfaces] (PM6/Y6) The photovoltaic performance of inverted ternary organic solar cells (OSCs) based on PM6:Y6 active layers containing azoquinoline derivatives as additives is demonstrated for the first time.</description>
     </item>
     <item>
-      <title>Tailoring aggregation pathways to narrow excited-state energetic disorder in ternary organic solar cells</title>
-      <link>https://doi.org/10.1039/d6ee06636d</link>
-      <guid isPermaLink="false">10.1039/d6ee06636d</guid>
-      <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
-      <description>[Energy &amp; Environmental Science] (PM6/L8-BO) Introducing homologous acceptors into PM6:L8-BO tailors aggregation kinetics during film formation, extending the crystal-growth window to ∼100 ms and reducing excited-state energetic disorder, enabling ternary devices to achieve efficiencies &gt;20%.</description>
-    </item>
-    <item>
       <title>Thermally driven face-on-to-edge-on reorganization in selenium-engineered A–D–A-type organic semiconductors enables solution-processed single-crystal-like thin films for high-mobility n-type transistors</title>
       <link>https://doi.org/10.1039/d6sc07072h</link>
       <guid isPermaLink="false">10.1039/d6sc07072h</guid>
@@ -48,11 +41,32 @@
       <description>[Materials Chemistry Frontiers] (PM6/L8-BO) An α-branched 1-ethylpropyl side-chain strategy regulates the crystallization of Y-C 5. As a guest in PM6:L8-BO ternary OSCs, Y-C 5 refines morphology and balances charge transport, yielding 18.52% PCE and 76.3% FF.</description>
     </item>
     <item>
+      <title>Tailoring aggregation pathways to narrow excited-state energetic disorder in ternary organic solar cells</title>
+      <link>https://doi.org/10.1039/d6ee06636d</link>
+      <guid isPermaLink="false">10.1039/d6ee06636d</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+      <description>[Energy &amp; Environmental Science] (PM6/L8-BO) Introducing homologous acceptors into PM6:L8-BO tailors aggregation kinetics during film formation, extending the crystal-growth window to ∼100 ms and reducing excited-state energetic disorder, enabling ternary devices to achieve efficiencies &gt;20%.</description>
+    </item>
+    <item>
       <title>Diffusion-limited or dissociation-limited charge generation in organic solar cells? II. Role of driving force in exciton and charge-carrier dynamics</title>
       <link>https://doi.org/10.1039/d6el00049e</link>
       <guid isPermaLink="false">10.1039/d6el00049e</guid>
       <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
       <description>[EES Solar] Reducing the LE–CT driving force shifts charge generation from diffusion-limited to dissociation-limited behaviour. Exciton back-diffusion and repeated interfacial encounters then govern free-charge formation.</description>
+    </item>
+    <item>
+      <title>Amine- and phosphate-functionalized graphene in P3HT nanocomposite active layers for solution-processed organic photodetectors</title>
+      <link>https://doi.org/10.1088/1402-4896/aecc0c</link>
+      <guid isPermaLink="false">10.1088/1402-4896/aecc0c</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+      <description>[Physica Scripta] (PEDOT:PSS) Pristine graphene (G), amine-functionalized graphene (AG) and phosphate-functionalized graphene (PG) were incorporated at 2 wt% into poly (3-hexylthiophene) (P3HT), and the resulting nanocomposites were evaluated as active layers of solution-processed organic photodetectors with the architecture ITO/PEDOT:PSS/active layer/ZnO/Al. Field-emission scanning electron microscopy with energy-dispersive x-ray spectroscopy, x-ray diffraction (XRD), UV–Vis absorption and Raman spectroscopy were used to examine the morphology, structure and optical response of the films. All composites showed broadened absorption and a lower apparent optical band gap (1.76–1.79 eV) than pristine P3HT (1.97 eV), and narrowing of the P3HT C=C Raman band indicated improved molecular order. Under white-light illumination of 100 mW cm −2 at −2 V, the PG-P3HT device exhibited the highest responsivity (2.28 mA W −1) and shot-noise-limited specific detectivity (1.05 × 10 9 Jones), owing to a dark current that remained close to that of pristine P3HT. All devices showed apparent diode ideality factors of 2.7–3.4, indicative of trap-assisted recombination, and the AG-P3HT device showed the highest reverse saturation current. Impedance spectroscopy in the dark at 0 V yielded the largest recombination resistance (1.008 × 10 5 Ω) and the longest effective carrier lifetime (3.0 ms) for the PG-P3HT device, in agreement with its Bode characteristic frequency, whereas the AG-P3HT device was dominated by aggregation-related leakage. Combined XRD and Raman analysis showed that the graphene derivatives increase the intrachain order of P3HT without changing its π – π stacking distance. The superior behaviour of PG-P3HT is attributed mainly to the non-percolating dispersion of PG in the polymer matrix, which suppresses shunt pathways and recombination, whereas restacked AG aggregates, identified by the strongest graphitic (002) reflection, form low-resistance leakage paths. Because the energy alignment reported for amine-doped graphene would favour electron extraction more than that of phosphorus-containing graphene, the device ranking is governed by the dispersion state rather than by energetics. The results identify the functional group of graphene as a decisive parameter for dark-current suppression in P3HT-based photodetectors.</description>
+    </item>
+    <item>
+      <title>Organic photovoltaic catalyst with intrinsic Co-N4 active sites for enhanced electron transfer and Pt-free solar hydrogen evolution</title>
+      <link>https://doi.org/10.1016/j.cej.2026.185333</link>
+      <guid isPermaLink="false">10.1016/j.cej.2026.185333</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+      <description>[Chemical Engineering Journal] No abstract indexed yet — click through to view the full article.</description>
     </item>
     <item>
       <title>Asymmetric End‐Capped Acceptors Modulate Nucleation Kinetics for Efficient Ternary Polymer Solar Cells</title>
@@ -67,6 +81,13 @@
       <guid isPermaLink="false">10.1002/adma.76143</guid>
       <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
       <description>[Advanced Materials] (PCE 21.00% · D18/L8-BO) The performance of organic solar cells based on non-fullerene acceptors is largely constrained by the intricate control of active-layer morphology, where achieving a desirable balance between local packing order and domain growth control of the active layer still poses a formidable challenge. Here, we design a ferrocenyl‑ethynyl‑functionalized Y‑series acceptor Y‑Fc as a molecular regulator to construct ternary devices based on the classic D18:L8‑BO host blend. The ferrocenyl pendant, featuring high polarizability, enables strong intermolecular interactions with L8-BO, promotes solution-state dynamic assembly, and moderates aggregation propagation during film formation. Experiments and molecular dynamics simulations confirm that Y‑Fc boosts local molecular ordering while curbing excessive domain proliferation. This multiscale morphological optimization delivers a shortened π-π stacking distance, greater coherence length, reduced phase-separation size and improved domain purity. Benefiting from the synergistically optimized morphology, the optimized D18:L8‑BO:Y‑Fc ternary organic solar cell delivers a prominent power conversion efficiency of 21.00%, a significant improvement over the 19.62% efficiency of the pristine binary counterpart. This work underscores the great potential of the ferrocenyl moiety in morphological regulation and offers guidelines for the rational design of non-fullerene acceptors toward high-performance organic solar cells.</description>
+    </item>
+    <item>
+      <title>Integrated Design of Multifunctional Solvent Additives Toward Highly Efficient Organic Solar Cells</title>
+      <link>https://doi.org/10.1002/adma.76136</link>
+      <guid isPermaLink="false">10.1002/adma.76136</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+      <description>[Advanced Materials] (PM6/L8-BO/BTP-eC9) While solvent additives (SAs) play a critical role in optimizing the active-layer morphologies of organic solar cells (OSCs), they generally fail to participate in the photo-induced electronic processes due to unfavorable energy-level alignments with active-layer components. Here, to exploit SAs much more efficiently, an integrated design strategy combining density functional theory calculations, molecular dynamics simulations, and experimental validations is described. As a proof-of-concept, this strategy points to a multifunctional 1,2,4-trimethoxynaphthalene (1,2,4-TMN) additive for PM6:non-fullerene acceptor active layers, in which the methoxy groups afford an ionization potential well-aligned to that of PM6 and a high dipole moment. 1,2,4-TMN not only effectively modulates the active-layer morphology, but also accelerates the charge-transfer rates and importantly opens new hole-transport pathways, yielding enhanced and balanced hole/electron mobilities. Substantially improved photovoltaic performance is validated in a series of PM6-based OSCs. Notably, PM6:L8-BO:BTP-eC9 OSCs achieve a state-of-the-art efficiency of 21.01% (certified as 20.52%). Our integrated design strategy thus offers a new avenue for developing multifunctional SAs toward highly efficient OSCs.</description>
     </item>
     <item>
       <title>Micro emulsion-assisted formation and thermally driven morphology evolution of P3P6T: PCBM bulk heterojunctions via ultrasonic spray deposition for application in organic solar cells</title>
@@ -179,13 +200,6 @@
       <guid isPermaLink="false">10.31635/ccschem.026.202608219</guid>
       <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
       <description>[CCS Chemistry] Near-infrared (NIR) photodetectors are essential for wearable electronics, biomedical sensing, and optical communications. Conventional photomultiplication photodetectors (PM-PDs), however, require high operating voltages to realize high gain, which severely restricts their use in low-power applications. Herein, we demonstrate a low-voltage, high-responsivity narrowband NIR photomultiplication perovskite photodetector (PM-NPD) based on a perovskite/organic hybrid structure, in which the perovskite serves as the primary NIR photoactive layer while the organic semiconductor functions as an independent carrier-multiplication layer. The device exhibits a narrow spectral response with a full width at half maximum (FWHM) of 33 nm. The organic multiplication layer enables efficient electron trapping and interfacial band bending under low bias, which enhances carrier tunneling injection and photocurrent gain. Meanwhile, the well-ordered crystal structure of the perovskite layer facilitates efficient hole tunneling injection from the organic layer. At an applied bias of only −2 V, the device achieves an external quantum efficiency (EQE) of 1628%, which is 7.8 times and 81.4 times higher than those of pure perovskite and pure organic photodetectors, respectively. It also possesses superior narrowband detection capability and strong anti-interference performance. This structural design provides an effective strategy to achieve low-voltage photomultiplication, showing great promise for low-power wearable NIR detection systems.</description>
-    </item>
-    <item>
-      <title>Amine-and phosphate-functionalized graphene in P3HT nanocomposite active layers for solution-processed organic photodetectors</title>
-      <link>https://doi.org/10.1088/1402-4896/aecc0c</link>
-      <guid isPermaLink="false">10.1088/1402-4896/aecc0c</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
-      <description>[Physica Scripta] (PEDOT:PSS) Pristine graphene (G), amine-functionalized graphene (AG) and phosphate-functionalized graphene (PG) were incorporated at 2 wt% into poly(3-hexylthiophene) (P3HT), and the resulting nanocomposites were evaluated as active layers of solution-processed organic photodetectors with the architecture ITO/PEDOT:PSS/active layer/ZnO/Al. Field-emission scanning electron microscopy (FESEM) with energy-dispersive X-ray spectroscopy (EDS), X-ray diffraction (XRD), UV–Vis absorption and Raman spectroscopy were used to examine the morphology, structure and optical response of the films. All composites showed broadened absorption and a lower apparent optical band gap (1.76–1.79 eV) than pristine P3HT (1.97 eV), and narrowing of the P3HT C=C Raman band indicated improved molecular order. Under white-light illumination of 100 mW cm−2 at −2 V, the PG-P3HT device exhibited the highest responsivity (2.28 mA W−1) and shot-noise-limited specific detectivity (1.05 × 109 Jones), owing to a dark current that remained close to that of pristine P3HT. All devices showed apparent diode ideality factors of 2.7–3.4, indicative of trap-assisted recombination, and the AG-P3HT device showed the highest reverse saturation current. Impedance spectroscopy in the dark at 0 V yielded the largest recombination resistance (1.008 × 105 Ω) and the longest effective carrier lifetime (3.0 ms) for the PG-P3HT device, in agreement with its Bode characteristic frequency, whereas the AG-P3HT device was dominated by aggregation-related leakage. Combined XRD and Raman analysis showed that the graphene derivatives increase the intrachain order of P3HT without changing its π–π stacking distance. The superior behaviour of PG-P3HT is attributed mainly to the non-percolating dispersion of PG in the polymer matrix, which suppresses shunt pathways and recombination, whereas restacked AG aggregates, identified by the strongest graphitic (002) reflection, form low-resistance leakage paths. Because the energy alignment reported for amine-doped graphene would favour electron extraction more than that of phosphorus-containing graphene, the device ranking is governed by the dispersion state rather than by energetics.</description>
     </item>
     <item>
       <title>Pyridine‐Modulated Silver Nanowire Transparent Electrodes for ITO‐Free Thick‐Film Organic Solar Cells</title>
@@ -340,20 +354,6 @@
       <guid isPermaLink="false">2610.09389v1</guid>
       <pubDate>Wed, 07 Oct 2026 03:47:04 GMT</pubDate>
       <description>[arXiv Preprint] Predicting the dynamic polarizability tensor of organic molecules is essential for simulating light-matter interactions in optoelectronic devices, yet conventional quantum-chemical methods such as time-dependent density functional theory (TD-DFT) are computationally expensive and limit large-scale screening. We present an equivariant graph neural network architecture that predicts frequency-dependent, complex-valued dynamic polarizability tensors directly from readily available molecular information, such as 3D geometry and UV-vis spectra. The model learns to approximate the shape and magnitude of the dynamic polarizability tensor, capturing both dispersive and absorptive features that define the molecular optical response. We evaluate the model on molecules from both the QM9 dataset and the Harvard organic photovoltaic dataset using various metrics, including the earth mover&apos;s distance, which is suitable for comparing spectral quantities. For both datasets, the model successfully reproduces the main features of the dynamic polarizability tensor and generalizes across diverse molecules. To assess the applicability, we further validated the model using a downstream workflow to calculate the optical properties of organic photovoltaic devices. We used the model-predicted polarizabilities to perform device-level optical simulations, yielding charge carrier generation rates in agreement with TD-DFT-based results ($R^2 = 0.94$). Our approach offers a promising complement, or even an alternative, to conventional methods such as TD-DFT, enabling faster and more efficient screening of photoactive organic molecules for optoelectronic applications.</description>
-    </item>
-    <item>
-      <title>Mobility-lifetime relation links photodegradation in spin-coated and gravure-printed organic solar cells</title>
-      <link>http://arxiv.org/abs/2609.22467v1</link>
-      <guid isPermaLink="false">2609.22467v1</guid>
-      <pubDate>Fri, 18 Sep 2026 18:27:50 GMT</pubDate>
-      <description>[arXiv Preprint] (PM6) The degradation mechanisms of organic solar cells (OSCs) have been studied primarily in spin-coated, laboratory-scale devices, whereas scalable processing modifies the device architecture, active-layer morphology, and underlying charge-transport and recombination properties. Whether these changes also alter how solar cells degrade remains unclear. Here, we compare spin-coated and fully roll-to-roll-compatible gravure-printed PM6:Y12 solar cells during $\sim$1000 h of continuous illumination. Despite distinct initial properties and degradation signatures, the loss of power-conversion efficiency systematically follows the mobility-lifetime product $μτ$. Remarkably, ageing of the printed devices increases the recombination lifetime while strongly reducing charge-carrier mobility, showing that a longer lifetime alone does not imply improved device performance. The mobility reduction is accompanied by decreased PM6 lamellar order, whereas the additional open-circuit voltage loss originates predominantly from increased non-radiative recombination. Dark recovery further reveals a metastable contribution specific to the printed architecture. These results identify the mobility-lifetime product as a unifying physical descriptor for photodegradation, linking ageing-induced microscopic changes to macroscopic performance loss across spin-coated and scalable printed OSCs.</description>
-    </item>
-    <item>
-      <title>Capacitance of Undoped Thin-Film Diodes</title>
-      <link>http://arxiv.org/abs/2609.08047v1</link>
-      <guid isPermaLink="false">2609.08047v1</guid>
-      <pubDate>Mon, 07 Sep 2026 23:10:33 GMT</pubDate>
-      <description>[arXiv Preprint] The capacitance of thin-film diodes based on undoped semiconductors are dominated by injected charge carriers rather than doping-induced carriers. However, an analytical framework of the capacitance in these devices has remained elusive. Here, we derive an analytical description of the capacitance, fully accounting for injected charge carrier and electrode charge effects. Based on these findings, a method to extract the built-in voltage in these devices is presented. The theoretical framework is substantiated numerically by drift-diffusion simulations and experimentally on organic solar cells.</description>
     </item>
   </channel>
 </rss>

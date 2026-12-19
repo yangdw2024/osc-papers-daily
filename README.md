@@ -18,25 +18,25 @@
 ## 最新 OSC 文献速览
 
 <!-- OSC-DAILY-START -->
-> 最近更新：**2026-12-18**（累计收录 **74** 篇真实 OSC/OPV 文献 · [订阅 RSS](./public/feed.xml) · [每日 Markdown 归档](./data/daily/2026-12-18.md)）
+> 最近更新：**2026-12-19**（累计收录 **76** 篇真实 OSC/OPV 文献 · [订阅 RSS](./public/feed.xml) · [每日 Markdown 归档](./data/daily/2026-12-19.md)）
 
 | 发布日期 | 文献标题 | 期刊 / 来源 | 提取指标 / 体系 | 标签 |
 | :--- | :--- | :--- | :--- | :--- |
 | 2027-01-01 | [What makes a good photoactive monomer: insights from excited state analysis](https://doi.org/10.1039/d6ta07313a) | Journal of Materials Chemistry A | — | 有机光伏综合 |
 | 2027-01-01 | [Optimisation of measurement and data analysis of time-resolved X-ray absorption spectroscopy of thin film organic semiconductors](https://doi.org/10.1039/d6fd00089d) | Faraday Discussions | Y6 | 非富勒烯受体 |
 | 2027-01-01 | [Substituent-engineered azoquinoline additives for efficient PM6:Y6 ternary organic solar cells](https://doi.org/10.1039/d6lf00192k) | RSC Applied Interfaces | PM6/Y6 | 非富勒烯受体, 三元体系 |
-| 2027-01-01 | [Tailoring aggregation pathways to narrow excited-state energetic disorder in ternary organic solar cells](https://doi.org/10.1039/d6ee06636d) | Energy & Environmental Science | PM6/L8-BO | 非富勒烯受体, 三元体系 |
 | 2027-01-01 | [Thermally driven face-on-to-edge-on reorganization in selenium-engineered A–D–A-type organic semiconductors enables solution-processed single-crystal-like thin films for high-mobility n-type transistors](https://doi.org/10.1039/d6sc07072h) | Chemical Science | — | 非富勒烯受体, 分子动力学与形貌 |
 | 2027-01-01 | [Morphology regulation via α-branched side-chain engineering of acceptors in ternary organic solar cells](https://doi.org/10.1039/d6qm01012a) | Materials Chemistry Frontiers | PM6/L8-BO | 非富勒烯受体, 三元体系 |
+| 2027-01-01 | [Tailoring aggregation pathways to narrow excited-state energetic disorder in ternary organic solar cells](https://doi.org/10.1039/d6ee06636d) | Energy & Environmental Science | PM6/L8-BO | 非富勒烯受体, 三元体系 |
 | 2027-01-01 | [Diffusion-limited or dissociation-limited charge generation in organic solar cells? II. Role of driving force in exciton and charge-carrier dynamics](https://doi.org/10.1039/d6el00049e) | EES Solar | — | 电荷传输与复合 |
+| 2026-12-17 | [Amine- and phosphate-functionalized graphene in P3HT nanocomposite active layers for solution-processed organic photodetectors](https://doi.org/10.1088/1402-4896/aecc0c) | Physica Scripta | PEDOT:PSS | 非富勒烯受体, 体相异质结 |
+| 2026-12-16 | [Organic photovoltaic catalyst with intrinsic Co-N4 active sites for enhanced electron transfer and Pt-free solar hydrogen evolution](https://doi.org/10.1016/j.cej.2026.185333) | Chemical Engineering Journal | — | 有机光伏综合 |
 | 2026-12-16 | [Asymmetric End‐Capped Acceptors Modulate Nucleation Kinetics for Efficient Ternary Polymer Solar Cells](https://doi.org/10.1002/adfm.80263) | Advanced Functional Materials | PM6 | 三元体系, 体相异质结 |
 | 2026-12-16 | [Ferrocene Pendant Engineering Reconciles Local Molecular Packing and Mesoscale Morphology in Organic Solar Cells](https://doi.org/10.1002/adma.76143) | Advanced Materials | PCE 21.00% · D18/L8-BO | 非富勒烯受体, 三元体系 |
+| 2026-12-16 | [Integrated Design of Multifunctional Solvent Additives Toward Highly Efficient Organic Solar Cells](https://doi.org/10.1002/adma.76136) | Advanced Materials | PM6/L8-BO/BTP-eC9 | 非富勒烯受体, 体相异质结 |
 | 2026-12-15 | [Micro emulsion-assisted formation and thermally driven morphology evolution of P3P6T: PCBM bulk heterojunctions via ultrasonic spray deposition for application in organic solar cells](https://doi.org/10.1007/s10854-026-19120-9) | Journal of Materials Science Materials in Electronics | PCE 2.56% · Voc 0.56 V · Jsc 11.31 mA/cm² · FF 40.4% · PCBM/PEDOT:PSS | 体相异质结, 分子动力学与形貌 |
 | 2026-12-15 | [Thermal stability, defect-induced recombination, and ANN-based performance prediction of inverted PBDB-T:ITIC organic solar cells](https://doi.org/10.1016/j.nxmate.2026.104303) | Next Materials | PBDB-T/ITIC | 非富勒烯受体, 电荷传输与复合 |
 | 2026-12-15 | [A Review of Emerging Solar Cell Materials for Next-Generation Photovoltaic Applications](https://doi.org/10.5281/zenodo.25236476) | Zenodo (CERN European Organization for Nuclear Research) | — | 非富勒烯受体, 稳定性 |
-| 2026-12-15 | [Stability of Y6-Based Non-Fullerene Acceptors in Organic Solar Cells: Molecular Design Strategies and Degradation Mechanisms](https://doi.org/10.1038/s41529-026-00915-4) | npj Materials Degradation | Y6 | 非富勒烯受体, 三元体系 |
-| 2026-12-15 | [Enhanced Charge Separation by Molecular Ordering in PM6:Y6 Bulk Heterojunction Blends](https://doi.org/10.1021/acs.jpclett.6c03903) | The Journal of Physical Chemistry Letters | PM6/Y6 | 非富勒烯受体, 体相异质结 |
-| 2026-12-15 | [Life Cycle Assessment and Environmental Optimization of Graphene-Oxide-Modified Rubrene: PC71BM Organic Photovoltaic Devices](https://doi.org/10.3390/en19246134) | Energies | PC71BM | 体相异质结, 界面工程 |
 <!-- OSC-DAILY-END -->
 
 ## 快速开始
