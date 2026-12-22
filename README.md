@@ -18,7 +18,7 @@
 ## 最新 OSC 文献速览
 
 <!-- OSC-DAILY-START -->
-> 最近更新：**2026-12-21**（累计收录 **80** 篇真实 OSC/OPV 文献 · [订阅 RSS](./public/feed.xml) · [每日 Markdown 归档](./data/daily/2026-12-21.md)）
+> 最近更新：**2026-12-22**（累计收录 **82** 篇真实 OSC/OPV 文献 · [订阅 RSS](./public/feed.xml) · [每日 Markdown 归档](./data/daily/2026-12-22.md)）
 
 | 发布日期 | 文献标题 | 期刊 / 来源 | 提取指标 / 体系 | 标签 |
 | :--- | :--- | :--- | :--- | :--- |
@@ -29,14 +29,14 @@
 | 2027-01-01 | [Morphology regulation via α-branched side-chain engineering of acceptors in ternary organic solar cells](https://doi.org/10.1039/d6qm01012a) | Materials Chemistry Frontiers | PM6/L8-BO | 非富勒烯受体, 三元体系 |
 | 2027-01-01 | [Tailoring aggregation pathways to narrow excited-state energetic disorder in ternary organic solar cells](https://doi.org/10.1039/d6ee06636d) | Energy & Environmental Science | PM6/L8-BO | 非富勒烯受体, 三元体系 |
 | 2027-01-01 | [Diffusion-limited or dissociation-limited charge generation in organic solar cells? II. Role of driving force in exciton and charge-carrier dynamics](https://doi.org/10.1039/d6el00049e) | EES Solar | — | 电荷传输与复合 |
+| 2026-12-20 | [The compensation voltage of organic solar cells is a measure of transport resistance, not charge photogeneration](http://arxiv.org/abs/2612.33703v1) | arXiv Preprint | PM6/Y6 | 非富勒烯受体, 电荷传输与复合 |
 | 2026-12-19 | [“Two‐in‐One” Vinyl‐Bridged Side Chain Locking Suppresses Conformational Relaxation for 20.55% Efficient and Stable Binary Organic Solar Cells](https://doi.org/10.1002/anie-26-23628) | Angewandte Chemie International Edition | D18 | 非富勒烯受体, 电荷传输与复合 |
+| 2026-12-19 | [Frontier-orbital and charge-transport modulation by selenophene substitution and end-group extension in dimeric acceptors-based organic solar cells](https://doi.org/10.1016/j.dyepig.2026.114481) | Dyes and Pigments | — | 有机光伏综合 |
 | 2026-12-18 | [Inverted Polymorphic Dynamics in Bulk Heterojunctions: A Fullerene-Driven Mechanism Governing Stability in Organic Solar Cells](https://doi.org/10.1021/acsami.6c17677) | ACS Applied Materials & Interfaces | PC71BM | 非富勒烯受体, 体相异质结 |
 | 2026-12-17 | [Amine- and phosphate-functionalized graphene in P3HT nanocomposite active layers for solution-processed organic photodetectors](https://doi.org/10.1088/1402-4896/aecc0c) | Physica Scripta | PEDOT:PSS | 非富勒烯受体, 体相异质结 |
 | 2026-12-16 | [Organic photovoltaic catalyst with intrinsic Co-N4 active sites for enhanced electron transfer and Pt-free solar hydrogen evolution](https://doi.org/10.1016/j.cej.2026.185333) | Chemical Engineering Journal | — | 有机光伏综合 |
 | 2026-12-16 | [Asymmetric End‐Capped Acceptors Modulate Nucleation Kinetics for Efficient Ternary Polymer Solar Cells](https://doi.org/10.1002/adfm.80263) | Advanced Functional Materials | PM6 | 三元体系, 体相异质结 |
 | 2026-12-16 | [Ferrocene Pendant Engineering Reconciles Local Molecular Packing and Mesoscale Morphology in Organic Solar Cells](https://doi.org/10.1002/adma.76143) | Advanced Materials | PCE 21.00% · D18/L8-BO | 非富勒烯受体, 三元体系 |
-| 2026-12-16 | [Integrated Design of Multifunctional Solvent Additives Toward Highly Efficient Organic Solar Cells](https://doi.org/10.1002/adma.76136) | Advanced Materials | PM6/L8-BO/BTP-eC9 | 非富勒烯受体, 体相异质结 |
-| 2026-12-15 | [Micro emulsion-assisted formation and thermally driven morphology evolution of P3P6T: PCBM bulk heterojunctions via ultrasonic spray deposition for application in organic solar cells](https://doi.org/10.1007/s10854-026-19120-9) | Journal of Materials Science Materials in Electronics | PCE 2.56% · Voc 0.56 V · Jsc 11.31 mA/cm² · FF 40.4% · PCBM/PEDOT:PSS | 体相异质结, 分子动力学与形貌 |
 <!-- OSC-DAILY-END -->
 
 ## 快速开始

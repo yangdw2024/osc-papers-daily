@@ -4,7 +4,7 @@
     <title>OSC Papers Daily — 有机太阳能电池每日文献日报</title>
     <link>https://github.com/yangdw2024/osc-papers-daily</link>
     <description>Automated daily literature digest for organic solar cells (OSCs) from OpenAlex, Crossref, and arXiv.</description>
-    <lastBuildDate>Mon, 21 Dec 2026 06:43:13 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 07:14:05 GMT</lastBuildDate>
     <item>
       <title>What makes a good photoactive monomer: insights from excited state analysis</title>
       <link>https://doi.org/10.1039/d6ta07313a</link>
@@ -55,11 +55,25 @@
       <description>[EES Solar] Reducing the LE–CT driving force shifts charge generation from diffusion-limited to dissociation-limited behaviour. Exciton back-diffusion and repeated interfacial encounters then govern free-charge formation.</description>
     </item>
     <item>
+      <title>The compensation voltage of organic solar cells is a measure of transport resistance, not charge photogeneration</title>
+      <link>http://arxiv.org/abs/2612.33703v1</link>
+      <guid isPermaLink="false">2612.33703v1</guid>
+      <pubDate>Sun, 20 Dec 2026 22:33:49 GMT</pubDate>
+      <description>[arXiv Preprint] (PM6/Y6) The photocurrent of organic solar cells is usually determined as the difference between dark and illuminated current. When plotted against an effective voltage $V_{eff} = V_0 - V$, it is widely used to extract an exciton dissociation probability $η_{diss}$ and a charge collection probability $η_{col}$. The compensation voltage $V_0$, at which the dark and illuminated current-voltage curves cross, was introduced for single-layer polymer diodes as the bias that compensates the built-in field. However, for the ideal diode equation - and for any solar cell with voltage-independent generation and perfect charge extraction - the superposition principle holds: the two curves never cross, and the compensation voltage is infinite. A finite $V_0$ is therefore by itself a sign of a non-ideal device. Here, we show analytically that in a bulk-heterojunction solar cell $V_0$ is not a flat-band voltage, but is set by the transport resistance. We find that $V_0 - V_{oc}$ in units of $k_B T/e$ is a function of only the figure of merit $α$ and the recombination and transport ideality factors $n_{id}$ and $n_σ$, respectively, and approaches zero for large $α$. Our analytical model is validated with temperature- and light intensity-dependent current-voltage data of PM6:Y6, a blend with virtually barrierless charge photogeneration, between 100 and 300 K and between 0.1 and 1.4 suns. Our results demonstrate that $J_{photo}$ against $V_{eff}$ reports on the transport resistance, not on charge photogeneration.</description>
+    </item>
+    <item>
       <title>“Two‐in‐One” Vinyl‐Bridged Side Chain Locking Suppresses Conformational Relaxation for 20.55% Efficient and Stable Binary Organic Solar Cells</title>
       <link>https://doi.org/10.1002/anie-26-23628</link>
       <guid isPermaLink="false">10.1002/anie-26-23628</guid>
       <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
       <description>[Angewandte Chemie International Edition] (D18) Molecular engineering of non-fullerene acceptors (NFAs) is central to advancing organic solar cells (OSCs). Alkyl side chains are routinely introduced to ensure solution processability, yet their intrinsic conformational freedom promotes molecular relaxation and worsens non-radiative energy loss. Here we report a &quot;two-in-one&quot; vinyl-bridged side-chain locking strategy and synthesize two NFAs: CY0, bearing two independent vinyl-terminated side chains, and CY1, featuring a merged vinyl-bridged side chain. The &quot;two-in-one&quot; architecture restricts C─N bond free rotation, enhances molecular rigidity, and promotes ordered π-π stacking. Consequently, CY1 exhibits reduced energy disorder, enhanced electron mobility, suppressed electron-phonon coupling, and improved photoluminescence quantum yield. The D18:CY1-based binary OSC delivers a champion power conversion efficiency (PCE) of 20.55%, substantially outperforming the CY0-based control device (19.30%). Moreover, the CY1-based device shows superior thermal and photostability, retaining 80% of its initial PCE after 980 h at 85°C and 1170 h under continuous 1-sun illumination. This work demonstrates that merging two flexible side chains into a conformationally locked architecture is an advanced design principle for high-efficiency and durable organic photovoltaics.</description>
+    </item>
+    <item>
+      <title>Frontier-orbital and charge-transport modulation by selenophene substitution and end-group extension in dimeric acceptors-based organic solar cells</title>
+      <link>https://doi.org/10.1016/j.dyepig.2026.114481</link>
+      <guid isPermaLink="false">10.1016/j.dyepig.2026.114481</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>[Dyes and Pigments] No abstract indexed yet — click through to view the full article.</description>
     </item>
     <item>
       <title>Inverted Polymorphic Dynamics in Bulk Heterojunctions: A Fullerene-Driven Mechanism Governing Stability in Organic Solar Cells</title>
@@ -340,20 +354,6 @@
       <guid isPermaLink="false">10.1002/anie.9925270</guid>
       <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
       <description>[Angewandte Chemie International Edition] (PCE 20.08% · D18/BTP-eC9) Morphological instability under thermal and light stress remains a critical bottleneck for achieving both high efficiency and long-term operational durability in organic photovoltaics. In this study, a novel star-shaped octameric non-fullerene acceptor, designated as POSS-8Y, was synthesized via a modular &quot;branch-first, core-grafting&quot; strategy by anchoring Y-series derivatives onto a rigid Polyhedral Oligomeric Silsesquioxane (POSS) cage core. Characterized by a highly symmetric compact conformation and molecular rigidity, POSS-8Y exhibits a high glass transition temperature of 179°C and favorable thermodynamic compatibility with the host active layer components. When incorporated as a synergistic third component into the D18:BTP-eC9 matrix, POSS-8Y acts as an effective steric regulator, successfully modulating the film-formation kinetics by extending the film-formation time, reducing the Urbach energy to 24.01 meV, and optimizing the bulk heterojunction morphology with well-controlled phase separation. Consequently, the optimized ternary device delivers a champion power conversion efficiency of 20.08% alongside accelerated charge extraction and suppressed recombination. More importantly, the ternary solar cells exhibit good operational durability, achieving a near fourfold enhancement in thermal stability (T80 ≈ 1128 h at 80°C) and improved photostability (T80 ≈ 1130 h). This work highlights the immense potential of POSS-functionalized oligomeric acceptors in breaking the efficiency-stability trade-off for next-generation organic electronics.</description>
-    </item>
-    <item>
-      <title>Suppressing Backbone Disorder via Dual Noncovalent Conformational Locks Enables Over 20.90% Efficiency by Donor Terpolymers</title>
-      <link>https://doi.org/10.1002/anie.4035300</link>
-      <guid isPermaLink="false">10.1002/anie.4035300</guid>
-      <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
-      <description>[Angewandte Chemie International Edition] (PM6/Y6) Ternary copolymerization offers significant promise for developing high-performance polymer donors. Nevertheless, the incorporation of a third unit inevitably compromises backbone regularity and induces structural disorder. Thus, a key challenge lies in balancing the advantages brought by the third component with the entropy-driven constraints arising from structural disorder. Herein, three terpolymers (CN-5, CN-10, CN-15) are developed by incorporating (thiazolo [5,4-d] thiazole-2,5-diyl) bis (4-((2-hexyldecyl)oxy) thiophene-3-carbonitrile (TTzCN) as an additional component. Benefiting from the strong electron-deficient characteristics and S···O and S···CN dual noncovalent conformational locks of TTzCN, the resulting terpolymers demonstrate downshifted energy levels, increased molecular rigidity and planarity while enhancing crystallinity and appropriate miscibility with Y-family to acquire ordered molecular packing, thus realizing optimized phase morphology to facilitate exciton dissociation and charge transport. An efficiency of 20.92% (20.46% certified) was achieved by incorporating CN-10 into the PM6:L8BO system, representing the highest efficiency reported for terpolymer-based polymer solar cells. In comparison, the CN-10:Y6-based device delivered 18.10%, and replacing Y6 with L8BO further improved the efficiency to 19.60%. This work highlights that introducing a highly coplanar third component can suppress backbone disorder, enhance crystallinity, and optimize morphology, thereby enabling significant device performance improvements.</description>
-    </item>
-    <item>
-      <title>Charge-transfer state formation in Y6 (BTP-4F) dimers from TD-DFTB surface hopping</title>
-      <link>http://arxiv.org/abs/2611.36342v1</link>
-      <guid isPermaLink="false">2611.36342v1</guid>
-      <pubDate>Thu, 26 Nov 2026 16:21:48 GMT</pubDate>
-      <description>[arXiv Preprint] (Y6/BTP-4F) Neat films of the non-fullerene acceptor Y6 (BTP-4F) separate charge with remarkably low energetic loss, a behaviour widely attributed to intermolecular charge-transfer (CT) states whose ultrafast formation depends sensitively on local molecular packing. To resolve this packing dependence with atomistic detail, we perform hybrid time-dependent density functional tight binding (TD-DFTB) fewest-switches surface hopping on the six Y6 crystal contact-pair dimers during the first 100~fs following photoexcitation. Analysing the evolving transition density matrices across the donor and acceptor moieties shows that every dimer rapidly relaxes toward $S_1$, but that the specific dimer packing dictates the nature of the generated charge-transfer state. Donor--acceptor overlap structures directly generate intermolecular CT states, whereas acceptor--acceptor overlapping structures generate states trapped in a mix of intra- and intermolecular excitation. Capturing this non-equilibrium partitioning requires explicit atomistic dynamics beyond static calculations or effective models, though we find that analysing a thermal ensemble of structures (without nonadiabatic dynamics) provides some of the key information. We suggest the different location of these states as providing a microscopic rationale for morphology-controlled charge separation in Y6 solids.</description>
     </item>
   </channel>
 </rss>
