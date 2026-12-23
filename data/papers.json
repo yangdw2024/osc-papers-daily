@@ -1,10 +1,10 @@
 {
-  "lastFetch": "2026-12-22T07:14:05.233Z",
-  "total": 82,
+  "lastFetch": "2026-12-23T06:48:56.134Z",
+  "total": 85,
   "sources": {
-    "OpenAlex": 22,
+    "OpenAlex": 21,
     "Crossref": 0,
-    "arXiv": 29
+    "arXiv": 28
   },
   "papers": [
     {
@@ -28,7 +28,7 @@
       "tags": [
         "有机光伏综合"
       ],
-      "fetchedAt": "2026-12-22T07:14:00.435Z"
+      "fetchedAt": "2026-12-23T06:48:44.421Z"
     },
     {
       "id": "76db5f0d2d47f626",
@@ -65,7 +65,7 @@
       "tags": [
         "非富勒烯受体"
       ],
-      "fetchedAt": "2026-12-22T07:14:00.436Z"
+      "fetchedAt": "2026-12-23T06:48:44.423Z"
     },
     {
       "id": "418e83dca5f064f3",
@@ -99,7 +99,7 @@
         "三元体系",
         "体相异质结"
       ],
-      "fetchedAt": "2026-12-22T07:14:00.439Z"
+      "fetchedAt": "2026-12-23T06:48:44.425Z"
     },
     {
       "id": "3ff47b89aca3064a",
@@ -132,7 +132,7 @@
         "分子动力学与形貌",
         "电荷传输与复合"
       ],
-      "fetchedAt": "2026-12-22T07:14:01.303Z"
+      "fetchedAt": "2026-12-23T06:48:44.986Z"
     },
     {
       "id": "f4cab2ac1ab9c82d",
@@ -143,7 +143,7 @@
         "Chaowei Zhao",
         "Jie Fang",
         "Qian Xie",
-        "Gongqiang Li",
+        "G X Li",
         "Can Zhu",
         "Yonggang Wu",
         "Hongjun Ren",
@@ -169,7 +169,7 @@
         "分子动力学与形貌",
         "电荷传输与复合"
       ],
-      "fetchedAt": "2026-12-22T07:14:01.303Z"
+      "fetchedAt": "2026-12-23T06:48:44.986Z"
     },
     {
       "id": "7277c24a8a440ef9",
@@ -233,6 +233,79 @@
       "fetchedAt": "2026-12-18T06:06:22.744Z"
     },
     {
+      "id": "3db424c015537ef9",
+      "title": "Design Rules for Ultraviolet-C-Stable Organic Photovoltaic Active Layers: Predictive Modeling Points to Non-Fused Ring Electron Acceptors",
+      "authors": [
+        "Andreas J. Bornschlegl",
+        "Zesheng Zhang",
+        "Yuchen Bai",
+        "Christian Wissgott",
+        "Rana Ahmad Raza",
+        "Jiale Huang",
+        "Tao Jia",
+        "Hua Tang",
+        "Mingqun Yang",
+        "Yeye Wang",
+        "Tian‐Jiao Wen",
+        "Mei Luo",
+        "Lianjie Zhang",
+        "Xuanang Luo",
+        "Lei Ying",
+        "Chunhui Duan",
+        "Chang‐Zhi Li",
+        "Larry Lüer",
+        "Junwu Chen",
+        "Christoph Josef Brabec"
+      ],
+      "abstract": "Ultraviolet (UV) radiation is a major contributor to the degradation of organic photovoltaics (OPV), making intrinsic UV stability a crucial consideration in active layer material design. Here, ultraviolet-C (UVC) irradiation is employed as an accelerated probe of photochemical stability, providing insights into terrestrial UVA/near-UV degradation and radiation hardness for space applications. A library of 74 donors, 45 acceptors, and 30 donor:acceptor blends was degraded under UVC irradiation in nitrogen, with photochemical changes tracked by in situ UV-visible (UV-vis) spectroscopy. The resulting stability targets were used to develop separate predictive models for donors, acceptors, and blends and were combined with a previous hole transport material data set to construct a global model covering over 250 organic semiconductors. For donors, thickness-related film optical density is the dominant predictor of UVC stability, with thicker, more disordered films exhibiting higher stability, potentially through suppression of close-contact photochemistry. For acceptors, quaternary sp3-carbons at side-chain junctions, characteristic of many ITIC-type acceptors, are identified as the dominant destabilizing motif. Crucially, the blend model shows that this design rule transfers to bulk heterojunctions, identifying acceptor design as the key to intrinsically UVC-stable active layers. Non-fused ring electron acceptors (NFREAs) avoid this destabilizing motif while offering modular, synthetically accessible molecular architectures with broad chemical tunability. Experimentally tested NFREA films and blends show Y-series-level or higher UVC stability, with PM6:EBO-4F exceeding Y-series references. Together with successful predictions for previously unseen NFREA systems, these results demonstrate the potential of predictive UVC-stability modeling for inverse design of stable, high-performance OPV active layers.",
+      "publishedDate": "2026-12-21T00:00:00Z",
+      "source": "OpenAlex",
+      "journal": "Journal of the American Chemical Society",
+      "url": "https://doi.org/10.1021/jacs.6c21430",
+      "doi": "10.1021/jacs.6c21430",
+      "citations": 0,
+      "metrics": {
+        "materials": [
+          "PM6",
+          "ITIC"
+        ]
+      },
+      "tags": [
+        "非富勒烯受体",
+        "三元体系",
+        "体相异质结",
+        "稳定性"
+      ],
+      "fetchedAt": "2026-12-23T06:48:44.986Z"
+    },
+    {
+      "id": "0a5ed60800e1bd54",
+      "title": "Unexpected Thickness Dependence of Reverse Dark Current in Organic Photodetectors: A Path to Enhanced Specific Detectivity",
+      "authors": [
+        "Fred Kretschmer",
+        "Tianyi Zhang",
+        "Oskar J. Sandberg",
+        "Anncharlott Kusber",
+        "Tobias Antrack",
+        "Mike Hambsch",
+        "Stefan C. B. Mannsfeld",
+        "Mathias Nyman",
+        "Karl Leo",
+        "Johannes Benduhn"
+      ],
+      "abstract": "In recent years, organic photodetectors (OPDs) have attracted significant attention, as they offer cost‐efficient fabrication and advantageous characteristics such as bandgap tunability, intrinsic narrowband spectral sensitivity, and mechanical flexibility, alongside steadily improving performance, particularly in terms of specific detectivity (D *). D * characterizes a detector's ability to convert incident photons into charge carriers while accounting for intrinsic device noise, which is commonly associated with the dark current density (J d). Therefore, a thorough understanding of J d is essential for improving D *. State‐of‐the‐art visible‐spectrum OPDs now achieve specific detectivities comparable to, and in some cases exceeding, those of established inorganic photodetectors, making them promising candidates for complementary technologies. In this work, we investigate the dependence of J d on active‐layer thickness. Contrary to the widely accepted assumption that J d decreases monotonically with increasing thickness, we identify a previously unreported non‐monotonic behavior: after an initial decrease, J d reaches a minimum and subsequently increases with further thickness. This effect and its underlying physical mechanisms are systematically analyzed across multiple material systems and photodetector architectures and modeled using drift‐diffusion simulations. These findings provide a basis for further investigations into approaches to mitigate J d in OPDs.",
+      "publishedDate": "2026-12-21T00:00:00Z",
+      "source": "OpenAlex",
+      "journal": "Advanced Functional Materials",
+      "url": "https://doi.org/10.1002/adfm.80279",
+      "doi": "10.1002/adfm.80279",
+      "citations": 0,
+      "tags": [
+        "有机光探测器"
+      ],
+      "fetchedAt": "2026-12-23T06:48:44.987Z"
+    },
+    {
       "id": "bb47a6478caf5fc1",
       "title": "The compensation voltage of organic solar cells is a measure of transport resistance, not charge photogeneration",
       "authors": [
@@ -255,7 +328,7 @@
         "非富勒烯受体",
         "电荷传输与复合"
       ],
-      "fetchedAt": "2026-12-22T07:14:00.075Z"
+      "fetchedAt": "2026-12-23T06:48:47.330Z"
     },
     {
       "id": "8635fee35581c254",
@@ -288,7 +361,7 @@
         "电荷传输与复合",
         "稳定性"
       ],
-      "fetchedAt": "2026-12-22T07:14:01.303Z"
+      "fetchedAt": "2026-12-23T06:48:44.987Z"
     },
     {
       "id": "e1817c2c1e7f0942",
@@ -312,7 +385,7 @@
       "tags": [
         "有机光伏综合"
       ],
-      "fetchedAt": "2026-12-22T07:14:01.304Z"
+      "fetchedAt": "2026-12-23T06:48:44.987Z"
     },
     {
       "id": "3928083a35851e1b",
@@ -348,7 +421,30 @@
         "电荷传输与复合",
         "稳定性"
       ],
-      "fetchedAt": "2026-12-22T07:14:01.304Z"
+      "fetchedAt": "2026-12-23T06:48:44.988Z"
+    },
+    {
+      "id": "b32918ccb2ce2ce0",
+      "title": "Electrical Bandgap Sensitivity of an Organic Solar Cell Simulated with Silvaco ATLAS",
+      "authors": [
+        "Mouhamadou Sam",
+        "Aly Toure",
+        "Jacques Ammasiga Faye",
+        "Fatma Sow",
+        "Ahmed Mohamed-Yahya",
+        "Mamadou Lamine Samb"
+      ],
+      "abstract": "This study examines the electrical sensitivity of an ITO/HTL/Organic/ETL/Al solar-cell model to the active-layer bandgap parameter in Silvaco ATLAS. The objective is to characterize the response of an existing calculation under fixed declared parameters, rather than to predict an optimum material bandgap or a realizable conversion efficiency. The main dataset contains 33 electrical bandgap values between 1 and 3 eV. Nineteen current-voltage curves permit independent extraction, including 17 bandgaps shared with the main series. Extracted short-circuit current density, open-circuit voltage and fill factor agree with the corresponding tabulated values within rounding precision. The calculated current rises sharply before approaching 31.88 mA·cm⁻ 2, and the voltage increases from 0.6377 to approximately 1.7016 V. The tabulated fill factor has a minimum of 16.84% at 1.60 eV and a maximum of 66.83% at 1.90 eV; its local variation near 1.70-1.72 eV remains unresolved. These features describe the numerical response of the adopted model. The constant optical indices, n = 3 and k = 1, do not impose an absorption threshold that shifts with the electrical bandgap. In addition, the generated cathode geometry has not been verified and spatial, voltage-step and bandgap-sampling convergence have not been demonstrated. These are major limitations that prevent treating the calculated trends as validated device predictions. No optimum-bandgap or high-efficiency claim is made. The contribution is a documented electrical sensitivity analysis that distinguishes internal numerical consistency from physical validation and identifies the calculations needed before interpreting the response in terms of material performance.",
+      "publishedDate": "2026-12-18T00:00:00Z",
+      "source": "OpenAlex",
+      "journal": "Science Research",
+      "url": "https://doi.org/10.11648/j.sr.20261406.31",
+      "doi": "10.11648/j.sr.20261406.31",
+      "citations": 0,
+      "tags": [
+        "界面工程"
+      ],
+      "fetchedAt": "2026-12-23T06:48:44.989Z"
     },
     {
       "id": "b85acc0735725446",
@@ -381,7 +477,7 @@
         "稳定性",
         "有机光探测器"
       ],
-      "fetchedAt": "2026-12-22T07:14:01.305Z"
+      "fetchedAt": "2026-12-23T06:48:44.990Z"
     },
     {
       "id": "e8c15e9a5bb43635",
@@ -410,7 +506,7 @@
       "tags": [
         "有机光伏综合"
       ],
-      "fetchedAt": "2026-12-22T07:14:01.306Z"
+      "fetchedAt": "2026-12-23T06:48:44.990Z"
     },
     {
       "id": "35e6be11d6a34684",
@@ -448,7 +544,7 @@
         "聚合物太阳能电池",
         "电荷传输与复合"
       ],
-      "fetchedAt": "2026-12-22T07:14:01.307Z"
+      "fetchedAt": "2026-12-23T06:48:44.991Z"
     },
     {
       "id": "f931e90b794123fd",
@@ -483,7 +579,7 @@
         "体相异质结",
         "分子动力学与形貌"
       ],
-      "fetchedAt": "2026-12-22T07:14:01.307Z"
+      "fetchedAt": "2026-12-23T06:48:44.991Z"
     },
     {
       "id": "58327504b1053d21",
@@ -522,7 +618,7 @@
         "体相异质结",
         "分子动力学与形貌"
       ],
-      "fetchedAt": "2026-12-22T07:14:01.307Z"
+      "fetchedAt": "2026-12-23T06:48:44.991Z"
     },
     {
       "id": "a13aa6839f82c5eb",
@@ -537,7 +633,7 @@
       "abstract": "Aqueous-processable conjugated polymers offer an environment-friendly pathway for organic solar cell fabrication. In this work, a bulk-heterojunction(BHJ) comprising water soluble poly(3-(potassium-6-hexanoate) thiophene-2,5-diyl) (P3P6T) as donor and(6,6(-phenyl-C-61-butyric acid methyl ester)) (PCBM) as acceptor was synthesized using a microemulsion approach in combination with ultrasonic spray deposition. Two orthogonal solvents, water for P3P6T and dichlorobenzene for PCBM were used. These were mixed with isopropanol in specific proportions, to form a stable microemulsion. Use of orthogonal solvents for the donor and acceptor enabled controlled separation of donor–acceptor pure phases during spray deposition. Morphological and optical studies revealed that as-deposited films exhibited submicron sized PCBM islands. Short-time thermal annealing (120 °C, 5 min) promoted interfacial diffusion and the formation of continuous interpenetrating donor–acceptor networks, as evidenced by red-shifted absorption and strong photoluminescence quenching. Prolonged annealing led to over-coarsening and reduced interfacial areas. The optimized device, with structure ITO/PEDOT:PSS/P3HT/P3P6T:PCBM/ PCBM /Al, achieved a power conversion efficiency of 2.56% with Voc = 0.56 V, Jsc = 11.31 mA cm⁻², and FF = 40.4%. The study demonstrates that microemulsion-assisted ultrasonic spray deposition enables morphology control in aqueous-processable BHJ systems and provides a scalable route for environmentally friendly OPV fabrication. Relevance Summary: This work is focused on a novel microemulsion-assisted ultrasonic spray approach, which uses orthogonal solvents and a co-solvent to precisely control donor–acceptor morphology in aqueous-processable BHJ systems. Unlike prior studies, it allows tunable, pure and optimized submicron scale phase separation, which is an essential factor for BHJ based optoelectronic devices. This work advances scalable, eco-friendly fabrication of organic solar cells with enhanced morphology control.",
       "publishedDate": "2026-12-15T00:00:00Z",
       "source": "OpenAlex",
-      "journal": "Journal of Materials Science Materials in Electronics",
+      "journal": "Journal of Materials Science: Materials in Electronics",
       "url": "https://doi.org/10.1007/s10854-026-19120-9",
       "doi": "10.1007/s10854-026-19120-9",
       "citations": 0,
@@ -558,7 +654,7 @@
         "界面工程",
         "大面积制备"
       ],
-      "fetchedAt": "2026-12-22T07:14:01.308Z"
+      "fetchedAt": "2026-12-23T06:48:44.992Z"
     },
     {
       "id": "9578077149b3eee6",
@@ -1637,7 +1733,7 @@
         "非富勒烯受体",
         "分子动力学与形貌"
       ],
-      "fetchedAt": "2026-12-22T07:14:00.075Z"
+      "fetchedAt": "2026-12-23T06:48:47.330Z"
     },
     {
       "id": "791eec337dd033e9",
@@ -1670,7 +1766,7 @@
         "分子动力学与形貌",
         "电荷传输与复合"
       ],
-      "fetchedAt": "2026-12-22T07:14:00.076Z"
+      "fetchedAt": "2026-12-23T06:48:47.330Z"
     },
     {
       "id": "f49b8b3d42d96c02",
@@ -1698,7 +1794,7 @@
         "界面工程",
         "电荷传输与复合"
       ],
-      "fetchedAt": "2026-12-22T07:14:00.076Z"
+      "fetchedAt": "2026-12-23T06:48:47.331Z"
     },
     {
       "id": "548fe8504466455b",
@@ -1720,7 +1816,7 @@
       "tags": [
         "有机光伏综合"
       ],
-      "fetchedAt": "2026-12-22T07:14:00.076Z"
+      "fetchedAt": "2026-12-23T06:48:47.331Z"
     },
     {
       "id": "90ce20f6fd69fa24",
@@ -1771,7 +1867,7 @@
         "稳定性",
         "大面积制备"
       ],
-      "fetchedAt": "2026-12-22T07:14:00.077Z"
+      "fetchedAt": "2026-12-23T06:48:47.331Z"
     },
     {
       "id": "b3ee6f6e634e2592",
@@ -1793,7 +1889,7 @@
       "tags": [
         "有机光伏综合"
       ],
-      "fetchedAt": "2026-12-22T07:14:00.077Z"
+      "fetchedAt": "2026-12-23T06:48:47.331Z"
     },
     {
       "id": "d224a69d8ba11e00",
@@ -1815,7 +1911,7 @@
         "非富勒烯受体",
         "电荷传输与复合"
       ],
-      "fetchedAt": "2026-12-22T07:14:00.077Z"
+      "fetchedAt": "2026-12-23T06:48:47.331Z"
     },
     {
       "id": "edf1aecf91009286",
@@ -1839,7 +1935,7 @@
         "分子动力学与形貌",
         "稳定性"
       ],
-      "fetchedAt": "2026-12-22T07:14:00.077Z"
+      "fetchedAt": "2026-12-23T06:48:47.331Z"
     },
     {
       "id": "54cf20e96e8d4d50",
@@ -1864,7 +1960,7 @@
         "分子动力学与形貌",
         "稳定性"
       ],
-      "fetchedAt": "2026-12-22T07:14:00.078Z"
+      "fetchedAt": "2026-12-23T06:48:47.332Z"
     },
     {
       "id": "8441c131bbe184e9",
@@ -1895,7 +1991,7 @@
         "电荷传输与复合",
         "稳定性"
       ],
-      "fetchedAt": "2026-12-22T07:14:00.078Z"
+      "fetchedAt": "2026-12-23T06:48:47.332Z"
     },
     {
       "id": "6866fb00e6e4ec96",
@@ -1929,7 +2025,7 @@
         "分子动力学与形貌",
         "大面积制备"
       ],
-      "fetchedAt": "2026-12-22T07:14:00.078Z"
+      "fetchedAt": "2026-12-23T06:48:47.332Z"
     },
     {
       "id": "69cea9f2758da909",
@@ -1963,7 +2059,7 @@
         "电荷传输与复合",
         "稳定性"
       ],
-      "fetchedAt": "2026-12-22T07:14:00.078Z"
+      "fetchedAt": "2026-12-23T06:48:47.332Z"
     },
     {
       "id": "9c45314328019e6b",
@@ -1983,7 +2079,7 @@
         "电荷传输与复合",
         "稳定性"
       ],
-      "fetchedAt": "2026-12-22T07:14:00.078Z"
+      "fetchedAt": "2026-12-23T06:48:47.332Z"
     },
     {
       "id": "dbf5f43a19a350de",
@@ -2021,7 +2117,7 @@
         "分子动力学与形貌",
         "电荷传输与复合"
       ],
-      "fetchedAt": "2026-12-22T07:14:00.079Z"
+      "fetchedAt": "2026-12-23T06:48:47.333Z"
     },
     {
       "id": "bb401387f6c42966",
@@ -2060,7 +2156,7 @@
         "稳定性",
         "大面积制备"
       ],
-      "fetchedAt": "2026-12-22T07:14:00.079Z"
+      "fetchedAt": "2026-12-23T06:48:47.333Z"
     },
     {
       "id": "bfebc9e5d56ccb28",
@@ -2087,7 +2183,7 @@
         "非富勒烯受体",
         "电荷传输与复合"
       ],
-      "fetchedAt": "2026-12-22T07:14:00.080Z"
+      "fetchedAt": "2026-12-23T06:48:47.333Z"
     },
     {
       "id": "817bbca1c8613b61",
@@ -2114,7 +2210,7 @@
         "非富勒烯受体",
         "电荷传输与复合"
       ],
-      "fetchedAt": "2026-12-22T07:14:00.080Z"
+      "fetchedAt": "2026-12-23T06:48:47.333Z"
     },
     {
       "id": "53dff28e4dd65672",
@@ -2135,7 +2231,7 @@
         "界面工程",
         "电荷传输与复合"
       ],
-      "fetchedAt": "2026-12-22T07:14:00.080Z"
+      "fetchedAt": "2026-12-23T06:48:47.333Z"
     },
     {
       "id": "c206cb9007fad2a3",
@@ -2163,7 +2259,7 @@
         "界面工程",
         "稳定性"
       ],
-      "fetchedAt": "2026-12-22T07:14:00.080Z"
+      "fetchedAt": "2026-12-23T06:48:47.333Z"
     },
     {
       "id": "4502ab53f907e9d1",
@@ -2184,7 +2280,7 @@
         "体相异质结",
         "分子动力学与形貌"
       ],
-      "fetchedAt": "2026-12-22T07:14:00.080Z"
+      "fetchedAt": "2026-12-23T06:48:47.334Z"
     },
     {
       "id": "5a54e02a856f5bc7",
@@ -2225,7 +2321,7 @@
         "分子动力学与形貌",
         "大面积制备"
       ],
-      "fetchedAt": "2026-12-22T07:14:00.081Z"
+      "fetchedAt": "2026-12-23T06:48:47.334Z"
     },
     {
       "id": "cbf16a3e5280915b",
@@ -2249,7 +2345,7 @@
       "tags": [
         "有机光伏综合"
       ],
-      "fetchedAt": "2026-12-22T07:14:00.081Z"
+      "fetchedAt": "2026-12-23T06:48:47.335Z"
     },
     {
       "id": "077a16b5342142ee",
@@ -2275,7 +2371,7 @@
         "非富勒烯受体",
         "稳定性"
       ],
-      "fetchedAt": "2026-12-22T07:14:00.081Z"
+      "fetchedAt": "2026-12-23T06:48:47.335Z"
     },
     {
       "id": "b31256c01294b25c",
@@ -2307,7 +2403,7 @@
       "tags": [
         "体相异质结"
       ],
-      "fetchedAt": "2026-12-22T07:14:00.081Z"
+      "fetchedAt": "2026-12-23T06:48:47.335Z"
     },
     {
       "id": "84bf0e485c8728e9",
@@ -2327,7 +2423,7 @@
         "聚合物太阳能电池",
         "电荷传输与复合"
       ],
-      "fetchedAt": "2026-12-22T07:14:00.082Z"
+      "fetchedAt": "2026-12-23T06:48:47.336Z"
     },
     {
       "id": "6a6643f8a28d8ab7",
@@ -2354,7 +2450,7 @@
       "tags": [
         "电荷传输与复合"
       ],
-      "fetchedAt": "2026-12-22T07:14:00.082Z"
+      "fetchedAt": "2026-12-23T06:48:47.336Z"
     },
     {
       "id": "d691ae581c3383d2",
@@ -2374,7 +2470,7 @@
         "稳定性",
         "钙钛矿-有机叠层"
       ],
-      "fetchedAt": "2026-12-22T07:14:00.082Z"
+      "fetchedAt": "2026-12-23T06:48:47.336Z"
     },
     {
       "id": "e6db1ba46e5972de",
