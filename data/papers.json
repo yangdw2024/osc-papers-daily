@@ -1,12 +1,33 @@
 {
-  "lastFetch": "2026-12-23T06:48:56.134Z",
-  "total": 85,
+  "lastFetch": "2026-12-24T06:57:01.349Z",
+  "total": 91,
   "sources": {
-    "OpenAlex": 21,
+    "OpenAlex": 23,
     "Crossref": 0,
     "arXiv": 28
   },
   "papers": [
+    {
+      "id": "2e14be1eec55aa2b",
+      "title": "Diffusion-limited or dissociation-limited charge generation in organic solar cells? I. A combined diffusion-dissociation rate-equation model for charge generation in phase-separated donor–acceptor blends",
+      "authors": [
+        "Phillip Teschner",
+        "Atul Shukla",
+        "Dieter Neher"
+      ],
+      "abstract": "A unified diffusion–dissociation model reveals how domain size and exciton lifetime determine the driving force required for efficient charge generation. Smaller domains and longer-lived excitons enable efficient generation at reduced LE–CT offsets.",
+      "publishedDate": "2027-01-01T00:00:00Z",
+      "source": "OpenAlex",
+      "journal": "EES Solar",
+      "url": "https://doi.org/10.1039/d6el00048g",
+      "doi": "10.1039/d6el00048g",
+      "citations": 2,
+      "tags": [
+        "电荷传输与复合",
+        "稳定性"
+      ],
+      "fetchedAt": "2026-12-24T06:56:49.623Z"
+    },
     {
       "id": "64e77162b96081d1",
       "title": "What makes a good photoactive monomer: insights from excited state analysis",
@@ -28,7 +49,7 @@
       "tags": [
         "有机光伏综合"
       ],
-      "fetchedAt": "2026-12-23T06:48:44.421Z"
+      "fetchedAt": "2026-12-24T06:56:49.625Z"
     },
     {
       "id": "76db5f0d2d47f626",
@@ -65,7 +86,7 @@
       "tags": [
         "非富勒烯受体"
       ],
-      "fetchedAt": "2026-12-23T06:48:44.423Z"
+      "fetchedAt": "2026-12-24T06:56:49.627Z"
     },
     {
       "id": "418e83dca5f064f3",
@@ -99,7 +120,7 @@
         "三元体系",
         "体相异质结"
       ],
-      "fetchedAt": "2026-12-23T06:48:44.425Z"
+      "fetchedAt": "2026-12-24T06:56:50.302Z"
     },
     {
       "id": "3ff47b89aca3064a",
@@ -132,7 +153,7 @@
         "分子动力学与形貌",
         "电荷传输与复合"
       ],
-      "fetchedAt": "2026-12-23T06:48:44.986Z"
+      "fetchedAt": "2026-12-24T06:56:50.303Z"
     },
     {
       "id": "f4cab2ac1ab9c82d",
@@ -169,7 +190,29 @@
         "分子动力学与形貌",
         "电荷传输与复合"
       ],
-      "fetchedAt": "2026-12-23T06:48:44.986Z"
+      "fetchedAt": "2026-12-24T06:56:50.303Z"
+    },
+    {
+      "id": "da21e94eafcc2cef",
+      "title": "Regioselective Halogenation Engineering for External Electric Field Responsive Ambipolar Charge Transport in Non-Fullerene Acceptors",
+      "authors": [
+        "Lulu Fu",
+        "Jingjing Hu",
+        "Fei Liu",
+        "Zhi Fan"
+      ],
+      "abstract": "Achieving balanced charge transport in organic photovoltaics requires precise control over field-dependent ambipolar transport in non-fullerene acceptors (NFAs). However, the molecular mechanisms by which regioselective substitution regulates these fieldresponsive charge...",
+      "publishedDate": "2027-01-01T00:00:00Z",
+      "source": "OpenAlex",
+      "journal": "Physical Chemistry Chemical Physics",
+      "url": "https://doi.org/10.1039/d6cp03278h",
+      "doi": "10.1039/d6cp03278h",
+      "citations": 0,
+      "tags": [
+        "非富勒烯受体",
+        "电荷传输与复合"
+      ],
+      "fetchedAt": "2026-12-24T06:56:50.303Z"
     },
     {
       "id": "7277c24a8a440ef9",
@@ -233,6 +276,110 @@
       "fetchedAt": "2026-12-18T06:06:22.744Z"
     },
     {
+      "id": "d224a69d8ba11e00",
+      "title": "What photocurrent versus effective voltage tells us about charge generation in organic solar cells",
+      "authors": [
+        "Ardalan Armin",
+        "Austin M. Kay",
+        "Drew B. Riley",
+        "Oskar J. Sandberg",
+        "Paul Meredith"
+      ],
+      "abstract": "The photocurrent of an organic solar cell is routinely plotted against an effective voltage and used to extract an exciton dissociation probability, and through it a free-charge generation efficiency. The photocurrent measures neither. Using a drift-diffusion model in which free-charge generation is field independent and losses occur only by non-geminate recombination, we show that the apparent dissociation probability returned by this procedure lies well below unity even for complete dissociation. Across wide variations of carrier mobility and recombination strength it follows the fill factor and coincides with the short-circuit charge collection efficiency, reporting neither the generation yield nor anything about collection beyond what the fill factor already shows. Even for ideal transport the normalised photocurrent saturates below unity at an intensity-independent first-order limit set by recombination of photogenerated carriers at the contacts. Applied to ten organic solar cells across four material classes whose generation efficiencies are known independently, the apparent dissociation probabilities track the short-circuit collection efficiency rather than the generation yield. We therefore suggest this construction not be used, particularly in the high-efficiency non-fullerene acceptor systems that are now state of the art.",
+      "publishedDate": "2026-12-22T00:00:00Z",
+      "source": "OpenAlex",
+      "journal": "Nature Communications",
+      "url": "https://doi.org/10.1038/s41467-026-79944-1",
+      "doi": "10.1038/s41467-026-79944-1",
+      "citations": 1,
+      "tags": [
+        "非富勒烯受体",
+        "电荷传输与复合"
+      ],
+      "fetchedAt": "2026-12-24T06:56:50.303Z"
+    },
+    {
+      "id": "7b9907165a456a3a",
+      "title": "Interface‐Mediated Stochastic Switching and Reservoir Dynamics in SWIR Organic Photodetectors",
+      "authors": [
+        "Taehyun Park",
+        "Matilde Brunetta",
+        "Won Woo Lee",
+        "Hocheon Yoo",
+        "Nicola Gasparini"
+      ],
+      "abstract": "Neuromorphic information processing requires different physical dynamics depending on network architecture and computational tasks. Intrinsic photocarrier dynamics as functional computational states provide a new direction for integrating optical sensing with neuromorphic information processing. Here, we present an organic photodetector based on TQ‐3T:Y6 designed to feature its intrinsic carrier dynamics as temporal analog states and stochastic firing responses. Asymmetric carrier transport, complementary optical absorption and poor hole extraction are proposed to produce nonequilibrium carrier distributions whose electrical response is selected by the operating bias and adjusted by illumination wavelength. Under low‐bias operation, repeated optical inputs generate pulse‐history‐dependent current states with wavelength‐dependent fading‐memory characteristics. At higher bias, the same photoactive junction exhibits probabilistic transitions between electrically distinguishable current states, enabling stochastic spike generation. The temporal states were applied to reservoir‐based chest x‐ray classification, yielding an area under the receiver‐operating‐characteristic curve of 0.893 and a pneumonia sensitivity of 94.6%. The measured stochastic spike sequences were used for spiking‐neural‐network‐based image classification and maintained a mean accuracy of 70% under strong Gaussian noise at σ = 0.5, 7.2 percentage points higher than the software‐based deterministic network. These results demonstrate the use of bulk‐heterojunction carrier dynamics for sequence‐dependent analog encoding and noise‐tolerant stochastic spike processing within organic photodetectors.",
+      "publishedDate": "2026-12-22T00:00:00Z",
+      "source": "OpenAlex",
+      "journal": "Advanced Functional Materials",
+      "url": "https://doi.org/10.1002/adfm.80377",
+      "doi": "10.1002/adfm.80377",
+      "citations": 0,
+      "metrics": {
+        "materials": [
+          "Y6"
+        ]
+      },
+      "tags": [
+        "非富勒烯受体",
+        "界面工程",
+        "有机光探测器"
+      ],
+      "fetchedAt": "2026-12-24T06:56:50.303Z"
+    },
+    {
+      "id": "3e7975df31361066",
+      "title": "On the Correlation between Charge Transfer Character and Excitonic Dipole Moment and Polarizability in Organic Photovoltaic Materials",
+      "authors": [
+        "Taili Liu",
+        "Shanchao Ouyang",
+        "Sudhi Mahadevan",
+        "Sai‐Wing Tsang"
+      ],
+      "abstract": "Recent developments of organic photovoltaic cells (OPVs) utilizing small-molecule non-fullerene acceptors have led to remarkable improvements in power conversion efficiency. These advances have renewed interest in understanding the structure-dependent electronic properties in organic semiconductors. In this study, we investigated the excitonic properties of a series of representative organic photovoltaic materials with varying degrees of charge transfer (CT) character using electroabsorption (EA) spectroscopy. In contrast to the previous assumption, we found that materials with strong CT character were not primarily due to a large increase in dipole moment (Δμ) upon photoexcitation but rather stemmed from a small exciton polarizability change (Δp). We found that such a correlation between the CT character and the EA-derived Δμ and Δp can be well described by considering the delocalization of the electron and hole orbitals between the ground and excited states. A large increase in exciton polarizability would eventually increase the orbital overlap and likelihood of exciton recombination. This work offers new insight into the correlation between the EA-derived microscopic parameters and CT character in organic semiconductors, providing valuable guidance for the molecular design of efficient organic semiconductors.",
+      "publishedDate": "2026-12-22T00:00:00Z",
+      "source": "OpenAlex",
+      "journal": "ACS Applied Materials & Interfaces",
+      "url": "https://doi.org/10.1021/acsami.6c21524",
+      "doi": "10.1021/acsami.6c21524",
+      "citations": 0,
+      "tags": [
+        "非富勒烯受体",
+        "电荷传输与复合"
+      ],
+      "fetchedAt": "2026-12-24T06:56:50.304Z"
+    },
+    {
+      "id": "28b9bf9296abcdcd",
+      "title": "Fused Thiophene-Based Dicyanoanthracene Acceptor unit for D–A Conjugated Polymers: Synthesis, Properties, and Photovoltaic Performance",
+      "authors": [
+        "Naohiro Takahashi",
+        "Azusa Miwa",
+        "Tomoyuki Koganezawa",
+        "Hirotaka Kitoh‐Nishioka",
+        "Senku Tanaka",
+        "Takashi Okubo"
+      ],
+      "abstract": "The development of polymer donors with excellent photovoltaic properties is essential for improving the power conversion efficiency (PCE) of organic solar cells (OSCs). In this study, we developed anthra[2,1-b:3,4-b′]dithiophene-7,12-dicarbonitrile (fDTAC), a novel acceptor unit integrating fused dithienothiophene and dicyanoanthracene structural motifs. Two donor–acceptor (D–A) conjugated polymers, PBCN-T and PBCN-TF, were synthesized using nonfluorinated and fluorinated benzodithiophene derivatives (BDT and BDT-F), respectively, as donor units and fDTAC as the acceptor unit. Both polymers exhibited broad intramolecular charge-transfer (ICT) absorption extending beyond 700 nm and hole mobilities on the order of 10-3 cm2 V-1 s-1. The cyano substituents in fDTAC contributed to lowering the lowest unoccupied molecular orbital (LUMO) energy level, while fluorination of the donor unit lowered the highest occupied molecular orbital (HOMO) energy level from -5.40 eV for PBCN-T to -5.51 eV for PBCN-TF. When paired with Y6 as the acceptor, PBCN-T and PBCN-TF-based OSCs achieved PCEs of 9.87% and 10.55%, respectively. The improved photovoltaic performance of PBCN-TF was associated with a higher open-circuit voltage (VOC) and lower recombination, as indicated by light-intensity-dependent measurements. These findings establish fDTAC as a promising acceptor unit for designing D–A polymer donors with enhanced photovoltaic performance.",
+      "publishedDate": "2026-12-21T00:00:00Z",
+      "source": "OpenAlex",
+      "journal": "Bulletin of the Chemical Society of Japan",
+      "url": "https://doi.org/10.1093/bulcsj/uoag187",
+      "doi": "10.1093/bulcsj/uoag187",
+      "citations": 0,
+      "metrics": {
+        "materials": [
+          "Y6"
+        ]
+      },
+      "tags": [
+        "非富勒烯受体",
+        "聚合物太阳能电池",
+        "电荷传输与复合"
+      ],
+      "fetchedAt": "2026-12-24T06:56:50.304Z"
+    },
+    {
       "id": "3db424c015537ef9",
       "title": "Design Rules for Ultraviolet-C-Stable Organic Photovoltaic Active Layers: Predictive Modeling Points to Non-Fused Ring Electron Acceptors",
       "authors": [
@@ -276,7 +423,7 @@
         "体相异质结",
         "稳定性"
       ],
-      "fetchedAt": "2026-12-23T06:48:44.986Z"
+      "fetchedAt": "2026-12-24T06:56:50.304Z"
     },
     {
       "id": "0a5ed60800e1bd54",
@@ -303,7 +450,39 @@
       "tags": [
         "有机光探测器"
       ],
-      "fetchedAt": "2026-12-23T06:48:44.987Z"
+      "fetchedAt": "2026-12-24T06:56:50.304Z"
+    },
+    {
+      "id": "c189da9e9ac3192c",
+      "title": "Co‐Localized Crosstalk‐Free Multiband Organic Photodetectors for Wearable Optoelectronics",
+      "authors": [
+        "Jaebin Jeong",
+        "Hyeong Ju Eun",
+        "Tomoyuki Yokota",
+        "Jae‐Hyun Kim",
+        "Sunghoon Lee",
+        "Jeongjin Lee",
+        "Sunghoon Lee",
+        "Kenjiro Fukuda",
+        "Lulu Sun",
+        "Jongin Hong",
+        "Hyeok Kim",
+        "Takao Someya",
+        "Jong H. Kim",
+        "Sungjun Park"
+      ],
+      "abstract": "Multiband organic photodetectors (OPDs) offer a compact route to multifunctional wearable sensing, yet achieving crosstalk-free operation in mechanically compliant stacked architectures is fundamentally limited by trade-offs between spectral selectivity and device efficiency. Here, we report ultra-flexible, co-localized OPDs that mitigate this trade-off and enable crosstalk-free multiband sensing in a skin-conformal platform. By separating spectral selectivity from carrier extraction and employing a composition-optimized photomultiplication effect, the device achieves a crosstalk-free spectral window of 115 nm, together with responsivities of 0.23 A/W at λ = 680 nm for the bottom subcell and 0.44 A/W at λ = 920 nm for the top subcell. Minimizing device thickness enables stable operation under 66% compressive strain and bending radii down to 7 µm, with negligible degradation over 1000 cycles. The devices exhibit detectivities up to 1.12 × 1011 Jones and bandwidths of up to 38.0 kHz, enabling motion-robust blood oxygen saturation (SpO2) monitoring and dual-channel optical communication over 100 m.",
+      "publishedDate": "2026-12-21T00:00:00Z",
+      "source": "OpenAlex",
+      "journal": "Advanced Materials",
+      "url": "https://doi.org/10.1002/adma.76172",
+      "doi": "10.1002/adma.76172",
+      "citations": 0,
+      "tags": [
+        "稳定性",
+        "有机光探测器"
+      ],
+      "fetchedAt": "2026-12-24T06:56:50.305Z"
     },
     {
       "id": "bb47a6478caf5fc1",
@@ -328,7 +507,7 @@
         "非富勒烯受体",
         "电荷传输与复合"
       ],
-      "fetchedAt": "2026-12-23T06:48:47.330Z"
+      "fetchedAt": "2026-12-24T06:56:50.155Z"
     },
     {
       "id": "8635fee35581c254",
@@ -361,7 +540,7 @@
         "电荷传输与复合",
         "稳定性"
       ],
-      "fetchedAt": "2026-12-23T06:48:44.987Z"
+      "fetchedAt": "2026-12-24T06:56:50.305Z"
     },
     {
       "id": "e1817c2c1e7f0942",
@@ -385,7 +564,7 @@
       "tags": [
         "有机光伏综合"
       ],
-      "fetchedAt": "2026-12-23T06:48:44.987Z"
+      "fetchedAt": "2026-12-24T06:56:50.305Z"
     },
     {
       "id": "3928083a35851e1b",
@@ -421,7 +600,7 @@
         "电荷传输与复合",
         "稳定性"
       ],
-      "fetchedAt": "2026-12-23T06:48:44.988Z"
+      "fetchedAt": "2026-12-24T06:56:50.306Z"
     },
     {
       "id": "b32918ccb2ce2ce0",
@@ -444,7 +623,7 @@
       "tags": [
         "界面工程"
       ],
-      "fetchedAt": "2026-12-23T06:48:44.989Z"
+      "fetchedAt": "2026-12-24T06:56:50.306Z"
     },
     {
       "id": "b85acc0735725446",
@@ -477,7 +656,7 @@
         "稳定性",
         "有机光探测器"
       ],
-      "fetchedAt": "2026-12-23T06:48:44.990Z"
+      "fetchedAt": "2026-12-24T06:56:50.306Z"
     },
     {
       "id": "e8c15e9a5bb43635",
@@ -1733,7 +1912,7 @@
         "非富勒烯受体",
         "分子动力学与形貌"
       ],
-      "fetchedAt": "2026-12-23T06:48:47.330Z"
+      "fetchedAt": "2026-12-24T06:56:50.155Z"
     },
     {
       "id": "791eec337dd033e9",
@@ -1766,7 +1945,7 @@
         "分子动力学与形貌",
         "电荷传输与复合"
       ],
-      "fetchedAt": "2026-12-23T06:48:47.330Z"
+      "fetchedAt": "2026-12-24T06:56:50.156Z"
     },
     {
       "id": "f49b8b3d42d96c02",
@@ -1794,7 +1973,7 @@
         "界面工程",
         "电荷传输与复合"
       ],
-      "fetchedAt": "2026-12-23T06:48:47.331Z"
+      "fetchedAt": "2026-12-24T06:56:50.156Z"
     },
     {
       "id": "548fe8504466455b",
@@ -1816,7 +1995,7 @@
       "tags": [
         "有机光伏综合"
       ],
-      "fetchedAt": "2026-12-23T06:48:47.331Z"
+      "fetchedAt": "2026-12-24T06:56:50.156Z"
     },
     {
       "id": "90ce20f6fd69fa24",
@@ -1867,7 +2046,7 @@
         "稳定性",
         "大面积制备"
       ],
-      "fetchedAt": "2026-12-23T06:48:47.331Z"
+      "fetchedAt": "2026-12-24T06:56:50.156Z"
     },
     {
       "id": "b3ee6f6e634e2592",
@@ -1889,29 +2068,7 @@
       "tags": [
         "有机光伏综合"
       ],
-      "fetchedAt": "2026-12-23T06:48:47.331Z"
-    },
-    {
-      "id": "d224a69d8ba11e00",
-      "title": "What Photocurrent Versus Effective Voltage Tells Us About Charge Generation in Organic Solar Cells",
-      "authors": [
-        "Ardalan Armin",
-        "Austin M. Kay",
-        "Drew B. Riley",
-        "Oskar J. Sandberg",
-        "Paul Meredith"
-      ],
-      "abstract": "The photocurrent of an organic solar cell is routinely plotted against an effective voltage and used to extract an exciton dissociation probability, and through it a free-charge generation efficiency. The photocurrent measures neither. Using a drift-diffusion model in which free-charge generation is field independent and losses occur only by bimolecular recombination, we show that the apparent dissociation probability returned by this procedure lies well below unity even for complete dissociation. Across wide variations of carrier mobility and recombination strength it is a single-valued function of the fill factor and coincides with the short-circuit charge collection efficiency, reporting neither the generation yield nor anything about collection beyond what the fill factor already shows. Even for ideal transport the normalised photocurrent saturates below unity at an intensity-independent first-order limit set by recombination of photogenerated carriers with injected equilibrium charge. Applied to four organic solar cells whose generation efficiencies are known independently, the apparent dissociation probabilities track the short-circuit collection efficiency rather than the generation yield. We therefore suggest this construction not be used, particularly in the high-efficiency non-fullerene acceptor systems that are now state of the art.",
-      "publishedDate": "2026-09-04T14:11:49Z",
-      "source": "arXiv",
-      "journal": "arXiv Preprint",
-      "url": "http://arxiv.org/abs/2609.05170v2",
-      "arxivId": "2609.05170v2",
-      "tags": [
-        "非富勒烯受体",
-        "电荷传输与复合"
-      ],
-      "fetchedAt": "2026-12-23T06:48:47.331Z"
+      "fetchedAt": "2026-12-24T06:56:50.156Z"
     },
     {
       "id": "edf1aecf91009286",
@@ -1935,7 +2092,7 @@
         "分子动力学与形貌",
         "稳定性"
       ],
-      "fetchedAt": "2026-12-23T06:48:47.331Z"
+      "fetchedAt": "2026-12-24T06:56:50.156Z"
     },
     {
       "id": "54cf20e96e8d4d50",
@@ -1960,7 +2117,7 @@
         "分子动力学与形貌",
         "稳定性"
       ],
-      "fetchedAt": "2026-12-23T06:48:47.332Z"
+      "fetchedAt": "2026-12-24T06:56:50.157Z"
     },
     {
       "id": "8441c131bbe184e9",
@@ -1991,7 +2148,7 @@
         "电荷传输与复合",
         "稳定性"
       ],
-      "fetchedAt": "2026-12-23T06:48:47.332Z"
+      "fetchedAt": "2026-12-24T06:56:50.157Z"
     },
     {
       "id": "6866fb00e6e4ec96",
@@ -2025,7 +2182,7 @@
         "分子动力学与形貌",
         "大面积制备"
       ],
-      "fetchedAt": "2026-12-23T06:48:47.332Z"
+      "fetchedAt": "2026-12-24T06:56:50.157Z"
     },
     {
       "id": "69cea9f2758da909",
@@ -2059,7 +2216,7 @@
         "电荷传输与复合",
         "稳定性"
       ],
-      "fetchedAt": "2026-12-23T06:48:47.332Z"
+      "fetchedAt": "2026-12-24T06:56:50.157Z"
     },
     {
       "id": "9c45314328019e6b",
@@ -2079,7 +2236,7 @@
         "电荷传输与复合",
         "稳定性"
       ],
-      "fetchedAt": "2026-12-23T06:48:47.332Z"
+      "fetchedAt": "2026-12-24T06:56:50.157Z"
     },
     {
       "id": "dbf5f43a19a350de",
@@ -2117,7 +2274,7 @@
         "分子动力学与形貌",
         "电荷传输与复合"
       ],
-      "fetchedAt": "2026-12-23T06:48:47.333Z"
+      "fetchedAt": "2026-12-24T06:56:50.157Z"
     },
     {
       "id": "bb401387f6c42966",
@@ -2156,7 +2313,7 @@
         "稳定性",
         "大面积制备"
       ],
-      "fetchedAt": "2026-12-23T06:48:47.333Z"
+      "fetchedAt": "2026-12-24T06:56:50.157Z"
     },
     {
       "id": "bfebc9e5d56ccb28",
@@ -2183,7 +2340,7 @@
         "非富勒烯受体",
         "电荷传输与复合"
       ],
-      "fetchedAt": "2026-12-23T06:48:47.333Z"
+      "fetchedAt": "2026-12-24T06:56:50.157Z"
     },
     {
       "id": "817bbca1c8613b61",
@@ -2210,7 +2367,7 @@
         "非富勒烯受体",
         "电荷传输与复合"
       ],
-      "fetchedAt": "2026-12-23T06:48:47.333Z"
+      "fetchedAt": "2026-12-24T06:56:50.157Z"
     },
     {
       "id": "53dff28e4dd65672",
@@ -2231,7 +2388,7 @@
         "界面工程",
         "电荷传输与复合"
       ],
-      "fetchedAt": "2026-12-23T06:48:47.333Z"
+      "fetchedAt": "2026-12-24T06:56:50.157Z"
     },
     {
       "id": "c206cb9007fad2a3",
@@ -2259,7 +2416,7 @@
         "界面工程",
         "稳定性"
       ],
-      "fetchedAt": "2026-12-23T06:48:47.333Z"
+      "fetchedAt": "2026-12-24T06:56:50.157Z"
     },
     {
       "id": "4502ab53f907e9d1",
@@ -2280,7 +2437,7 @@
         "体相异质结",
         "分子动力学与形貌"
       ],
-      "fetchedAt": "2026-12-23T06:48:47.334Z"
+      "fetchedAt": "2026-12-24T06:56:50.158Z"
     },
     {
       "id": "5a54e02a856f5bc7",
@@ -2321,7 +2478,7 @@
         "分子动力学与形貌",
         "大面积制备"
       ],
-      "fetchedAt": "2026-12-23T06:48:47.334Z"
+      "fetchedAt": "2026-12-24T06:56:50.158Z"
     },
     {
       "id": "cbf16a3e5280915b",
@@ -2345,7 +2502,7 @@
       "tags": [
         "有机光伏综合"
       ],
-      "fetchedAt": "2026-12-23T06:48:47.335Z"
+      "fetchedAt": "2026-12-24T06:56:50.158Z"
     },
     {
       "id": "077a16b5342142ee",
@@ -2371,7 +2528,7 @@
         "非富勒烯受体",
         "稳定性"
       ],
-      "fetchedAt": "2026-12-23T06:48:47.335Z"
+      "fetchedAt": "2026-12-24T06:56:50.158Z"
     },
     {
       "id": "b31256c01294b25c",
@@ -2403,7 +2560,7 @@
       "tags": [
         "体相异质结"
       ],
-      "fetchedAt": "2026-12-23T06:48:47.335Z"
+      "fetchedAt": "2026-12-24T06:56:50.158Z"
     },
     {
       "id": "84bf0e485c8728e9",
@@ -2423,7 +2580,7 @@
         "聚合物太阳能电池",
         "电荷传输与复合"
       ],
-      "fetchedAt": "2026-12-23T06:48:47.336Z"
+      "fetchedAt": "2026-12-24T06:56:50.158Z"
     },
     {
       "id": "6a6643f8a28d8ab7",
@@ -2450,7 +2607,7 @@
       "tags": [
         "电荷传输与复合"
       ],
-      "fetchedAt": "2026-12-23T06:48:47.336Z"
+      "fetchedAt": "2026-12-24T06:56:50.158Z"
     },
     {
       "id": "d691ae581c3383d2",
@@ -2470,7 +2627,7 @@
         "稳定性",
         "钙钛矿-有机叠层"
       ],
-      "fetchedAt": "2026-12-23T06:48:47.336Z"
+      "fetchedAt": "2026-12-24T06:56:50.158Z"
     },
     {
       "id": "e6db1ba46e5972de",
