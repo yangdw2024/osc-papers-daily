@@ -112,4 +112,7 @@ test("Public OPV showcase data/osc_showcase.json passes schema and privacy isola
   assert.ok(Array.isArray(data.molecules) && data.molecules.length >= 50);
   assert.ok(Array.isArray(data.top_devices) && data.top_devices.length >= 50);
   assert.equal(/[A-Za-z]:\\Users\\|[A-Za-z]:\\YDW\\|Object_1|FClClF|ClFFCl|HDO-4Cl|PLY_ternary/i.test(raw), false);
+  assert.ok(fs.existsSync("docs/molecules.html"));
+  const docsRaw = fs.readFileSync("docs/osc_showcase.json", "utf-8");
+  assert.equal(docsRaw, raw);
 });
