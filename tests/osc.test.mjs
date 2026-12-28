@@ -104,3 +104,12 @@ test("Real dataset data/papers.json and RSS public/feed.xml exist when generated
     assert.ok(fs.existsSync("public/feed.xml"));
   }
 });
+
+test("Public OPV showcase data/osc_showcase.json passes schema and privacy isolation gates", () => {
+  const raw = fs.readFileSync("data/osc_showcase.json", "utf-8");
+  const data = JSON.parse(raw);
+  assert.equal(data.schema, "osc.public_showcase.v1");
+  assert.ok(Array.isArray(data.molecules) && data.molecules.length >= 50);
+  assert.ok(Array.isArray(data.top_devices) && data.top_devices.length >= 50);
+  assert.equal(/[A-Za-z]:\\Users\\|[A-Za-z]:\\YDW\\|Object_1|FClClF|ClFFCl|HDO-4Cl|PLY_ternary/i.test(raw), false);
+});

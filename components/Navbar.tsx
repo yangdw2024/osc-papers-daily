@@ -10,6 +10,7 @@ export default function Navbar() {
   const navLinks = [
     { href: "/", label: "首页" },
     { href: "/papers", label: "文献列表" },
+    { href: "/molecules", label: "分子库与基准" },
     { href: "/about", label: "关于" },
   ];
 
