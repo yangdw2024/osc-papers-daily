@@ -1,10 +1,10 @@
 {
-  "lastFetch": "2026-12-29T07:50:48.074Z",
-  "total": 96,
+  "lastFetch": "2026-12-30T07:31:48.133Z",
+  "total": 97,
   "sources": {
-    "OpenAlex": 20,
+    "OpenAlex": 22,
     "Crossref": 0,
-    "arXiv": 28
+    "arXiv": 0
   },
   "papers": [
     {
@@ -26,7 +26,7 @@
         "电荷传输与复合",
         "稳定性"
       ],
-      "fetchedAt": "2026-12-29T07:50:41.384Z"
+      "fetchedAt": "2026-12-30T07:31:33.086Z"
     },
     {
       "id": "64e77162b96081d1",
@@ -49,7 +49,7 @@
       "tags": [
         "有机光伏综合"
       ],
-      "fetchedAt": "2026-12-29T07:50:41.385Z"
+      "fetchedAt": "2026-12-30T07:31:33.094Z"
     },
     {
       "id": "76db5f0d2d47f626",
@@ -86,7 +86,7 @@
       "tags": [
         "非富勒烯受体"
       ],
-      "fetchedAt": "2026-12-29T07:50:41.385Z"
+      "fetchedAt": "2026-12-30T07:31:33.096Z"
     },
     {
       "id": "418e83dca5f064f3",
@@ -120,7 +120,7 @@
         "三元体系",
         "体相异质结"
       ],
-      "fetchedAt": "2026-12-29T07:50:41.385Z"
+      "fetchedAt": "2026-12-30T07:31:33.417Z"
     },
     {
       "id": "3ff47b89aca3064a",
@@ -153,7 +153,7 @@
         "分子动力学与形貌",
         "电荷传输与复合"
       ],
-      "fetchedAt": "2026-12-29T07:50:41.385Z"
+      "fetchedAt": "2026-12-30T07:31:33.417Z"
     },
     {
       "id": "f4cab2ac1ab9c82d",
@@ -190,7 +190,7 @@
         "分子动力学与形貌",
         "电荷传输与复合"
       ],
-      "fetchedAt": "2026-12-29T07:50:41.386Z"
+      "fetchedAt": "2026-12-30T07:31:33.418Z"
     },
     {
       "id": "da21e94eafcc2cef",
@@ -212,7 +212,7 @@
         "非富勒烯受体",
         "电荷传输与复合"
       ],
-      "fetchedAt": "2026-12-29T07:50:41.387Z"
+      "fetchedAt": "2026-12-30T07:31:33.419Z"
     },
     {
       "id": "7277c24a8a440ef9",
@@ -276,6 +276,46 @@
       "fetchedAt": "2026-12-18T06:06:22.744Z"
     },
     {
+      "id": "e02e7ebbf453f048",
+      "title": "Multi‐Level Ternary Doping Strategy Enables High Light Utilization Efficiency in Narrow‐Bandgap Semitransparent Organic Solar Cells",
+      "authors": [
+        "Xutao Yu",
+        "Haozhou Huang",
+        "Xiaoxiao Su",
+        "Bo Wang",
+        "Qing Gong",
+        "洪啸",
+        "Chenxi Wang",
+        "Xinzhao Zhang",
+        "Yuewen Wang",
+        "Shudi Wang",
+        "Yanghua Lu",
+        "Gang Tan"
+      ],
+      "abstract": "Narrow-bandgap (NBG) donor materials can effectively suppress visible light absorption, enabling semitransparent organic solar cells (ST-OSCs) to achieve high light utilization efficiency (LUE). However, high energy losses and inferior film morphology in NBG-based devices still restrict further enhancement of LUE. Herein, assisted by a layer-by-layer (LbL) deposition method, we propose a multi-level ternary doping strategy by introducing PC71BM as the third component for both donor and acceptor layers, forming the structure of PCE10-2F: PC71BM/Y6:PC71BM. Benefiting from precise PC71BM doping, this strategy enables successfully achieving synergistic enhancement in film morphology modulation, and spectral absorption complementarity. The optimized opaque devices realize a champion power conversion efficiency (PCE) of 15.49%, significantly higher than the PCE of 14.08% for the binary structure of PCE10-2F/Y6. Furthermore, ST-OSCs based on the PCE10-2F: PC71BM/Y6:PC71BM structure exhibit PCE of 10.49%-9.84% with average visible transmittance (AVT) of 48.05%-52.32%. A champion LUE of 5.23% is achieved without complex optical engineering, representing the highest value in reported literature based on PCE10-based NBG material systems. These results demonstrate the great potential of the multi-level ternary doping strategy for the design and optimization of high-performance ST-OSCs.",
+      "publishedDate": "2026-12-28T00:00:00Z",
+      "source": "OpenAlex",
+      "journal": "Advanced Science",
+      "url": "https://doi.org/10.1002/advs.79511",
+      "doi": "10.1002/advs.79511",
+      "citations": 0,
+      "metrics": {
+        "pce": "14.08%",
+        "materials": [
+          "Y6",
+          "PC71BM"
+        ]
+      },
+      "tags": [
+        "非富勒烯受体",
+        "三元体系",
+        "体相异质结",
+        "分子动力学与形貌",
+        "电荷传输与复合"
+      ],
+      "fetchedAt": "2026-12-30T07:31:33.419Z"
+    },
+    {
       "id": "a1b8c7cfdf0714f5",
       "title": "Surfactant-Induced Deep Defects Hinder Exciton Separation and Charge Extraction in Organic Photovoltaic Photocatalysts",
       "authors": [
@@ -305,7 +345,7 @@
         "稳定性",
         "有机光探测器"
       ],
-      "fetchedAt": "2026-12-29T07:50:41.387Z"
+      "fetchedAt": "2026-12-30T07:31:33.420Z"
     },
     {
       "id": "846b012a0cb11cf2",
@@ -340,7 +380,7 @@
         "电荷传输与复合",
         "钙钛矿-有机叠层"
       ],
-      "fetchedAt": "2026-12-29T07:50:41.388Z"
+      "fetchedAt": "2026-12-30T07:31:33.422Z"
     },
     {
       "id": "3490982ae55d1cbd",
@@ -378,7 +418,7 @@
         "电荷传输与复合",
         "稳定性"
       ],
-      "fetchedAt": "2026-12-29T07:50:41.388Z"
+      "fetchedAt": "2026-12-30T07:31:33.422Z"
     },
     {
       "id": "b60ce68f46187eb7",
@@ -397,7 +437,7 @@
       "tags": [
         "有机光伏综合"
       ],
-      "fetchedAt": "2026-12-29T07:50:41.388Z"
+      "fetchedAt": "2026-12-30T07:31:33.423Z"
     },
     {
       "id": "d224a69d8ba11e00",
@@ -420,7 +460,7 @@
         "非富勒烯受体",
         "电荷传输与复合"
       ],
-      "fetchedAt": "2026-12-29T07:50:41.388Z"
+      "fetchedAt": "2026-12-30T07:31:33.423Z"
     },
     {
       "id": "7b9907165a456a3a",
@@ -449,7 +489,7 @@
         "界面工程",
         "有机光探测器"
       ],
-      "fetchedAt": "2026-12-29T07:50:41.388Z"
+      "fetchedAt": "2026-12-30T07:31:33.423Z"
     },
     {
       "id": "3e7975df31361066",
@@ -471,7 +511,7 @@
         "非富勒烯受体",
         "电荷传输与复合"
       ],
-      "fetchedAt": "2026-12-29T07:50:41.388Z"
+      "fetchedAt": "2026-12-30T07:31:33.424Z"
     },
     {
       "id": "28b9bf9296abcdcd",
@@ -501,7 +541,7 @@
         "聚合物太阳能电池",
         "电荷传输与复合"
       ],
-      "fetchedAt": "2026-12-29T07:50:41.389Z"
+      "fetchedAt": "2026-12-30T07:31:33.425Z"
     },
     {
       "id": "3db424c015537ef9",
@@ -547,7 +587,7 @@
         "体相异质结",
         "稳定性"
       ],
-      "fetchedAt": "2026-12-29T07:50:41.389Z"
+      "fetchedAt": "2026-12-30T07:31:33.425Z"
     },
     {
       "id": "0a5ed60800e1bd54",
@@ -574,7 +614,7 @@
       "tags": [
         "有机光探测器"
       ],
-      "fetchedAt": "2026-12-29T07:50:41.389Z"
+      "fetchedAt": "2026-12-30T07:31:33.426Z"
     },
     {
       "id": "c189da9e9ac3192c",
@@ -606,7 +646,7 @@
         "稳定性",
         "有机光探测器"
       ],
-      "fetchedAt": "2026-12-29T07:50:41.390Z"
+      "fetchedAt": "2026-12-30T07:31:33.427Z"
     },
     {
       "id": "bb47a6478caf5fc1",

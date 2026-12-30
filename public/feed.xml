@@ -4,7 +4,7 @@
     <title>OSC Papers Daily — 有机太阳能电池每日文献日报</title>
     <link>https://github.com/yangdw2024/osc-papers-daily</link>
     <description>Automated daily literature digest for organic solar cells (OSCs) from OpenAlex, Crossref, and arXiv.</description>
-    <lastBuildDate>Tue, 29 Dec 2026 07:50:48 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 07:31:48 GMT</lastBuildDate>
     <item>
       <title>Diffusion-limited or dissociation-limited charge generation in organic solar cells? I. A combined diffusion-dissociation rate-equation model for charge generation in phase-separated donor–acceptor blends</title>
       <link>https://doi.org/10.1039/d6el00048g</link>
@@ -67,6 +67,13 @@
       <guid isPermaLink="false">10.1039/d6el00049e</guid>
       <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
       <description>[EES Solar] Reducing the LE–CT driving force shifts charge generation from diffusion-limited to dissociation-limited behaviour. Exciton back-diffusion and repeated interfacial encounters then govern free-charge formation.</description>
+    </item>
+    <item>
+      <title>Multi‐Level Ternary Doping Strategy Enables High Light Utilization Efficiency in Narrow‐Bandgap Semitransparent Organic Solar Cells</title>
+      <link>https://doi.org/10.1002/advs.79511</link>
+      <guid isPermaLink="false">10.1002/advs.79511</guid>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
+      <description>[Advanced Science] (PCE 14.08% · Y6/PC71BM) Narrow-bandgap (NBG) donor materials can effectively suppress visible light absorption, enabling semitransparent organic solar cells (ST-OSCs) to achieve high light utilization efficiency (LUE). However, high energy losses and inferior film morphology in NBG-based devices still restrict further enhancement of LUE. Herein, assisted by a layer-by-layer (LbL) deposition method, we propose a multi-level ternary doping strategy by introducing PC71BM as the third component for both donor and acceptor layers, forming the structure of PCE10-2F: PC71BM/Y6:PC71BM. Benefiting from precise PC71BM doping, this strategy enables successfully achieving synergistic enhancement in film morphology modulation, and spectral absorption complementarity. The optimized opaque devices realize a champion power conversion efficiency (PCE) of 15.49%, significantly higher than the PCE of 14.08% for the binary structure of PCE10-2F/Y6. Furthermore, ST-OSCs based on the PCE10-2F: PC71BM/Y6:PC71BM structure exhibit PCE of 10.49%-9.84% with average visible transmittance (AVT) of 48.05%-52.32%. A champion LUE of 5.23% is achieved without complex optical engineering, representing the highest value in reported literature based on PCE10-based NBG material systems. These results demonstrate the great potential of the multi-level ternary doping strategy for the design and optimization of high-performance ST-OSCs.</description>
     </item>
     <item>
       <title>Surfactant-Induced Deep Defects Hinder Exciton Separation and Charge Extraction in Organic Photovoltaic Photocatalysts</title>
@@ -347,13 +354,6 @@
       <guid isPermaLink="false">10.1021/acsaem.6c03065</guid>
       <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
       <description>[ACS Applied Energy Materials] (PM6) Fine-tuning molecular architectures in non-fullerene acceptors (NFAs) and small-molecule donors (SMDs) is a key method for reducing energy loss and improving the efficiency of organic solar cells (OSCs). Although a modular design is usually used, the variation of donor (D) and acceptor (A) fragments within A-D-A and D-A-D structures has not been extensively explored as a means of adjusting the optoelectronic properties. In this study, a fragment-permutation approach using density functional theory (DFT) and time-dependent DFT (TD-DFT) is employed. Cyclopentadithiophene and indacenodithiophene are used as the core D units, while indanone and diketopyrrolopyrrole derivatives function as the A units. A computational analysis of the different permutations identifies specific structural arrangements that lead to favorable HOMO−LUMO gaps (1.55 to 2.25 eV), lower exciton binding energies (down to 0.24 eV), and improved optical responses (between 652 and 917 nm). When the terminal fragments are not symmetric, the charge-transfer distance increases from below 0.3 to nearly 11 Å. The asymmetric acceptors exhibit the lowest exciton binding energies and electron reorganization energies in the series. Initial energy-level screening with reference materials using the Scharber model gives estimated open-circuit voltages (VOC) of up to 1.42 V for the designed donors when paired with ITCC, 1.21 V for the designed acceptors when paired with PM6, and 1.24 V for the all-small-molecule combination. Fragment permutation is a practical way to tune molecular energy levels. This approach offers a clear and effective pathway for designing materials for high-efficiency organic solar cells.</description>
-    </item>
-    <item>
-      <title>Bifacial performance analysis of inverted double-absorber bulk heterojunction solar cells</title>
-      <link>https://doi.org/10.1016/j.nxener.2026.101238</link>
-      <guid isPermaLink="false">10.1016/j.nxener.2026.101238</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
-      <description>[Next Energy] The growing demand for efficient and environmentally friendly photovoltaic technologies has encouraged the development of advanced organic solar-cell architectures capable of utilizing a broader portion of the solar spectrum. In this work, a bifacial inverted double-absorber-based bulk heterojunction solar cell (BHJSC) with the proposed stack ITO/ETL/ZnPc:PC 71 BM/PTB7:PC 71 BM/HTL/Au was numerically investigated using SCAPS-1D. Three inorganic ETLs, ZnO, TiO 2 , and SnO 2 , and three carbon-derived HTLs, GO, rGO, and CNT, were considered, resulting in nine ETL/HTL combinations. The absorber thicknesses, ETL and HTL thicknesses, and doping densities were systematically optimized to achieve improved device performance. The effects of interfacial band alignment, bulk and interfacial defect densities, absorber carrier mobilities, electron capture cross-sections, parasitic resistances, and operating temperature were also investigated, alongside the bifacial performance under varying albedo conditions. The incorporation of PTB7:PC 71 BM with ZnPc:PC 71 BM extended the spectral response toward the near-infrared (NIR) region and enhanced photon harvesting. After optimization, ZnO exhibited the most favorable ETL performance, while GO and CNT provided comparable HTL performance. Among the nine ETL/HTL combinations, the ZnO/CNT stack achieved the highest monofacial PCE of 28.433% and bifacial PCE of 31.578% under 1 sun front illumination combined with 20% of 1 sun rear illumination. Under bifacial illumination, ZnO/GO provided the most balanced front-to-rear response in terms of bifacial factor (BF), with a BF Jsc and BF PCE of 90.215% and 89.297%, respectively. These results indicate that systematic optimization of the double-absorber structure and charge transport layers can provide an effective pathway toward high-performance bifacial BHJSCs.</description>
     </item>
   </channel>
 </rss>
