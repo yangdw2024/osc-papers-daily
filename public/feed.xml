@@ -4,7 +4,7 @@
     <title>OSC Papers Daily — 有机太阳能电池每日文献日报</title>
     <link>https://github.com/yangdw2024/osc-papers-daily</link>
     <description>Automated daily literature digest for organic solar cells (OSCs) from OpenAlex, Crossref, and arXiv.</description>
-    <lastBuildDate>Wed, 30 Dec 2026 07:31:48 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 07:36:33 GMT</lastBuildDate>
     <item>
       <title>Diffusion-limited or dissociation-limited charge generation in organic solar cells? I. A combined diffusion-dissociation rate-equation model for charge generation in phase-separated donor–acceptor blends</title>
       <link>https://doi.org/10.1039/d6el00048g</link>
@@ -67,6 +67,13 @@
       <guid isPermaLink="false">10.1039/d6el00049e</guid>
       <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
       <description>[EES Solar] Reducing the LE–CT driving force shifts charge generation from diffusion-limited to dissociation-limited behaviour. Exciton back-diffusion and repeated interfacial encounters then govern free-charge formation.</description>
+    </item>
+    <item>
+      <title>Enhancing Efficiency and Stability of Bulk Heterojunction Organic Solar Cells by Polymeric Matrix Engineering</title>
+      <link>https://doi.org/10.54963/neea.v5i4.103347</link>
+      <guid isPermaLink="false">10.54963/neea.v5i4.103347</guid>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
+      <description>[New Energy Exploitation and Application] Bulk-heterojunction (BHJ) organic solar cells (OSCs) built from non-fullerene acceptors (NFAs) have surpassed 20% certified power conversion efficiency (PCE), yet excitonic, geminate, and non-geminate recombination losses continue to limit their open-circuit voltage (VOC), fill factor (FF), and long-term operational stability. This review examines polymeric acceptor matrix engineering as a unifying strategy for simultaneously enhancing PCE and device stability, encompassing polymerized small-molecule acceptors (PSMAs), double-cable polymers, and diluted donor-acceptor heterojunctions that intentionally structure the acceptor-rich phase to suppress geminate exciton recombination, extend exciton diffusion length, and reduce non-radiative voltage loss (ΔE3). We synthesize recent progress in backbone rigidification, side-chain and terminal-group engineering, ternary and layer-by-layer (LbL) processing, and the spectroscopic toolkit—transient absorption spectroscopy, time-resolved photoluminescence, transient photovoltage/photocurrent, and electroluminescence quantum efficiency—used to disentangle recombination pathways. Representative high-performance systems achieving PCEs of 17–21% are compared, and the underlying structure-recombination relationships, along with the trade-offs each strategy imposes on charge transport, morphological stability, and processing scalability, are critically discussed. We conclude by identifying molecular-weight reproducibility, batch-to-batch consistency, and scalable roll-to-roll coating of polymer: polymer blends as the principal remaining barriers to translating polymeric acceptor matrices into commercially stable, large-area organic photovoltaic modules.</description>
     </item>
     <item>
       <title>Multi‐Level Ternary Doping Strategy Enables High Light Utilization Efficiency in Narrow‐Bandgap Semitransparent Organic Solar Cells</title>
@@ -347,13 +354,6 @@
       <guid isPermaLink="false">10.1002/smll.77023</guid>
       <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
       <description>[Small] (PCE 9.60% · FF 65.22%) Indium tin oxide (ITO)-free, solution-processed transparent electrodes are crucial for low-cost organic photovoltaic devices (OPVs). In this work, we show that, solution-processed pyridine interlayer, used as an electron-selective in ZnO/AgNW/ZnO (ZAZ) electrodes, significantly enhances the optoelectronic performance. Pyridine-functionalized ZAZ electrodes achieve a transmittance of 88.27%, sheet resistance (RSh) of 13.24 Ω.Sq-1, and an outstanding figure of merit (FoM) of 21.69 × 10-3 Ω-1 at 550 nm, outperforming conventional ITO electrodes while also reducing AgNW surface roughness. Through correlative analysis, we systematically elucidate work function modulation induced by interfacial pyridine dipoles. The pyridine-coated ZAZ electrodes exhibit environmental stability for up to 3 months under ambient conditions owing to a dense steric barrier to moisture, and thermal stability for up to 3 weeks at 90°C. The ZAZ electrode operates as a dual-function transparent electrode, simultaneously enabling efficient electron transport, macroscopic light-trapping, and a topologically embedded charge-collection interface. ITO-free OPVs incorporating these electrodes reach a power conversion efficiency (PCE) of 10.93% with a fill factor of 65.22%, exceeding ITO-based reference devices (PCE of 9.60%) at an active layer thickness of 250 nm. Resulting organic solar cells exhibit good operational stability under illumination and provide important insights for development of ITO-free, high-performing, low-cost, and scalable OPVs.</description>
-    </item>
-    <item>
-      <title>Fragment Permutation Approach for Designing Efficient Small-Molecule Materials in Organic Solar Cells</title>
-      <link>https://doi.org/10.1021/acsaem.6c03065</link>
-      <guid isPermaLink="false">10.1021/acsaem.6c03065</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
-      <description>[ACS Applied Energy Materials] (PM6) Fine-tuning molecular architectures in non-fullerene acceptors (NFAs) and small-molecule donors (SMDs) is a key method for reducing energy loss and improving the efficiency of organic solar cells (OSCs). Although a modular design is usually used, the variation of donor (D) and acceptor (A) fragments within A-D-A and D-A-D structures has not been extensively explored as a means of adjusting the optoelectronic properties. In this study, a fragment-permutation approach using density functional theory (DFT) and time-dependent DFT (TD-DFT) is employed. Cyclopentadithiophene and indacenodithiophene are used as the core D units, while indanone and diketopyrrolopyrrole derivatives function as the A units. A computational analysis of the different permutations identifies specific structural arrangements that lead to favorable HOMO−LUMO gaps (1.55 to 2.25 eV), lower exciton binding energies (down to 0.24 eV), and improved optical responses (between 652 and 917 nm). When the terminal fragments are not symmetric, the charge-transfer distance increases from below 0.3 to nearly 11 Å. The asymmetric acceptors exhibit the lowest exciton binding energies and electron reorganization energies in the series. Initial energy-level screening with reference materials using the Scharber model gives estimated open-circuit voltages (VOC) of up to 1.42 V for the designed donors when paired with ITCC, 1.21 V for the designed acceptors when paired with PM6, and 1.24 V for the all-small-molecule combination. Fragment permutation is a practical way to tune molecular energy levels. This approach offers a clear and effective pathway for designing materials for high-efficiency organic solar cells.</description>
     </item>
   </channel>
 </rss>
