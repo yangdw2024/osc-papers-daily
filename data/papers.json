@@ -1,8 +1,8 @@
 {
-  "lastFetch": "2026-12-31T07:36:33.761Z",
-  "total": 98,
+  "lastFetch": "2027-01-01T07:48:18.237Z",
+  "total": 100,
   "sources": {
-    "OpenAlex": 22,
+    "OpenAlex": 20,
     "Crossref": 0,
     "arXiv": 28
   },
@@ -26,7 +26,7 @@
         "电荷传输与复合",
         "稳定性"
       ],
-      "fetchedAt": "2026-12-31T07:36:25.736Z"
+      "fetchedAt": "2027-01-01T07:48:16.882Z"
     },
     {
       "id": "64e77162b96081d1",
@@ -49,7 +49,7 @@
       "tags": [
         "有机光伏综合"
       ],
-      "fetchedAt": "2026-12-31T07:36:25.739Z"
+      "fetchedAt": "2027-01-01T07:48:16.886Z"
     },
     {
       "id": "76db5f0d2d47f626",
@@ -86,7 +86,7 @@
       "tags": [
         "非富勒烯受体"
       ],
-      "fetchedAt": "2026-12-31T07:36:25.739Z"
+      "fetchedAt": "2027-01-01T07:48:16.886Z"
     },
     {
       "id": "418e83dca5f064f3",
@@ -120,7 +120,7 @@
         "三元体系",
         "体相异质结"
       ],
-      "fetchedAt": "2026-12-31T07:36:26.379Z"
+      "fetchedAt": "2027-01-01T07:48:17.140Z"
     },
     {
       "id": "3ff47b89aca3064a",
@@ -153,7 +153,7 @@
         "分子动力学与形貌",
         "电荷传输与复合"
       ],
-      "fetchedAt": "2026-12-31T07:36:26.379Z"
+      "fetchedAt": "2027-01-01T07:48:17.140Z"
     },
     {
       "id": "f4cab2ac1ab9c82d",
@@ -190,7 +190,7 @@
         "分子动力学与形貌",
         "电荷传输与复合"
       ],
-      "fetchedAt": "2026-12-31T07:36:26.380Z"
+      "fetchedAt": "2027-01-01T07:48:17.142Z"
     },
     {
       "id": "da21e94eafcc2cef",
@@ -212,7 +212,7 @@
         "非富勒烯受体",
         "电荷传输与复合"
       ],
-      "fetchedAt": "2026-12-31T07:36:26.380Z"
+      "fetchedAt": "2027-01-01T07:48:17.142Z"
     },
     {
       "id": "7277c24a8a440ef9",
@@ -276,6 +276,80 @@
       "fetchedAt": "2026-12-18T06:06:22.744Z"
     },
     {
+      "id": "48b2a31770230690",
+      "title": "Stability of Y6-Based Non-Fullerene Acceptors in Organic Solar Cells: Molecular Design Strategies and Degradation Mechanisms",
+      "authors": [
+        "Mohammad Hossein Sheikhzade",
+        "Eiman Alibakhshi",
+        "Armaghan Moghaddam",
+        "Morteza Ehsani",
+        "Muhammad Naqvi",
+        "Ali Altaee",
+        "Hossein Ali Khonakdar"
+      ],
+      "abstract": "Y6 and related non-fullerene acceptors have raised the efficiency of organic solar cells, but sustained operation remains limited by molecular reactions, blend-morphology evolution and interface degradation. This review links molecular modification to changes in packing or reactivity, the observed degradation pathway and the practical limitation of the proposed remedy. Core, side-chain and terminal-group engineering are considered alongside photochemical, chemical and thermal degradation, blend formulation, transport layers and electrodes. Quantitative examples distinguish measured aging from lifetime extrapolation and separate non-radiative voltage loss from optical and transport losses. Comparisons across single-junction, ternary, flexible, tandem and sensing devices show why stability results cannot be transferred between architectures without matched stress conditions and failure criteria. The analysis also considers synthetic complexity, solubility, composition sensitivity and processing burden, identifying efficiency gains most likely to persist under realistic operation.",
+      "publishedDate": "2026-12-30T00:00:00Z",
+      "source": "OpenAlex",
+      "journal": "npj Materials Degradation",
+      "url": "https://doi.org/10.1038/s41529-026-00915-4",
+      "doi": "10.1038/s41529-026-00915-4",
+      "citations": 0,
+      "metrics": {
+        "materials": [
+          "Y6"
+        ]
+      },
+      "tags": [
+        "非富勒烯受体",
+        "三元体系",
+        "分子动力学与形貌",
+        "界面工程",
+        "电荷传输与复合",
+        "稳定性",
+        "钙钛矿-有机叠层"
+      ],
+      "fetchedAt": "2027-01-01T07:48:17.142Z"
+    },
+    {
+      "id": "021462ebf53fa5e0",
+      "title": "A Wide‐Bandgap Structurally Compatible N, S‐Heterocycle‐Based Non‐Condensed Acceptor Enabling Excitonic and Electronic Regulation in Ternary Organic Solar Cells",
+      "authors": [
+        "Hemraj Dahiya",
+        "Rupal Gupta",
+        "Mukhamed L. Keshtov",
+        "Dimitriy Y. Shikin",
+        "Д. П. Калинкин",
+        "Dmitri Yu. Godovsky",
+        "Sanyam Jain",
+        "Rajiv K. Singh",
+        "Dipesh Gehlot",
+        "Sarvesh Kumar Pandey",
+        "Ganesh Datt Sharma",
+        "Supravat Karak"
+      ],
+      "abstract": "Ternary organic solar cells (T-OSCs) based on dual non-fullerene acceptors (NFAs) have emerged as an effective strategy for enhancing photovoltaic performance. However, achieving efficient exciton utilization and low energy loss without introducing additional charge-transfer pathways remains challenging. Herein, we design and synthesize a novel non-condensed wide-bandgap (1.9 eV) NFA, BTI-IC, featuring an electron-deficient N, S-heterocyclic BTI core and 2-(3-oxo-2,3-dihydro-1H-inden-1-ylidene) malononitrile (IC) terminal acceptor group. The extended π-conjugated framework facilitates electronic coupling and favorable molecular packing, promoting intramolecular charge transfer. The structural compatibility of BTI-IC with L8-BO drives alloy-like mixed acceptor phase formation rather than macroscopic phase separation, enabling more than 50% Förster resonance energy transfer from BTI-IC to L8-BO while preserving efficient charge separation at the D18/L8-BO interface. Comprehensive photophysical and structural analyses, including GIWAXS, AFM, and HR-TEM, reveal the alloy-like formation. Consequently, ambient-processed D18:L8-BO: BTI-IC devices achieve a power conversion efficiency (PCE) of 17.47%, significantly outperforming the corresponding D18:L8-BO devices (15.31%), owing to simultaneous improvements in photovoltaic parameters and reduced energy loss. This work establishes acceptor alloy-mediated energy transfer as a promising molecular design strategy for developing high-efficiency TOSCs.",
+      "publishedDate": "2026-12-30T00:00:00Z",
+      "source": "OpenAlex",
+      "journal": "Small",
+      "url": "https://doi.org/10.1002/smll.77437",
+      "doi": "10.1002/smll.77437",
+      "citations": 0,
+      "metrics": {
+        "materials": [
+          "D18",
+          "L8-BO"
+        ]
+      },
+      "tags": [
+        "非富勒烯受体",
+        "三元体系",
+        "分子动力学与形貌",
+        "界面工程",
+        "电荷传输与复合"
+      ],
+      "fetchedAt": "2027-01-01T07:48:17.143Z"
+    },
+    {
       "id": "38e1ff6044468d38",
       "title": "Enhancing Efficiency and Stability of Bulk Heterojunction Organic Solar Cells by Polymeric Matrix Engineering",
       "authors": [
@@ -297,7 +371,7 @@
         "稳定性",
         "大面积制备"
       ],
-      "fetchedAt": "2026-12-31T07:36:26.380Z"
+      "fetchedAt": "2027-01-01T07:48:17.143Z"
     },
     {
       "id": "e02e7ebbf453f048",
@@ -337,7 +411,7 @@
         "分子动力学与形貌",
         "电荷传输与复合"
       ],
-      "fetchedAt": "2026-12-31T07:36:26.381Z"
+      "fetchedAt": "2027-01-01T07:48:17.143Z"
     },
     {
       "id": "a1b8c7cfdf0714f5",
@@ -369,7 +443,7 @@
         "稳定性",
         "有机光探测器"
       ],
-      "fetchedAt": "2026-12-31T07:36:26.381Z"
+      "fetchedAt": "2027-01-01T07:48:17.144Z"
     },
     {
       "id": "846b012a0cb11cf2",
@@ -404,7 +478,7 @@
         "电荷传输与复合",
         "钙钛矿-有机叠层"
       ],
-      "fetchedAt": "2026-12-31T07:36:26.382Z"
+      "fetchedAt": "2027-01-01T07:48:17.144Z"
     },
     {
       "id": "3490982ae55d1cbd",
@@ -442,7 +516,7 @@
         "电荷传输与复合",
         "稳定性"
       ],
-      "fetchedAt": "2026-12-31T07:36:26.382Z"
+      "fetchedAt": "2027-01-01T07:48:17.144Z"
     },
     {
       "id": "b60ce68f46187eb7",
@@ -461,7 +535,34 @@
       "tags": [
         "有机光伏综合"
       ],
-      "fetchedAt": "2026-12-31T07:36:26.384Z"
+      "fetchedAt": "2027-01-01T07:48:17.145Z"
+    },
+    {
+      "id": "22e44652750209f2",
+      "title": "Exploring structure-property relationships in monomeric, trimeric, and polymeric non-fullerene acceptors for organic solar cells",
+      "authors": [
+        "Hong Hsin Huang",
+        "Kangqiao Ma",
+        "Pingping Xi",
+        "Shanshan Tian",
+        "Xi Jiajia",
+        "Fengzhi Wang",
+        "Tao Zhang",
+        "Zhenyu Chen",
+        "Kang Wang",
+        "Deping Qian"
+      ],
+      "abstract": "No abstract indexed yet — click through to view the full article.",
+      "publishedDate": "2026-12-23T00:00:00Z",
+      "source": "OpenAlex",
+      "journal": "Chemical Engineering Journal",
+      "url": "https://doi.org/10.1016/j.cej.2026.185727",
+      "doi": "10.1016/j.cej.2026.185727",
+      "citations": 0,
+      "tags": [
+        "非富勒烯受体"
+      ],
+      "fetchedAt": "2027-01-01T07:48:17.145Z"
     },
     {
       "id": "d224a69d8ba11e00",
@@ -484,7 +585,7 @@
         "非富勒烯受体",
         "电荷传输与复合"
       ],
-      "fetchedAt": "2026-12-31T07:36:26.384Z"
+      "fetchedAt": "2027-01-01T07:48:17.145Z"
     },
     {
       "id": "7b9907165a456a3a",
@@ -695,7 +796,7 @@
         "非富勒烯受体",
         "电荷传输与复合"
       ],
-      "fetchedAt": "2026-12-31T07:36:25.515Z"
+      "fetchedAt": "2027-01-01T07:48:17.304Z"
     },
     {
       "id": "8635fee35581c254",
@@ -1073,41 +1174,6 @@
         "非富勒烯受体",
         "稳定性",
         "大面积制备",
-        "钙钛矿-有机叠层"
-      ],
-      "fetchedAt": "2026-12-22T07:14:01.309Z"
-    },
-    {
-      "id": "48b2a31770230690",
-      "title": "Stability of Y6-Based Non-Fullerene Acceptors in Organic Solar Cells: Molecular Design Strategies and Degradation Mechanisms",
-      "authors": [
-        "Mohammad Hossein Sheikhzade",
-        "Eiman Alibakhshi",
-        "Armaghan Moghaddam",
-        "Morteza Ehsani",
-        "Muhammad Naqvi",
-        "Ali Altaee",
-        "Hossein Ali Khonakdar"
-      ],
-      "abstract": "Y6 and related non-fullerene acceptors have raised the efficiency of organic solar cells, but sustained operation remains limited by molecular reactions, blend-morphology evolution and interface degradation. This review links molecular modification to changes in packing or reactivity, the observed degradation pathway and the practical limitation of the proposed remedy. Core, side-chain and terminal-group engineering are considered alongside photochemical, chemical and thermal degradation, blend formulation, transport layers and electrodes. Quantitative examples distinguish measured aging from lifetime extrapolation and separate non-radiative voltage loss from optical and transport losses. Comparisons across single-junction, ternary, flexible, tandem and sensing devices show why stability results cannot be transferred between architectures without matched stress conditions and failure criteria. The analysis also considers synthetic complexity, solubility, composition sensitivity and processing burden, identifying efficiency gains most likely to persist under realistic operation.",
-      "publishedDate": "2026-12-15T00:00:00Z",
-      "source": "OpenAlex",
-      "journal": "npj Materials Degradation",
-      "url": "https://doi.org/10.1038/s41529-026-00915-4",
-      "doi": "10.1038/s41529-026-00915-4",
-      "citations": 0,
-      "metrics": {
-        "materials": [
-          "Y6"
-        ]
-      },
-      "tags": [
-        "非富勒烯受体",
-        "三元体系",
-        "分子动力学与形貌",
-        "界面工程",
-        "电荷传输与复合",
-        "稳定性",
         "钙钛矿-有机叠层"
       ],
       "fetchedAt": "2026-12-22T07:14:01.309Z"
@@ -2100,7 +2166,7 @@
         "非富勒烯受体",
         "分子动力学与形貌"
       ],
-      "fetchedAt": "2026-12-31T07:36:25.516Z"
+      "fetchedAt": "2027-01-01T07:48:17.304Z"
     },
     {
       "id": "791eec337dd033e9",
@@ -2133,7 +2199,7 @@
         "分子动力学与形貌",
         "电荷传输与复合"
       ],
-      "fetchedAt": "2026-12-31T07:36:25.516Z"
+      "fetchedAt": "2027-01-01T07:48:17.304Z"
     },
     {
       "id": "f49b8b3d42d96c02",
@@ -2161,7 +2227,7 @@
         "界面工程",
         "电荷传输与复合"
       ],
-      "fetchedAt": "2026-12-31T07:36:25.516Z"
+      "fetchedAt": "2027-01-01T07:48:17.304Z"
     },
     {
       "id": "548fe8504466455b",
@@ -2183,7 +2249,7 @@
       "tags": [
         "有机光伏综合"
       ],
-      "fetchedAt": "2026-12-31T07:36:25.517Z"
+      "fetchedAt": "2027-01-01T07:48:17.304Z"
     },
     {
       "id": "90ce20f6fd69fa24",
@@ -2234,7 +2300,7 @@
         "稳定性",
         "大面积制备"
       ],
-      "fetchedAt": "2026-12-31T07:36:25.517Z"
+      "fetchedAt": "2027-01-01T07:48:17.304Z"
     },
     {
       "id": "b3ee6f6e634e2592",
@@ -2256,7 +2322,7 @@
       "tags": [
         "有机光伏综合"
       ],
-      "fetchedAt": "2026-12-31T07:36:25.517Z"
+      "fetchedAt": "2027-01-01T07:48:17.304Z"
     },
     {
       "id": "edf1aecf91009286",
@@ -2280,7 +2346,7 @@
         "分子动力学与形貌",
         "稳定性"
       ],
-      "fetchedAt": "2026-12-31T07:36:25.518Z"
+      "fetchedAt": "2027-01-01T07:48:17.305Z"
     },
     {
       "id": "54cf20e96e8d4d50",
@@ -2305,7 +2371,7 @@
         "分子动力学与形貌",
         "稳定性"
       ],
-      "fetchedAt": "2026-12-31T07:36:25.518Z"
+      "fetchedAt": "2027-01-01T07:48:17.305Z"
     },
     {
       "id": "8441c131bbe184e9",
@@ -2336,7 +2402,7 @@
         "电荷传输与复合",
         "稳定性"
       ],
-      "fetchedAt": "2026-12-31T07:36:25.518Z"
+      "fetchedAt": "2027-01-01T07:48:17.305Z"
     },
     {
       "id": "6866fb00e6e4ec96",
@@ -2370,7 +2436,7 @@
         "分子动力学与形貌",
         "大面积制备"
       ],
-      "fetchedAt": "2026-12-31T07:36:25.518Z"
+      "fetchedAt": "2027-01-01T07:48:17.305Z"
     },
     {
       "id": "69cea9f2758da909",
@@ -2404,7 +2470,7 @@
         "电荷传输与复合",
         "稳定性"
       ],
-      "fetchedAt": "2026-12-31T07:36:25.519Z"
+      "fetchedAt": "2027-01-01T07:48:17.305Z"
     },
     {
       "id": "9c45314328019e6b",
@@ -2424,7 +2490,7 @@
         "电荷传输与复合",
         "稳定性"
       ],
-      "fetchedAt": "2026-12-31T07:36:25.519Z"
+      "fetchedAt": "2027-01-01T07:48:17.305Z"
     },
     {
       "id": "dbf5f43a19a350de",
@@ -2462,7 +2528,7 @@
         "分子动力学与形貌",
         "电荷传输与复合"
       ],
-      "fetchedAt": "2026-12-31T07:36:25.520Z"
+      "fetchedAt": "2027-01-01T07:48:17.305Z"
     },
     {
       "id": "bb401387f6c42966",
@@ -2501,7 +2567,7 @@
         "稳定性",
         "大面积制备"
       ],
-      "fetchedAt": "2026-12-31T07:36:25.520Z"
+      "fetchedAt": "2027-01-01T07:48:17.305Z"
     },
     {
       "id": "bfebc9e5d56ccb28",
@@ -2528,7 +2594,7 @@
         "非富勒烯受体",
         "电荷传输与复合"
       ],
-      "fetchedAt": "2026-12-31T07:36:25.520Z"
+      "fetchedAt": "2027-01-01T07:48:17.306Z"
     },
     {
       "id": "817bbca1c8613b61",
@@ -2555,7 +2621,7 @@
         "非富勒烯受体",
         "电荷传输与复合"
       ],
-      "fetchedAt": "2026-12-31T07:36:25.520Z"
+      "fetchedAt": "2027-01-01T07:48:17.306Z"
     },
     {
       "id": "53dff28e4dd65672",
@@ -2576,7 +2642,7 @@
         "界面工程",
         "电荷传输与复合"
       ],
-      "fetchedAt": "2026-12-31T07:36:25.520Z"
+      "fetchedAt": "2027-01-01T07:48:17.306Z"
     },
     {
       "id": "ff4a84e4bbeac611",
@@ -2623,7 +2689,7 @@
         "界面工程",
         "稳定性"
       ],
-      "fetchedAt": "2026-12-31T07:36:25.520Z"
+      "fetchedAt": "2027-01-01T07:48:17.306Z"
     },
     {
       "id": "4502ab53f907e9d1",
@@ -2644,7 +2710,7 @@
         "体相异质结",
         "分子动力学与形貌"
       ],
-      "fetchedAt": "2026-12-31T07:36:25.521Z"
+      "fetchedAt": "2027-01-01T07:48:17.306Z"
     },
     {
       "id": "5a54e02a856f5bc7",
@@ -2685,7 +2751,7 @@
         "分子动力学与形貌",
         "大面积制备"
       ],
-      "fetchedAt": "2026-12-31T07:36:25.521Z"
+      "fetchedAt": "2027-01-01T07:48:17.306Z"
     },
     {
       "id": "cbf16a3e5280915b",
@@ -2709,7 +2775,7 @@
       "tags": [
         "有机光伏综合"
       ],
-      "fetchedAt": "2026-12-31T07:36:25.521Z"
+      "fetchedAt": "2027-01-01T07:48:17.306Z"
     },
     {
       "id": "077a16b5342142ee",
@@ -2735,7 +2801,7 @@
         "非富勒烯受体",
         "稳定性"
       ],
-      "fetchedAt": "2026-12-31T07:36:25.521Z"
+      "fetchedAt": "2027-01-01T07:48:17.306Z"
     },
     {
       "id": "b31256c01294b25c",
@@ -2767,7 +2833,7 @@
       "tags": [
         "体相异质结"
       ],
-      "fetchedAt": "2026-12-31T07:36:25.521Z"
+      "fetchedAt": "2027-01-01T07:48:17.307Z"
     },
     {
       "id": "84bf0e485c8728e9",
@@ -2787,7 +2853,7 @@
         "聚合物太阳能电池",
         "电荷传输与复合"
       ],
-      "fetchedAt": "2026-12-31T07:36:25.521Z"
+      "fetchedAt": "2027-01-01T07:48:17.307Z"
     },
     {
       "id": "6a6643f8a28d8ab7",
@@ -2814,7 +2880,7 @@
       "tags": [
         "电荷传输与复合"
       ],
-      "fetchedAt": "2026-12-31T07:36:25.522Z"
+      "fetchedAt": "2027-01-01T07:48:17.307Z"
     },
     {
       "id": "d691ae581c3383d2",
@@ -2834,7 +2900,7 @@
         "稳定性",
         "钙钛矿-有机叠层"
       ],
-      "fetchedAt": "2026-12-31T07:36:25.522Z"
+      "fetchedAt": "2027-01-01T07:48:17.307Z"
     },
     {
       "id": "e6db1ba46e5972de",
