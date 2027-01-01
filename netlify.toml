@@ -1,6 +1,7 @@
 [build]
   command = "npm run build"
   publish = ".next"
+  ignore = "test \"$(date -u +%u)\" -ne 1"
 
 [[plugins]]
   package = "@netlify/plugin-nextjs"
