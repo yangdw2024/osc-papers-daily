@@ -18,7 +18,7 @@
 ## 最新 OSC 文献速览
 
 <!-- OSC-DAILY-START -->
-> 最近更新：**2027-01-01**（累计收录 **100** 篇真实 OSC/OPV 文献 · [订阅 RSS](./public/feed.xml) · [每日 Markdown 归档](./data/daily/2027-01-01.md)）
+> 最近更新：**2027-01-02**（累计收录 **106** 篇真实 OSC/OPV 文献 · [订阅 RSS](./public/feed.xml) · [每日 Markdown 归档](./data/daily/2027-01-02.md)）
 
 | 发布日期 | 文献标题 | 期刊 / 来源 | 提取指标 / 体系 | 标签 |
 | :--- | :--- | :--- | :--- | :--- |
@@ -31,12 +31,12 @@
 | 2027-01-01 | [Regioselective Halogenation Engineering for External Electric Field Responsive Ambipolar Charge Transport in Non-Fullerene Acceptors](https://doi.org/10.1039/d6cp03278h) | Physical Chemistry Chemical Physics | — | 非富勒烯受体, 电荷传输与复合 |
 | 2027-01-01 | [Tailoring aggregation pathways to narrow excited-state energetic disorder in ternary organic solar cells](https://doi.org/10.1039/d6ee06636d) | Energy & Environmental Science | PM6/L8-BO | 非富勒烯受体, 三元体系 |
 | 2027-01-01 | [Diffusion-limited or dissociation-limited charge generation in organic solar cells? II. Role of driving force in exciton and charge-carrier dynamics](https://doi.org/10.1039/d6el00049e) | EES Solar | — | 电荷传输与复合 |
+| 2026-12-31 | [Electrical optimization of photoactive layer (P3HT: ICxA varied ratio) using SCAPS simulator](https://doi.org/10.56714/bjrs.52.2.2) | Basrah Researches Sciences | — | 体相异质结 |
 | 2026-12-30 | [Stability of Y6-Based Non-Fullerene Acceptors in Organic Solar Cells: Molecular Design Strategies and Degradation Mechanisms](https://doi.org/10.1038/s41529-026-00915-4) | npj Materials Degradation | Y6 | 非富勒烯受体, 三元体系 |
+| 2026-12-30 | [Improving The Performance of P3HT:PCBM Organic Solar Cells Via Pyridine Post-Treatment of PEDOT:PSS Hole Transport Layers](https://doi.org/10.5281/zenodo.25134727) | Journal of NanoScience in Advanced Materials | PCBM/PEDOT:PSS | 分子动力学与形貌, 界面工程 |
 | 2026-12-30 | [A Wide‐Bandgap Structurally Compatible N, S‐Heterocycle‐Based Non‐Condensed Acceptor Enabling Excitonic and Electronic Regulation in Ternary Organic Solar Cells](https://doi.org/10.1002/smll.77437) | Small | D18/L8-BO | 非富勒烯受体, 三元体系 |
+| 2026-12-30 | [Electrochemical Properties of Conductive Polymers and Their Applications in Organic Photovoltaic Devices](https://doi.org/10.54097/5xr03w45) | Highlights in Science, Engineering and Technology | PM6/D18 | 非富勒烯受体, 体相异质结 |
 | 2026-12-29 | [Enhancing Efficiency and Stability of Bulk Heterojunction Organic Solar Cells by Polymeric Matrix Engineering](https://doi.org/10.54963/neea.v5i4.103347) | New Energy Exploitation and Application | — | 非富勒烯受体, 三元体系 |
-| 2026-12-28 | [Multi‐Level Ternary Doping Strategy Enables High Light Utilization Efficiency in Narrow‐Bandgap Semitransparent Organic Solar Cells](https://doi.org/10.1002/advs.79511) | Advanced Science | PCE 14.08% · Y6/PC71BM | 非富勒烯受体, 三元体系 |
-| 2026-12-27 | [Surfactant-Induced Deep Defects Hinder Exciton Separation and Charge Extraction in Organic Photovoltaic Photocatalysts](https://doi.org/10.1021/acsanm.6c04869) | ACS Applied Nano Materials | BTP-eC9 | 非富勒烯受体, 分子动力学与形貌 |
-| 2026-12-24 | [Ultra-narrow bandgap acceptor with suppressed exciton-vibration coupling via intramolecular noncovalent interactions enabling 21.45%-efficiency tandem organic solar cells](https://doi.org/10.1093/nsr/nwag793) | National Science Review | PCE 21.45% · PBDB-T/L8-BO | 非富勒烯受体, 电荷传输与复合 |
 <!-- OSC-DAILY-END -->
 
 ## 快速开始

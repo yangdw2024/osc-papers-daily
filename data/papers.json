@@ -1,9 +1,9 @@
 {
-  "lastFetch": "2027-01-01T07:48:18.237Z",
-  "total": 100,
+  "lastFetch": "2027-01-02T07:25:36.923Z",
+  "total": 106,
   "sources": {
     "OpenAlex": 20,
-    "Crossref": 0,
+    "Crossref": 3,
     "arXiv": 28
   },
   "papers": [
@@ -21,12 +21,12 @@
       "journal": "EES Solar",
       "url": "https://doi.org/10.1039/d6el00048g",
       "doi": "10.1039/d6el00048g",
-      "citations": 2,
+      "citations": 3,
       "tags": [
         "电荷传输与复合",
         "稳定性"
       ],
-      "fetchedAt": "2027-01-01T07:48:16.882Z"
+      "fetchedAt": "2027-01-02T07:25:35.241Z"
     },
     {
       "id": "64e77162b96081d1",
@@ -49,7 +49,7 @@
       "tags": [
         "有机光伏综合"
       ],
-      "fetchedAt": "2027-01-01T07:48:16.886Z"
+      "fetchedAt": "2027-01-02T07:25:35.244Z"
     },
     {
       "id": "76db5f0d2d47f626",
@@ -77,7 +77,7 @@
       "journal": "Faraday Discussions",
       "url": "https://doi.org/10.1039/d6fd00089d",
       "doi": "10.1039/d6fd00089d",
-      "citations": 0,
+      "citations": 1,
       "metrics": {
         "materials": [
           "Y6"
@@ -86,7 +86,7 @@
       "tags": [
         "非富勒烯受体"
       ],
-      "fetchedAt": "2027-01-01T07:48:16.886Z"
+      "fetchedAt": "2027-01-02T07:25:35.245Z"
     },
     {
       "id": "418e83dca5f064f3",
@@ -120,7 +120,7 @@
         "三元体系",
         "体相异质结"
       ],
-      "fetchedAt": "2027-01-01T07:48:17.140Z"
+      "fetchedAt": "2027-01-02T07:25:35.662Z"
     },
     {
       "id": "3ff47b89aca3064a",
@@ -153,7 +153,7 @@
         "分子动力学与形貌",
         "电荷传输与复合"
       ],
-      "fetchedAt": "2027-01-01T07:48:17.140Z"
+      "fetchedAt": "2027-01-02T07:25:35.662Z"
     },
     {
       "id": "f4cab2ac1ab9c82d",
@@ -190,7 +190,7 @@
         "分子动力学与形貌",
         "电荷传输与复合"
       ],
-      "fetchedAt": "2027-01-01T07:48:17.142Z"
+      "fetchedAt": "2027-01-02T07:25:35.663Z"
     },
     {
       "id": "da21e94eafcc2cef",
@@ -212,7 +212,7 @@
         "非富勒烯受体",
         "电荷传输与复合"
       ],
-      "fetchedAt": "2027-01-01T07:48:17.142Z"
+      "fetchedAt": "2027-01-02T07:25:35.663Z"
     },
     {
       "id": "7277c24a8a440ef9",
@@ -276,6 +276,25 @@
       "fetchedAt": "2026-12-18T06:06:22.744Z"
     },
     {
+      "id": "3fc9168b9b372214",
+      "title": "Electrical optimization of photoactive layer (P3HT: ICxA varied ratio) using SCAPS simulator",
+      "authors": [
+        "Noor Al-Huda H. Ali",
+        "Mohammed F. Al‐Mudhaffer"
+      ],
+      "abstract": "Optimizing the organic solar cell devices relies initially on improving the active layer performance. In this report, the electrical modelling was utilized to identify the best conditions of active layer efficiency using a freely available simulator (Solar Cell Capacitance Simulator, SCAPS). P3HT:ICxA thin films with varied acceptor ratios were prepared to identify the effect of acceptor ratio on electrical properties. Six ratios were used (S1 to S6), and S4 (P3HT:ICxA (1:1.2)) exhibited the best electrical performance. A multilayer structure was applied in the SCAPS simulator as follows: ITO (Anode)/HTL (PEDOT: PSS)/Active layer (P3HT: ICxA)/ETL (Ca)/Back Face (Al). The electrical modelling confirmed that the best active layer thickness is 100~150 nm with efficiency ~1.4% and Jsc equal to 3.05 mA/cm2. The carrier density (Nd) and dopant density (Na) of S4 were examined as they changed from 10+15 ~10+21 cm-3, which led to the high performance occurring at Nd or Na~ 10+17 cm-3 or less. The findings of this report can be considered by experimental researchers to improve the cell efficiency of organic solar cell devices.",
+      "publishedDate": "2026-12-31T00:00:00Z",
+      "source": "OpenAlex",
+      "journal": "Basrah Researches Sciences",
+      "url": "https://doi.org/10.56714/bjrs.52.2.2",
+      "doi": "10.56714/bjrs.52.2.2",
+      "citations": 0,
+      "tags": [
+        "体相异质结"
+      ],
+      "fetchedAt": "2027-01-02T07:25:35.664Z"
+    },
+    {
       "id": "48b2a31770230690",
       "title": "Stability of Y6-Based Non-Fullerene Acceptors in Organic Solar Cells: Molecular Design Strategies and Degradation Mechanisms",
       "authors": [
@@ -308,7 +327,33 @@
         "稳定性",
         "钙钛矿-有机叠层"
       ],
-      "fetchedAt": "2027-01-01T07:48:17.142Z"
+      "fetchedAt": "2027-01-02T07:25:35.664Z"
+    },
+    {
+      "id": "2a16ad2ca997530e",
+      "title": "Improving The Performance of P3HT:PCBM Organic Solar Cells Via Pyridine Post-Treatment of PEDOT:PSS Hole Transport Layers",
+      "authors": [
+        "Hamed Moeini Alishah"
+      ],
+      "abstract": "Organic solar cells are regarded as an attractive option for the future of solar energy conversion due to their adaptability, portability, and ability to facilitate large-scale, inexpensive production. PEDOT:PSS (poly(3,4-ethylenedioxythiophene):poly(styrenesulfonate)) is commonly employed in these types of devices as an important hole-selective layer. Owing to its high transparency and excellent film-forming capabilities, however, its performance is often limited by sub-optimal electrical conductivity and surface morphology. To address these challenges, this work demonstrates a simple yet highly effective pyridine post-treatment strategy to optimize PEDOT:PSS thin films. The impact of the pyridine modification on the HTLs' structural, electrical, and optoelectronic characteristics was thoroughly examined. Morphological analysis revealed that the post-treatment significantly improved film uniformity and reduced surface roughness. Furthermore, water contact angle measurements confirmed the extraction of insulating, excess PSS compounds from the surface layer, leading to a substantial increase in electrical conductivity compared to pristine PEDOT:PSS. Electrochromic characterization further validated that the pyridine-treated HTL facilitated superior charge-transfer kinetics. Consequently, when the modified hole-transport layer (HTL) is employed, the power conversion efficiency (PCE) increased from 1.69% to 2.65%. In addition, stability tests showed that the pyridine-modified HTL devices lasted much longer than the pristine one, providing that this method leads to better overall performance.",
+      "publishedDate": "2026-12-30T00:00:00Z",
+      "source": "OpenAlex",
+      "journal": "Journal of NanoScience in Advanced Materials",
+      "url": "https://doi.org/10.5281/zenodo.25134727",
+      "doi": "10.5281/zenodo.25134727",
+      "citations": 0,
+      "metrics": {
+        "materials": [
+          "PCBM",
+          "PEDOT:PSS"
+        ]
+      },
+      "tags": [
+        "分子动力学与形貌",
+        "界面工程",
+        "稳定性"
+      ],
+      "fetchedAt": "2027-01-02T07:25:35.664Z"
     },
     {
       "id": "021462ebf53fa5e0",
@@ -347,7 +392,36 @@
         "界面工程",
         "电荷传输与复合"
       ],
-      "fetchedAt": "2027-01-01T07:48:17.143Z"
+      "fetchedAt": "2027-01-02T07:25:35.664Z"
+    },
+    {
+      "id": "85ab0813a1d3c44e",
+      "title": "Electrochemical Properties of Conductive Polymers and Their Applications in Organic Photovoltaic Devices",
+      "authors": [
+        "Zijun Chen"
+      ],
+      "abstract": "The conductive polymers are capable of being processed in solution and the light-weighted, flexible organic photovoltaic (OPV) devices are produced with the use of conductive polymers. Conductive polymers can be used as hole transport layer (HTL), flexible electrodes and donor polymers of photoactive layers in the OPV devices. Their electrochemical and electrical properties have an impact on charge movement and charge extraction at the interfaces which are also related to the performance of photovoltaics and its stability in operation. In this review, a comparison is made between the representative conductive polymer systems that perform these roles according to their electronic, transportation, and stability parameters. A narrative literature search and screening was conducted using a systematic approach to find relevant peer-reviewed articles and make qualitative comparisons. PEDOT: PSS has been considered as a good material in terms of conductivity, work function, film forming capability, and processability in solution since it is acidic and hygroscopic and therefore not suitable for long-term storage. Conductive polymer composites in flexible electrodes require a different trade-off between the factors of conductivity, transparency, mechanical strength, and environmental endurance. There are changes in energy-levels alignment, charge transfer and non-fullerene acceptor compatibility associated with donor-polymer design change in photoactive layers such as P3HT, PM6, and D18.",
+      "publishedDate": "2026-12-30T00:00:00Z",
+      "source": "OpenAlex",
+      "journal": "Highlights in Science, Engineering and Technology",
+      "url": "https://doi.org/10.54097/5xr03w45",
+      "doi": "10.54097/5xr03w45",
+      "citations": 0,
+      "metrics": {
+        "materials": [
+          "PM6",
+          "D18"
+        ]
+      },
+      "tags": [
+        "非富勒烯受体",
+        "体相异质结",
+        "聚合物太阳能电池",
+        "界面工程",
+        "电荷传输与复合",
+        "稳定性"
+      ],
+      "fetchedAt": "2027-01-02T07:25:35.665Z"
     },
     {
       "id": "38e1ff6044468d38",
@@ -371,7 +445,7 @@
         "稳定性",
         "大面积制备"
       ],
-      "fetchedAt": "2027-01-01T07:48:17.143Z"
+      "fetchedAt": "2027-01-02T07:25:35.665Z"
     },
     {
       "id": "e02e7ebbf453f048",
@@ -411,7 +485,7 @@
         "分子动力学与形貌",
         "电荷传输与复合"
       ],
-      "fetchedAt": "2027-01-01T07:48:17.143Z"
+      "fetchedAt": "2027-01-02T07:25:35.665Z"
     },
     {
       "id": "a1b8c7cfdf0714f5",
@@ -443,7 +517,7 @@
         "稳定性",
         "有机光探测器"
       ],
-      "fetchedAt": "2027-01-01T07:48:17.144Z"
+      "fetchedAt": "2027-01-02T07:25:35.666Z"
     },
     {
       "id": "846b012a0cb11cf2",
@@ -478,7 +552,7 @@
         "电荷传输与复合",
         "钙钛矿-有机叠层"
       ],
-      "fetchedAt": "2027-01-01T07:48:17.144Z"
+      "fetchedAt": "2027-01-02T07:25:35.666Z"
     },
     {
       "id": "3490982ae55d1cbd",
@@ -516,7 +590,7 @@
         "电荷传输与复合",
         "稳定性"
       ],
-      "fetchedAt": "2027-01-01T07:48:17.144Z"
+      "fetchedAt": "2027-01-02T07:25:35.666Z"
     },
     {
       "id": "b60ce68f46187eb7",
@@ -579,13 +653,14 @@
       "source": "OpenAlex",
       "journal": "Nature Communications",
       "url": "https://doi.org/10.1038/s41467-026-79944-1",
-      "doi": "10.1038/s41467-026-79944-1",
-      "citations": 1,
+      "arxivId": "2609.05170v2",
       "tags": [
         "非富勒烯受体",
         "电荷传输与复合"
       ],
-      "fetchedAt": "2027-01-01T07:48:17.145Z"
+      "fetchedAt": "2027-01-01T07:48:17.145Z",
+      "doi": "10.1038/s41467-026-79944-1",
+      "citations": 1
     },
     {
       "id": "7b9907165a456a3a",
@@ -796,7 +871,7 @@
         "非富勒烯受体",
         "电荷传输与复合"
       ],
-      "fetchedAt": "2027-01-01T07:48:17.304Z"
+      "fetchedAt": "2027-01-02T07:25:35.954Z"
     },
     {
       "id": "8635fee35581c254",
@@ -2166,7 +2241,7 @@
         "非富勒烯受体",
         "分子动力学与形貌"
       ],
-      "fetchedAt": "2027-01-01T07:48:17.304Z"
+      "fetchedAt": "2027-01-02T07:25:35.954Z"
     },
     {
       "id": "791eec337dd033e9",
@@ -2199,7 +2274,7 @@
         "分子动力学与形貌",
         "电荷传输与复合"
       ],
-      "fetchedAt": "2027-01-01T07:48:17.304Z"
+      "fetchedAt": "2027-01-02T07:25:35.955Z"
     },
     {
       "id": "f49b8b3d42d96c02",
@@ -2227,7 +2302,7 @@
         "界面工程",
         "电荷传输与复合"
       ],
-      "fetchedAt": "2027-01-01T07:48:17.304Z"
+      "fetchedAt": "2027-01-02T07:25:35.955Z"
     },
     {
       "id": "548fe8504466455b",
@@ -2249,7 +2324,7 @@
       "tags": [
         "有机光伏综合"
       ],
-      "fetchedAt": "2027-01-01T07:48:17.304Z"
+      "fetchedAt": "2027-01-02T07:25:35.955Z"
     },
     {
       "id": "90ce20f6fd69fa24",
@@ -2300,7 +2375,7 @@
         "稳定性",
         "大面积制备"
       ],
-      "fetchedAt": "2027-01-01T07:48:17.304Z"
+      "fetchedAt": "2027-01-02T07:25:35.955Z"
     },
     {
       "id": "b3ee6f6e634e2592",
@@ -2322,7 +2397,7 @@
       "tags": [
         "有机光伏综合"
       ],
-      "fetchedAt": "2027-01-01T07:48:17.304Z"
+      "fetchedAt": "2027-01-02T07:25:35.955Z"
     },
     {
       "id": "edf1aecf91009286",
@@ -2346,7 +2421,7 @@
         "分子动力学与形貌",
         "稳定性"
       ],
-      "fetchedAt": "2027-01-01T07:48:17.305Z"
+      "fetchedAt": "2027-01-02T07:25:35.955Z"
     },
     {
       "id": "54cf20e96e8d4d50",
@@ -2371,7 +2446,7 @@
         "分子动力学与形貌",
         "稳定性"
       ],
-      "fetchedAt": "2027-01-01T07:48:17.305Z"
+      "fetchedAt": "2027-01-02T07:25:35.955Z"
     },
     {
       "id": "8441c131bbe184e9",
@@ -2402,7 +2477,7 @@
         "电荷传输与复合",
         "稳定性"
       ],
-      "fetchedAt": "2027-01-01T07:48:17.305Z"
+      "fetchedAt": "2027-01-02T07:25:35.956Z"
     },
     {
       "id": "6866fb00e6e4ec96",
@@ -2436,7 +2511,7 @@
         "分子动力学与形貌",
         "大面积制备"
       ],
-      "fetchedAt": "2027-01-01T07:48:17.305Z"
+      "fetchedAt": "2027-01-02T07:25:35.956Z"
     },
     {
       "id": "69cea9f2758da909",
@@ -2470,7 +2545,7 @@
         "电荷传输与复合",
         "稳定性"
       ],
-      "fetchedAt": "2027-01-01T07:48:17.305Z"
+      "fetchedAt": "2027-01-02T07:25:35.956Z"
     },
     {
       "id": "9c45314328019e6b",
@@ -2490,7 +2565,7 @@
         "电荷传输与复合",
         "稳定性"
       ],
-      "fetchedAt": "2027-01-01T07:48:17.305Z"
+      "fetchedAt": "2027-01-02T07:25:35.956Z"
     },
     {
       "id": "dbf5f43a19a350de",
@@ -2528,7 +2603,7 @@
         "分子动力学与形貌",
         "电荷传输与复合"
       ],
-      "fetchedAt": "2027-01-01T07:48:17.305Z"
+      "fetchedAt": "2027-01-02T07:25:35.956Z"
     },
     {
       "id": "bb401387f6c42966",
@@ -2567,7 +2642,7 @@
         "稳定性",
         "大面积制备"
       ],
-      "fetchedAt": "2027-01-01T07:48:17.305Z"
+      "fetchedAt": "2027-01-02T07:25:35.956Z"
     },
     {
       "id": "bfebc9e5d56ccb28",
@@ -2594,7 +2669,7 @@
         "非富勒烯受体",
         "电荷传输与复合"
       ],
-      "fetchedAt": "2027-01-01T07:48:17.306Z"
+      "fetchedAt": "2027-01-02T07:25:35.956Z"
     },
     {
       "id": "817bbca1c8613b61",
@@ -2621,7 +2696,7 @@
         "非富勒烯受体",
         "电荷传输与复合"
       ],
-      "fetchedAt": "2027-01-01T07:48:17.306Z"
+      "fetchedAt": "2027-01-02T07:25:35.956Z"
     },
     {
       "id": "53dff28e4dd65672",
@@ -2642,7 +2717,7 @@
         "界面工程",
         "电荷传输与复合"
       ],
-      "fetchedAt": "2027-01-01T07:48:17.306Z"
+      "fetchedAt": "2027-01-02T07:25:35.956Z"
     },
     {
       "id": "ff4a84e4bbeac611",
@@ -2689,7 +2764,7 @@
         "界面工程",
         "稳定性"
       ],
-      "fetchedAt": "2027-01-01T07:48:17.306Z"
+      "fetchedAt": "2027-01-02T07:25:35.956Z"
     },
     {
       "id": "4502ab53f907e9d1",
@@ -2710,7 +2785,7 @@
         "体相异质结",
         "分子动力学与形貌"
       ],
-      "fetchedAt": "2027-01-01T07:48:17.306Z"
+      "fetchedAt": "2027-01-02T07:25:35.957Z"
     },
     {
       "id": "5a54e02a856f5bc7",
@@ -2751,7 +2826,7 @@
         "分子动力学与形貌",
         "大面积制备"
       ],
-      "fetchedAt": "2027-01-01T07:48:17.306Z"
+      "fetchedAt": "2027-01-02T07:25:35.957Z"
     },
     {
       "id": "cbf16a3e5280915b",
@@ -2775,7 +2850,7 @@
       "tags": [
         "有机光伏综合"
       ],
-      "fetchedAt": "2027-01-01T07:48:17.306Z"
+      "fetchedAt": "2027-01-02T07:25:35.957Z"
     },
     {
       "id": "077a16b5342142ee",
@@ -2801,7 +2876,7 @@
         "非富勒烯受体",
         "稳定性"
       ],
-      "fetchedAt": "2027-01-01T07:48:17.306Z"
+      "fetchedAt": "2027-01-02T07:25:35.957Z"
     },
     {
       "id": "b31256c01294b25c",
@@ -2833,7 +2908,7 @@
       "tags": [
         "体相异质结"
       ],
-      "fetchedAt": "2027-01-01T07:48:17.307Z"
+      "fetchedAt": "2027-01-02T07:25:35.957Z"
     },
     {
       "id": "84bf0e485c8728e9",
@@ -2853,7 +2928,7 @@
         "聚合物太阳能电池",
         "电荷传输与复合"
       ],
-      "fetchedAt": "2027-01-01T07:48:17.307Z"
+      "fetchedAt": "2027-01-02T07:25:35.957Z"
     },
     {
       "id": "6a6643f8a28d8ab7",
@@ -2880,7 +2955,7 @@
       "tags": [
         "电荷传输与复合"
       ],
-      "fetchedAt": "2027-01-01T07:48:17.307Z"
+      "fetchedAt": "2027-01-02T07:25:35.957Z"
     },
     {
       "id": "d691ae581c3383d2",
@@ -2900,7 +2975,7 @@
         "稳定性",
         "钙钛矿-有机叠层"
       ],
-      "fetchedAt": "2027-01-01T07:48:17.307Z"
+      "fetchedAt": "2027-01-02T07:25:35.957Z"
     },
     {
       "id": "e6db1ba46e5972de",
@@ -2990,6 +3065,128 @@
         "电荷传输与复合"
       ],
       "fetchedAt": "2026-12-10T14:58:26.442Z"
+    },
+    {
+      "id": "fe6c5cbe9221ff3e",
+      "title": "Precise Control Over Crystallization Kinetics by Combining Nucleating Agents and Plasticizers for 20.1% Efficiency Organic Solar Cells",
+      "authors": [
+        "Bo Cheng",
+        "Xinxin Xia",
+        "Sixuan Cheng",
+        "Chenyu Han",
+        "Fengbo Sun",
+        "Zhen Fu",
+        "Wenwen Hou",
+        "Feng Hua",
+        "Hao Wang",
+        "Wei Sun",
+        "Yumiao Huo",
+        "Shengqi Ji",
+        "Xia Guo",
+        "Hang Yin",
+        "Xiaoyan Du",
+        "Xiaotao Hao",
+        "Yongfang Li",
+        "Maojie Zhang"
+      ],
+      "abstract": "Abstract Obtaining controllable active layer morphology plays a significant role in boosting the device performance of organic solar cells (OSCs). Herein, a quaternary strategy, which incorporates polymer donor D18‐Cl and small molecule acceptor AITC into the host D18:N3, is employed to precisely modulate crystallization kinetics for favorable morphology evolution within the active layer. In situ spectroscopic measurements during film‐formation demonstrate that while D18‐Cl works as a nucleator to promote aggregation of D18 and foster donor/acceptor intermixing, AITC has exactly the opposite impact on aggregation of N3 and intermixing kinetics of donor and acceptor, working as a plasticizer. The mutually compensational effect of the dual‐guests, as a result, enables synergistic control over fibrillar networks, multi‐length scale morphology, and vertical phase distribution, leading to optimized 3D morphology for greatly enhanced exciton dissociation and charge transfer, suppressed charge recombination, and reduced energy loss. Consequently, the quaternary OSCs based on D18:D18‐Cl:N3:AITC achieved an excellent power conversion efficiency of 20.1%, which represents one of the highest efficiencies for single‐junction OSCs. This work presents an effective strategy to precisely regulate crystallization kinetics toward advanced morphology control for high‐performance OSCs.",
+      "publishedDate": "2025-03-11T00:00:00Z",
+      "source": "Crossref",
+      "journal": "Advanced Materials",
+      "url": "https://doi.org/10.1002/adma.202500357",
+      "doi": "10.1002/adma.202500357",
+      "citations": 73,
+      "metrics": {
+        "pce": "20.1%",
+        "materials": [
+          "D18"
+        ]
+      },
+      "tags": [
+        "三元体系",
+        "体相异质结",
+        "分子动力学与形貌",
+        "电荷传输与复合"
+      ],
+      "fetchedAt": "2027-01-02T07:25:36.910Z"
+    },
+    {
+      "id": "1c28789237d6fc37",
+      "title": "A Novel Upside‐Down Thermal Annealing Method Toward High‐Quality Active Layers Enables Organic Solar Cells with Efficiency Approaching 20%",
+      "authors": [
+        "Yufei Wang",
+        "Kangbo Sun",
+        "Chao Li",
+        "Chaoyue Zhao",
+        "Chuanlin Gao",
+        "Liangxiang Zhu",
+        "Qing Bai",
+        "Chen Xie",
+        "Peng You",
+        "Jie Lv",
+        "Xiaokang Sun",
+        "Hanlin Hu",
+        "Zhibo Wang",
+        "Huawei Hu",
+        "Zeguo Tang",
+        "Bin He",
+        "Mingxia Qiu",
+        "Shunpu Li",
+        "Guangye Zhang"
+      ],
+      "abstract": "Abstract The emerging non‐fullerene acceptors with low voltage losses have pushed the power conversion efficiency of organic solar cells (OSCs) to ≈20% with auxiliary morphology optimization. Thermal annealing (TA), as the most widely adopted post‐treatment method, has been playing an essential role in realizing the potential of various material systems. However, the procedure of TA, i.e., the way that TA is performed, is almost identical among thousands of OSC papers since ≈30 years ago other than changes in temperature and annealing time. Herein, a reverse thermal annealing (RTA) technique is developed, which can enhance the dielectric constant of active layer film, thereby producing a smaller Coulomb capture radius (14.93 nm), meanwhile, forming a moderate nano‐scale phase aggregation and a more favorable face‐on molecular stacking orientation. Thus, this method can reduce the decline in open circuit voltage of the conventional TA method by achieving decreased radiative (0.334 eV) and non‐radiative (0.215 eV) recombination loss. The power conversion efficiency of the RTA PM6:L8‐BO‐X device increases to 19.91% (certified 19.42%) compared to the TA device (18.98%). It is shown that this method exhibits a superb universality in 4 other material systems, revealing its dramatic potential to be employed in a wide range of OSCs.",
+      "publishedDate": "2024-10-09T00:00:00Z",
+      "source": "Crossref",
+      "journal": "Advanced Materials",
+      "url": "https://doi.org/10.1002/adma.202411957",
+      "doi": "10.1002/adma.202411957",
+      "citations": 88,
+      "metrics": {
+        "materials": [
+          "PM6"
+        ]
+      },
+      "tags": [
+        "体相异质结",
+        "分子动力学与形貌",
+        "电荷传输与复合"
+      ],
+      "fetchedAt": "2027-01-02T07:25:36.910Z"
+    },
+    {
+      "id": "36736cd56b78fb94",
+      "title": "Suppressing Hole Accumulation Through Sub‐Nanometer Dipole Interfaces in Hybrid Perovskite/Organic Solar Cells for Boosting Near‐Infrared Photon Harvesting",
+      "authors": [
+        "Min‐Ho Lee",
+        "Min Seok Kim",
+        "Yu Jin Lee",
+        "Byeongsu Kim",
+        "Ju‐Hyeon Kim",
+        "Chungryeol Lee",
+        "Jihyung Lee",
+        "Dong‐Jun Kim",
+        "Hyunseok Ko",
+        "Masoud Darvish Ganji",
+        "Kwanghee Lee",
+        "Woojae Kim",
+        "Jung‐Yong Lee"
+      ],
+      "abstract": "Abstract The potential of hybrid perovskite/organic solar cells (HSCs) is increasingly recognized owing to their advantageous characteristics, including straightforward fabrication, broad‐spectrum photon absorption, and minimal open‐circuit voltage ( V OC ) loss. Nonetheless, a key bottleneck for efficiency improvement is the energy level mismatch at the perovskite/bulk‐heterojunction (BHJ) interface, leading to charge accumulation. In this study, it is demonstrated that introducing a uniform sub‐nanometer dipole layer formed of B3PyMPM onto the perovskite surface effectively reduces the 0.24 eV energy band offset between the perovskite and the donor of BHJ. This strategic modification suppresses the charge recombination loss, resulting in a noticeable 30 mV increase in the V OC and a balanced carrier transport, accompanied by a 5.0% increase in the fill factor. Consequently, HSCs that achieve power conversion efficiency of 24.0% is developed, a new record for Pb‐based HSCs with a remarkable increase in the short‐circuit current of 4.9 mA cm −2 , attributed to enhanced near‐infrared photon harvesting.",
+      "publishedDate": "2024-09-30T00:00:00Z",
+      "source": "Crossref",
+      "journal": "Advanced Materials",
+      "url": "https://doi.org/10.1002/adma.202411015",
+      "doi": "10.1002/adma.202411015",
+      "citations": 29,
+      "metrics": {
+        "pce": "24.0%"
+      },
+      "tags": [
+        "体相异质结",
+        "界面工程",
+        "电荷传输与复合"
+      ],
+      "fetchedAt": "2027-01-02T07:25:36.910Z"
     },
     {
       "id": "fd68798e7b284a26",
